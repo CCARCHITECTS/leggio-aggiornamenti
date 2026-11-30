@@ -1,14 +1,14 @@
 {
  "app": "plastico",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Prima versione: linee, rettangoli, cerchi, spingi/tira, sposta e copia, gomma, metro, agganci, salva/apri, OBJ/STL/PNG.",
+ "note": "Gruppi e componenti, ruota, scala, offset, arco, quote e testi, materiali con texture, ombre, sezioni, scene, stili, importa DAE/OBJ/STL, esporta DAE/OBJ/STL/DXF, stampa in scala.",
  "pc": {
   "file": {
    "LICENZE.txt": "b43515d75b61b913d053e990541d8f9f1db767aad5fa4125bdb2cd5776541dd1",
-   "index.html": "36def8d5081750baa1fe4add503bb2a1bb14fc7e7d60103f8f421919a5f4cca5",
-   "plastico.js": "b06e373d00cc31fb44ac37c6d31864d957bb7246bffbd7df5bb289214062b085"
+   "index.html": "d1e49904d1f0e0852516a49a8e175e5aa11034c88f7f8f1e6a83c2e4ca78657f",
+   "plastico.js": "4458225c889424638ddf9011073669e47eeebfc0e0ce91d84f2622a78133e002"
   }
  }
 }

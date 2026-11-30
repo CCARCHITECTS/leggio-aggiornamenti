@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segno</title>
+<link rel="stylesheet" href="segno.css">
+</head>
+<body>
+<div id="app">
+  <div id="testa">
+    <div id="logo" title="Segno"></div>
+    <div id="menu"></div>
+    <div id="titoloFile"></div>
+  </div>
+  <div id="controllo"></div>
+  <div id="corpo">
+    <div id="strumenti"></div>
+    <div id="lavoro">
+      <div id="righelloAngolo"></div>
+      <canvas id="righelloO"></canvas>
+      <canvas id="righelloV"></canvas>
+      <div id="tela">
+        <canvas id="sotto"></canvas>
+        <canvas id="disegno" resize></canvas>
+        <canvas id="sopra"></canvas>
+        <textarea id="editorTesto" spellcheck="false" wrap="off"></textarea>
+      </div>
+    </div>
+    <div id="pannelli"></div>
+  </div>
+  <div id="stato">
+    <span id="statoZoom"></span>
+    <span id="statoTavola"></span>
+    <span id="statoStrumento"></span>
+    <span id="statoCoord"></span>
+    <span id="statoMsg"></span>
+  </div>
+</div>
+<div id="velo"></div>
+<script src="segno.js"></script>
+</body>
+</html>

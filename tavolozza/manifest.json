@@ -1,12 +1,12 @@
 {
  "app": "tavolozza",
- "versione": "1.8.0",
+ "versione": "1.9.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Filtri neurali locali, super zoom, cielo e soggetto senza AI, librerie; modifica a 16 e 32 bit con HDR; montaggio video con audio e transizioni; scene 3D con modelli, materiali, luci e ombre.",
+ "note": "Precisione vera a 16/32 bit per ritagli, rotazioni, pennelli, sfumature e filtri; esportazione video veloce in WebM; generazione gratuita con più servizi (Pollinations, AI Horde, Hugging Face).",
  "pc": {
   "file": {
-   "Tavolozza.html": "b7e88bbf6eb877f1ef92dd8aaa1accc8bb2d7b0ed66e9e7cd8b8f2545d39ea36"
+   "Tavolozza.html": "24461da4bfc5d5af01c2e256b3258e634859d9768eeb4d7b3f2ace654fdf2344"
   }
  }
 }

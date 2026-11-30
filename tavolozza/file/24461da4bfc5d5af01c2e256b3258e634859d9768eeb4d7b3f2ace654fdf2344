@@ -36849,7 +36849,7 @@ async function adaptiveWideAngleDlg() {
 
 /* ---- 45_update.js ---- */
 /* ===================== 1.6 — Versione e aggiornamento automatico (solo nel programma per Windows) ===================== */
-const TAV_VERSION = '1.8.0';
+const TAV_VERSION = '1.9.0';
 function tavNative() { return window.__TAV_NATIVE || null; }
 function tavVersion() { const n = tavNative(); return n && n.version || TAV_VERSION; }
 function hasUnsaved() { return App.docs.some(d => d.modified); }
@@ -41798,6 +41798,474 @@ function render3DToLayer(d, S, edit) {
   } finally { busy(false); }
 }
 async function import3DModel() { const fs = await pickFiles('.obj,.mtl,.stl,.glb,.gltf,.bin,image/*'); if (!fs.length) return; if (!App.doc) createDoc(1600, 1200, 'Scena 3D', null); return scene3DDlg({ files: fs }); }
+
+/* ---- 61_hi19.js ---- */
+/* ===================== 1.9 — Precisione vera a 16/32 bit anche per ritagli, pennelli, sfumature e filtri =====================
+   - Ritaglia, dimensione immagine/quadro, ruota e rifletti: il doppio ad alta precisione viene ricampionato con la stessa geometria.
+   - Pennello, matita, gomma, timbro, sfumatura e strumenti di ritocco: la fusione del tratto si calcola con la virgola sul doppio.
+   - Filtri (sfocature comprese): si calcolano sul doppio quando il loro codice lavora bene con i numeri con la virgola (si verifica prima). */
+HP.geo = null;
+/* porta il doppio in pari con la tela prima di usarlo */
+function hpReady(d, n) { if (!HP.ok(n) || !n.canvas) return false; hpSyncLayer(d, n); return !!n.hp && n.hp.length === n.canvas.width * n.canvas.height * 4; }
+/* ricampiona il doppio con una trasformazione affine m = [a, b, c, d, e, f] (x' = a x + c y + e, y' = b x + d y + f) */
+function hpResample(d, hp, sw, sh, dw, dh, m) {
+  const is16 = d.bits === 16, N = dw * dh * 4, out = new hp.constructor(N), amax = is16 ? 65535 : 1;
+  const det = m[0] * m[3] - m[2] * m[1]; if (Math.abs(det) < 1e-12) return out;
+  const ia = m[3] / det, ib = -m[1] / det, ic = -m[2] / det, id = m[0] / det;
+  const q = Math.abs(det) < 1 ? Math.min(8, Math.ceil(1 / Math.sqrt(Math.abs(det)) - 1e-9)) : 1, qq = q * q;
+  const acc = [0, 0, 0, 0];
+  const tap = (sx, sy, wt) => { /* campione bilineare premoltiplicato */
+    const x0 = Math.floor(sx), y0 = Math.floor(sy), fx = sx - x0, fy = sy - y0;
+    for (let k = 0; k < 4; k++) {
+      const xx = x0 + (k & 1), yy = y0 + (k >> 1); if (xx < 0 || yy < 0 || xx >= sw || yy >= sh) continue;
+      const w = wt * ((k & 1) ? fx : 1 - fx) * ((k >> 1) ? fy : 1 - fy); if (w <= 0) continue;
+      const i = (yy * sw + xx) * 4, a = hp[i + 3] / amax * w; acc[0] += hp[i] * a; acc[1] += hp[i + 1] * a; acc[2] += hp[i + 2] * a; acc[3] += a;
+    }
+  };
+  for (let Y = 0; Y < dh; Y++) for (let X = 0; X < dw; X++) {
+    acc[0] = acc[1] = acc[2] = acc[3] = 0;
+    for (let v = 0; v < q; v++) for (let u = 0; u < q; u++) {
+      const px = X + (u + 0.5) / q - m[4], py = Y + (v + 0.5) / q - m[5];
+      tap(ia * px + ic * py - 0.5, ib * px + id * py - 0.5, 1 / qq);
+    }
+    const o = (Y * dw + X) * 4, A = acc[3];
+    if (A > 1e-9) {
+      if (is16) { for (let c = 0; c < 3; c++) out[o + c] = Math.max(0, Math.min(65535, Math.round(acc[c] / A))); out[o + 3] = Math.max(0, Math.min(65535, Math.round(A * 65535))); }
+      else { out[o] = acc[0] / A; out[o + 1] = acc[1] / A; out[o + 2] = acc[2] / A; out[o + 3] = Math.min(1, A); }
+    }
+  }
+  return out;
+}
+{
+  const _mq = _smartMapQuads;
+  _smartMapQuads = function (doc, fn) {
+    if (HP.is(doc)) { const o = fn(0, 0), a = fn(1, 0), b = fn(0, 1); HP.geo = { doc, m: [a.x - o.x, a.y - o.y, b.x - o.x, b.y - o.y, o.x, o.y] }; }
+    return _mq(doc, fn);
+  };
+  const _mac = mapAllCanvases;
+  mapAllCanvases = function (doc, fn, maskFill) {
+    if (!HP.is(doc)) return _mac(doc, fn, maskFill);
+    const g = HP.geo && HP.geo.doc === doc ? HP.geo.m : null; HP.geo = null;
+    const keep = new Map();
+    doc.walk(n => { try { if (hpReady(doc, n)) keep.set(n, { hp: n.hp, w: n.canvas.width, h: n.canvas.height }); } catch (e) { } });
+    const r = _mac(doc, fn, maskFill);
+    for (const [n, o] of keep) {
+      if (g && HP.ok(n)) { try { n.hp = hpResample(doc, o.hp, o.w, o.h, n.canvas.width, n.canvas.height, g); hpShow(doc, n, false); HP.lastPrecise = 'geometria'; continue; } catch (e) { console.warn('16/32 bit', e); } }
+      delete n.hp; delete n._hpCanvas;
+    }
+    return r;
+  };
+}
+
+/* ---------- tratti di pennello e sfumature con la virgola ---------- */
+const HP_PROC_TOOLS = ['blurtool', 'sharpentool', 'dodge', 'burn', 'sponge'];
+function hpBufBox(B, w, hh) {
+  let x0 = w, y0 = hh, x1 = -1, y1 = -1;
+  for (let y = 0; y < hh; y++) { const r = y * w * 4; for (let x = 0; x < w; x++) if (B[r + x * 4 + 3]) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; y1 = y; } }
+  return x1 < 0 ? null : { x0, y0, x1, y1 };
+}
+/* sorgente elaborata (sfoca, nitidezza, schiarisci, scurisci, spugna) calcolata con la virgola, solo nella zona del tratto */
+function hpProcessedF(d, n, st, box) {
+  const o = App.opts[st.tool] || {}, w = n.canvas.width, hh = n.canvas.height, hp = n.hp;
+  const sig = st.tool === 'blurtool' ? 1 + (o.strength || 0) / 25 : st.tool === 'sharpentool' ? 1.2 : 0, mg = Math.ceil(sig * 3) + 3;
+  const bx = Math.max(0, box.x0 - mg), by = Math.max(0, box.y0 - mg), bw = Math.min(w, box.x1 + mg + 1) - bx, bh = Math.min(hh, box.y1 + mg + 1) - by;
+  const F = new Float32Array(bw * bh * 4);
+  for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) { const i = ((y + by) * w + x + bx) * 4, j = (y * bw + x) * 4; F[j] = hp[i] / 257; F[j + 1] = hp[i + 1] / 257; F[j + 2] = hp[i + 2] / 257; F[j + 3] = hp[i + 3] / 257; }
+  if (st.tool === 'blurtool') gaussBlurData(F, bw, bh, sig);
+  else if (st.tool === 'sharpentool') { const b = new Float32Array(F); gaussBlurData(b, bw, bh, 1.2); const k = (o.strength || 0) / 25; for (let i = 0; i < F.length; i += 4) for (let c = 0; c < 3; c++) F[i + c] = F[i + c] + (F[i + c] - b[i + c]) * k; }
+  else if (st.tool === 'dodge' || st.tool === 'burn') {
+    const e = (o.exposure || 0) / 100;
+    const f = v => { const t = v / 255, wg = o.range === 'shadows' ? (1 - t) * (1 - t) : o.range === 'highlights' ? t * t : 1 - Math.abs(t - .5) * 2 * 0.7; return st.tool === 'dodge' ? v + (255 - v) * e * wg * 0.6 + v * e * wg * 0.25 : v - v * e * wg * 0.6; };
+    for (let i = 0; i < F.length; i += 4) for (let c = 0; c < 3; c++) F[i + c] = f(F[i + c]);
+  } else if (st.tool === 'sponge') {
+    const k = (o.flow || 0) / 100 * (o.mode === 'sat' ? 1 : -1);
+    for (let i = 0; i < F.length; i += 4) { const L = lum(F[i], F[i + 1], F[i + 2]); for (let c = 0; c < 3; c++) F[i + c] = L + (F[i + c] - L) * (1 + k); }
+  }
+  for (let i = 0; i < F.length; i++) F[i] = Math.min(255, Math.max(0, F[i]));
+  return { F, bx, by, bw };
+}
+/* sfumatura lineare, radiale o riflessa calcolata con la virgola; si usa solo se coincide con quella disegnata */
+function hpGradientF(d, s, o, B, w, hh) {
+  if (!['linear', 'radial', 'reflected', undefined].includes(o.type)) return null;
+  let c1 = App.fg, c2 = App.bg; if (o.colors === 'fgtr') c2 = App.fg; else if (o.colors === 'bw') { c1 = '#000000'; c2 = '#ffffff'; }
+  let A = hexToRgb(c1), Bc = hexToRgb(c2); if (o.reverse) { const t = A; A = Bc; Bc = t; }
+  const dx = s.b.x - s.a.x, dy = s.b.y - s.a.y, L2 = dx * dx + dy * dy || 1, L = Math.sqrt(L2);
+  const tAt = (x, y) => {
+    const px = x + 0.5 - s.a.x, py = y + 0.5 - s.a.y;
+    if (o.type === 'radial') return Math.min(1, Math.hypot(px, py) / L);
+    let t = (px * dx + py * dy) / L2;
+    if (o.type === 'reflected') return Math.min(1, Math.abs(t));
+    return Math.max(0, Math.min(1, t));
+  };
+  const C = new Float32Array(w * hh * 3); let bad = 0, cnt = 0;
+  for (let y = 0; y < hh; y++) for (let x = 0; x < w; x++) {
+    const j = y * w + x, t = tAt(x, y), r = A.r + (Bc.r - A.r) * t, g = A.g + (Bc.g - A.g) * t, b = A.b + (Bc.b - A.b) * t;
+    C[j * 3] = r; C[j * 3 + 1] = g; C[j * 3 + 2] = b;
+    if (B[j * 4 + 3] === 255 && (j % 7 === 0)) { cnt++; if (Math.abs(B[j * 4] - r) > 2.5 || Math.abs(B[j * 4 + 1] - g) > 2.5 || Math.abs(B[j * 4 + 2] - b) > 2.5) bad++; }
+  }
+  if (!cnt || bad > cnt * 0.01) return null;
+  return C;
+}
+function hpStroke(d, n, st, gradS) {
+  const w = n.canvas.width, hh = n.canvas.height;
+  if (!st.buf || st.buf.width !== w || st.buf.height !== hh) return false;
+  const normal = !st.erase && !(st.lockAlpha || st.atop) && (st.blend || 'normal') === 'normal';
+  if (!st.erase && !(st.lockAlpha || st.atop) && !normal) return false;
+  if (!hpReady(d, n)) return false;
+  const B = getData(st.buf).data, box = hpBufBox(B, w, hh); if (!box) return false;
+  const is16 = d.bits === 16, hp = n.hp, out = hp.slice(), k = is16 ? 0 : 1 / HP.k(d), amax = is16 ? 65535 : 1;
+  const solid = (st.tool === 'brush' || st.tool === 'pencil') && st.color ? hexToRgb(st.color) : null;
+  const proc = is16 && HP_PROC_TOOLS.includes(st.tool) ? hpProcessedF(d, n, st, box) : null;
+  const grad = gradS ? hpGradientF(d, gradS, App.opts.gradient || {}, B, w, hh) : null;
+  const toHp = v => is16 ? v * 257 : decF(Math.min(255, Math.max(0, v)) / 255) * k; /* da 0..255 codificato a unità del doppio */
+  const sc = [0, 0, 0];
+  for (let y = box.y0; y <= box.y1; y++) for (let x = box.x0; x <= box.x1; x++) {
+    const j = y * w + x, i = j * 4, ba = B[i + 3]; if (!ba) continue;
+    const sa = ba / 255 * st.opacity, da = hp[i + 3] / amax;
+    if (st.erase) { const oa = da * (1 - sa); out[i + 3] = is16 ? Math.round(oa * 65535) : oa; continue; }
+    if (proc) { const q = ((y - proc.by) * proc.bw + x - proc.bx) * 4; sc[0] = proc.F[q] * 257; sc[1] = proc.F[q + 1] * 257; sc[2] = proc.F[q + 2] * 257; }
+    else if (grad) { sc[0] = toHp(grad[j * 3]); sc[1] = toHp(grad[j * 3 + 1]); sc[2] = toHp(grad[j * 3 + 2]); }
+    else if (solid) { sc[0] = is16 ? solid.r * 257 : _LIN[solid.r] * k; sc[1] = is16 ? solid.g * 257 : _LIN[solid.g] * k; sc[2] = is16 ? solid.b * 257 : _LIN[solid.b] * k; }
+    else { sc[0] = is16 ? B[i] * 257 : _LIN[B[i]] * k; sc[1] = is16 ? B[i + 1] * 257 : _LIN[B[i + 1]] * k; sc[2] = is16 ? B[i + 2] * 257 : _LIN[B[i + 2]] * k; }
+    if (!normal) { for (let c = 0; c < 3; c++) { const v = sc[c] * sa + hp[i + c] * (1 - sa); out[i + c] = is16 ? Math.round(Math.min(65535, Math.max(0, v))) : v; } continue; }
+    const oa = sa + da * (1 - sa); if (oa <= 0) continue;
+    for (let c = 0; c < 3; c++) { const v = (sc[c] * sa + hp[i + c] * da * (1 - sa)) / oa; out[i + c] = is16 ? Math.round(Math.min(65535, Math.max(0, v))) : v; }
+    out[i + 3] = is16 ? Math.round(oa * 65535) : oa;
+  }
+  n.hp = out; hpShow(d, n, false); HP.lastPrecise = 'tratto'; return true;
+}
+{
+  const _asb = applyStrokeBuffer;
+  applyStrokeBuffer = function (x, st, preview) {
+    const d = App.doc, n = st && st.node;
+    if (preview || !d || !HP.is(d) || !HP.ok(n) || !st.buf || !x || x.canvas !== n.canvas) return _asb(x, st, preview);
+    try { hpReady(d, n); } catch (e) { }
+    const r = _asb(x, st, preview);
+    try { if (!hpStroke(d, n, st, HP.gradS)) HP.lastPrecise = null; } catch (e) { console.warn('16/32 bit', e); }
+    HP.gradS = null; return r;
+  };
+  /* la sfumatura ricorda i suoi due punti per il calcolo preciso */
+  const G = TOOLS.gradient, _up = G.up;
+  G.up = function (...a) { if (this.s) HP.gradS = { a: { ...this.s.a }, b: { ...this.s.b } }; try { return _up.apply(this, a); } finally { HP.gradS = null; } };
+}
+
+/* ---------- filtri con la virgola ---------- */
+function hpRand(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+function hpFloatFilterOk(apply, p) {
+  const w = 24, hh = 20, n = w * hh, rnd = hpRand(12345), ref = new ImageData(w, hh), fa = new Float32Array(n * 4);
+  for (let j = 0; j < n; j++) {
+    const x = j % w, y = j / w | 0, base = (x * 9 + y * 5) % 256;
+    for (let c = 0; c < 3; c++) { const v = Math.max(0, Math.min(255, Math.round(base * (c + 1) / 3 + rnd() * 60 - 30))); ref.data[j * 4 + c] = fa[j * 4 + c] = v; }
+    const a = j % 11 === 0 ? 128 : 255; ref.data[j * 4 + 3] = fa[j * 4 + 3] = a;
+  }
+  try { apply(ref, p, w, hh); apply({ data: fa, width: w, height: hh }, p, w, hh); } catch (e) { return false; }
+  for (let i = 0; i < n * 4; i++) {
+    if (!Number.isFinite(fa[i])) return false;
+    if (ref.data[(i & ~3) + 3] === 0 && (i & 3) !== 3) continue;
+    if (Math.abs(Math.min(255, Math.max(0, fa[i])) - ref.data[i]) > 1.01) return false;
+  }
+  return true;
+}
+function hpApplyFilter(d, n, P) {
+  const hp = n.hp, N = hp.length, w = n.canvas.width, hh = n.canvas.height, is16 = d.bits === 16, k = HP.k(d);
+  if (!hpFloatFilterOk(P.apply, P.p)) return false;
+  const lin = !is16 && P.menu === 'Sfocatura';
+  const F = new Float32Array(N);
+  for (let i = 0; i < N; i += 4) {
+    if (is16) { F[i] = hp[i] / 257; F[i + 1] = hp[i + 1] / 257; F[i + 2] = hp[i + 2] / 257; F[i + 3] = hp[i + 3] / 257; continue; }
+    for (let c = 0; c < 3; c++) F[i + c] = lin ? Math.max(0, hp[i + c] * k) * 255 : encF(Math.min(1, Math.max(0, hp[i + c] * k))) * 255;
+    F[i + 3] = hp[i + 3] * 255;
+  }
+  P.apply({ data: F, width: w, height: hh }, P.p, w, hh);
+  const sel = selAlphaArr(d), out = new hp.constructor(N);
+  for (let i = 0, j = 0; i < N; i += 4, j++) {
+    const m = sel ? sel[j] / 255 : 1;
+    for (let c = 0; c < 4; c++) {
+      let g = F[i + c]; if (!Number.isFinite(g)) return false;
+      let t;
+      if (is16) t = Math.min(255, Math.max(0, g)) * 257;
+      else if (c === 3) t = Math.min(255, Math.max(0, g)) / 255;
+      else t = lin ? Math.max(0, g) / 255 / k : decF(Math.min(255, Math.max(0, g)) / 255) / k;
+      const v = hp[i + c] + (t - hp[i + c]) * m; out[i + c] = is16 ? Math.round(Math.min(65535, Math.max(0, v))) : v;
+    }
+  }
+  n.hp = out; return true;
+}
+{
+  const _fd = filterDlg;
+  filterDlg = async function (key, repeatParams) {
+    const d = App.doc, n = d && d.active, F = FILTERS[key];
+    if (!F || !HP.is(d) || !HP.ok(n) || (App.editMask && n.mask)) return _fd(key, repeatParams);
+    const _ap = F.apply; let lastP = null;
+    F.apply = function (data, p, ...r) { try { lastP = JSON.parse(JSON.stringify(p)); } catch (e) { lastP = { ...p }; } return _ap.call(this, data, p, ...r); };
+    HP.pending = { name: F.name.replace('…', ''), node: n, filter: key, menu: F.menu, get p() { return lastP; }, apply: (data, p, w, hh) => _ap.call(F, data, p, w, hh) };
+    try { return await _fd(key, repeatParams); } finally { F.apply = _ap; HP.pending = null; }
+  };
+  const _hs = hpSyncDoc;
+  hpSyncDoc = function (d, name) {
+    const P = HP.pending;
+    if (P && P.filter) {
+      HP.pending = null;
+      try {
+        const n = P.node;
+        if (P.name === name && P.p && HP.ok(n) && n.hp && n.hp.length === n.canvas.width * n.canvas.height * 4) {
+          if (hpApplyFilter(d, n, P)) { hpShow(d, n); HP.lastPrecise = name; }
+        }
+        return _hs(d, name);
+      } finally { HP.pending = P; }
+    }
+    return _hs(d, name);
+  };
+}
+
+/* ---- 62_video19.js ---- */
+/* ===================== 1.9 — Esportazione video veloce (più veloce del tempo reale) =====================
+   I fotogrammi si disegnano uno per uno e si comprimono con il codificatore del computer (WebCodecs, VP9 o VP8);
+   l'audio si calcola tutto in una volta (OfflineAudioContext) e si comprime in Opus. Il file WebM si compone qui. */
+const EBML = {
+  id(n) { const b = []; while (n > 0) { b.unshift(n & 255); n = Math.floor(n / 256); } return new Uint8Array(b); },
+  size(n) {
+    for (let len = 1; len <= 8; len++) {
+      if (n < Math.pow(2, 7 * len) - 1) { const b = new Uint8Array(len); let v = n; for (let i = len - 1; i >= 0; i--) { b[i] = v & 255; v = Math.floor(v / 256); } b[0] |= 1 << (8 - len); return b; }
+    }
+    throw new Error('elemento troppo grande');
+  },
+  cat(parts) { let L = 0; for (const p of parts) L += p.length; const o = new Uint8Array(L); let k = 0; for (const p of parts) { o.set(p, k); k += p.length; } return o; },
+  el(id, ...payload) { const body = EBML.cat(payload.flat()); return EBML.cat([EBML.id(id), EBML.size(body.length), body]); },
+  uint(id, v) { const b = []; do { b.unshift(v & 255); v = Math.floor(v / 256); } while (v > 0); return EBML.el(id, new Uint8Array(b)); },
+  f64(id, v) { const b = new Uint8Array(8); new DataView(b.buffer).setFloat64(0, v); return EBML.el(id, b); },
+  str(id, s) { return EBML.el(id, new TextEncoder().encode(s)); },
+};
+/* compone un WebM: video = [{ts (µs), key, data}], audio = idem (facoltativo) */
+function muxWebM({ w, h, vcodec, video, audio, opusHead, codecDelay = 0, duration }) {
+  const E = EBML;
+  const header = E.el(0x1A45DFA3, E.uint(0x4286, 1), E.uint(0x42F7, 1), E.uint(0x42F2, 4), E.uint(0x42F3, 8), E.str(0x4282, 'webm'), E.uint(0x4287, 4), E.uint(0x4285, 2));
+  const info = E.el(0x1549A966, E.uint(0x2AD7B1, 1000000), E.str(0x4D80, 'Tavolozza Studio'), E.str(0x5741, 'Tavolozza Studio'), E.f64(0x4489, duration * 1000));
+  const tv = E.el(0xAE, E.uint(0xD7, 1), E.uint(0x73C5, 1), E.uint(0x9C, 0), E.uint(0x83, 1), E.str(0x86, vcodec), E.el(0xE0, E.uint(0xB0, w), E.uint(0xBA, h)));
+  const tracksArr = [tv];
+  if (audio && audio.length) tracksArr.push(E.el(0xAE, E.uint(0xD7, 2), E.uint(0x73C5, 2), E.uint(0x9C, 0), E.uint(0x83, 2), E.str(0x86, 'A_OPUS'), E.el(0x63A2, opusHead), E.uint(0x56AA, Math.round(codecDelay)), E.uint(0x56BB, 80000000), E.el(0xE1, E.f64(0xB5, 48000), E.uint(0x9F, 2))));
+  const tracks = E.el(0x1654AE6B, tracksArr);
+  /* tutti i blocchi in ordine di tempo; nuovo gruppo (cluster) a ogni fotogramma chiave */
+  const all = video.map(f => ({ ...f, tr: 1 })).concat((audio || []).map(f => ({ ...f, tr: 2 }))).sort((a, b) => a.ts - b.ts || a.tr - b.tr);
+  const clusters = [], cues = []; let cur = null, curT = 0, pos = info.length + tracks.length;
+  const flush = () => { if (!cur) return; const c = E.el(0x1F43B675, cur); clusters.push(c); pos += c.length; cur = null; };
+  for (const f of all) {
+    const ms = Math.round(f.ts / 1000);
+    if (!cur || (f.tr === 1 && f.key) || ms - curT > 30000) { flush(); curT = ms; cur = [E.uint(0xE7, ms)]; if (f.tr === 1 && f.key) cues.push({ t: ms, pos }); }
+    const hd = new Uint8Array(4); hd[0] = 0x80 | f.tr; new DataView(hd.buffer).setInt16(1, ms - curT); hd[3] = f.tr === 2 || f.key ? 0x80 : 0;
+    cur.push(E.el(0xA3, hd, f.data));
+  }
+  flush();
+  const cueEl = E.el(0x1C53BB6B, cues.map(c => E.el(0xBB, E.uint(0xB3, c.t), E.el(0xB7, E.uint(0xF7, 1), E.uint(0xF1, c.pos)))));
+  const segment = E.el(0x18538067, info, tracks, ...clusters, cueEl);
+  return new Blob([header, segment], { type: 'video/webm' });
+}
+/* audio del montaggio calcolato in anticipo, 48 kHz stereo */
+async function vRenderAudio(P, total) {
+  const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext; if (!OAC) return null;
+  const len = Math.max(1, Math.ceil(total * 48000)), ctx = new OAC(2, len, 48000); let any = false;
+  vLayout(P);
+  for (const A of P.audio) {
+    const m = VMedia.get(A.media); if (!m) continue;
+    if (!m.buf) { try { m.buf = await vDecodeAudio(m.blob); } catch (e) { continue; } }
+    const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = m.buf; s.connect(g); g.connect(ctx.destination);
+    const vol = A.vol == null ? 1 : A.vol, end = A.start + A.dur;
+    g.gain.setValueAtTime(A.fadeIn > 0 ? 0 : vol, A.start);
+    if (A.fadeIn > 0) g.gain.linearRampToValueAtTime(vol, A.start + A.fadeIn);
+    if (A.fadeOut > 0) { g.gain.setValueAtTime(vol, Math.max(A.start, end - A.fadeOut)); g.gain.linearRampToValueAtTime(0, end); }
+    s.start(A.start, A.in || 0, Math.max(0.01, A.dur)); any = true;
+  }
+  /* audio delle clip video, con volume, dissolvenze e transizioni come nella riproduzione */
+  for (let i = 0; i < P.clips.length; i++) {
+    const c = P.clips[i]; if (c.kind !== 'video' || (c.vol != null && c.vol <= 0)) continue;
+    const m = VMedia.get(c.media); if (!m || !m.blob) continue;
+    if (m.vbuf === undefined) { try { m.vbuf = await vDecodeAudio(m.blob); } catch (e) { m.vbuf = null; } }
+    if (!m.vbuf) continue;
+    const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = m.vbuf; s.playbackRate.value = c.speed || 1; s.connect(g); g.connect(ctx.destination);
+    const nx = P.clips[i + 1], n = Math.max(2, Math.ceil(c.dur * 50) + 1), curve = new Float32Array(n);
+    for (let j = 0; j < n; j++) {
+      const t = c._start + c.dur * j / (n - 1);
+      let a = vFade(c, t, c._start, c._end) * (c.vol == null ? 1 : c.vol);
+      if (c._ov > 0 && t < c._start + c._ov) a *= (t - c._start) / c._ov;
+      if (nx && nx._ov > 0 && t > nx._start) a *= Math.max(0, 1 - (t - nx._start) / nx._ov);
+      curve[j] = Math.max(0, a);
+    }
+    g.gain.setValueCurveAtTime(curve, c._start, Math.max(0.01, c.dur));
+    s.start(c._start, c.in || 0, Math.max(0.01, c.dur * (c.speed || 1))); any = true;
+  }
+  if (!any) return null;
+  return await ctx.startRendering();
+}
+async function vFastSupport(w, h, fps) {
+  if (!window.VideoEncoder || !window.VideoFrame) return null;
+  for (const [codec, id] of [['vp09.00.10.08', 'V_VP9'], ['vp8', 'V_VP8']]) {
+    try { const r = await VideoEncoder.isConfigSupported({ codec, width: w, height: h, bitrate: 8e6, framerate: fps }); if (r && r.supported) return { codec, id }; } catch (e) { }
+  }
+  return null;
+}
+async function vOpusSupport() {
+  if (!window.AudioEncoder || !window.AudioData) return false;
+  try { const r = await AudioEncoder.isConfigSupported({ codec: 'opus', sampleRate: 48000, numberOfChannels: 2, bitrate: 160000 }); return !!(r && r.supported); } catch (e) { return false; }
+}
+function opusHeadFor(preSkip = 312) {
+  const b = new Uint8Array(19), v = new DataView(b.buffer); b.set(new TextEncoder().encode('OpusHead'), 0);
+  b[8] = 1; b[9] = 2; v.setUint16(10, preSkip, true); v.setUint32(12, 48000, true); v.setInt16(16, 0, true); b[18] = 0; return b;
+}
+/* esporta il montaggio fotogramma per fotogramma: restituisce un Blob WebM */
+async function vExportFast(P, { bitrate = 8e6, onProgress, stopRef = {} } = {}) {
+  const total = vTotal(P); if (total <= 0) return null;
+  const W = P.w & ~1, H = P.h & ~1, fps = P.fps || 30, sup = await vFastSupport(W, H, fps); if (!sup) throw new Error('codificatore video non disponibile');
+  const video = [], audio = []; let err = null, opusHead = null;
+  const enc = new VideoEncoder({ output: (ch) => { const d = new Uint8Array(ch.byteLength); ch.copyTo(d); video.push({ ts: ch.timestamp, key: ch.type === 'key', data: d }); }, error: e => err = e });
+  enc.configure({ codec: sup.codec, width: W, height: H, bitrate, framerate: fps, latencyMode: 'quality' });
+  /* audio prima, così l'avanzamento resta lineare per le immagini */
+  let abuf = null; try { if (await vOpusSupport()) abuf = await vRenderAudio(P, total); } catch (e) { console.warn('audio', e); abuf = null; }
+  if (abuf) {
+    onProgress && onProgress(0, 'audio');
+    const aenc = new AudioEncoder({ output: (ch, meta) => { const d = new Uint8Array(ch.byteLength); ch.copyTo(d); audio.push({ ts: ch.timestamp, key: true, data: d }); if (meta && meta.decoderConfig && meta.decoderConfig.description && !opusHead) opusHead = new Uint8Array(meta.decoderConfig.description.buffer ? meta.decoderConfig.description.buffer.slice(0) : meta.decoderConfig.description); }, error: e => err = e });
+    aenc.configure({ codec: 'opus', sampleRate: 48000, numberOfChannels: 2, bitrate: 160000 });
+    const L = abuf.getChannelData(0), R = abuf.numberOfChannels > 1 ? abuf.getChannelData(1) : L, CH = 960 * 10;
+    for (let s = 0; s < abuf.length; s += CH) {
+      const n = Math.min(CH, abuf.length - s), data = new Float32Array(n * 2); data.set(L.subarray(s, s + n), 0); data.set(R.subarray(s, s + n), n);
+      const ad = new AudioData({ format: 'f32-planar', sampleRate: 48000, numberOfFrames: n, numberOfChannels: 2, timestamp: Math.round(s / 48 * 1000), data });
+      aenc.encode(ad); ad.close();
+    }
+    await aenc.flush(); aenc.close();
+    if (!opusHead || opusHead.length < 19 || String.fromCharCode(...opusHead.slice(0, 8)) !== 'OpusHead') opusHead = opusHeadFor();
+  }
+  const c = mkCanvas(W, H), x = c.getContext('2d'), els = vMakeEls(P), frames = Math.max(1, Math.round(total * fps)), keyEvery = Math.max(1, Math.round(fps * 2));
+  try {
+    for (let i = 0; i < frames; i++) {
+      if (stopRef.stop) throw new Error('annullata');
+      if (err) throw err;
+      const t = i / fps; await vRenderAt(x, t, els, P);
+      const vf = new VideoFrame(c, { timestamp: Math.round(i * 1e6 / fps), duration: Math.round(1e6 / fps) });
+      enc.encode(vf, { keyFrame: i % keyEvery === 0 }); vf.close();
+      while (enc.encodeQueueSize > 6) await new Promise(r => setTimeout(r, 2));
+      if (onProgress && (i % 5 === 0 || i === frames - 1)) { onProgress((i + 1) / frames, 'video'); await new Promise(r => setTimeout(r, 0)); }
+    }
+    await enc.flush();
+  } finally { try { enc.close(); } catch (e) { } for (const v of els.values()) { try { v.removeAttribute('src'); v.load(); } catch (e) { } } }
+  if (err) throw err;
+  const head = opusHead || opusHeadFor(), preSkip = head[10] | (head[11] << 8);
+  return muxWebM({ w: W, h: H, vcodec: sup.id, video, audio: abuf ? audio : null, opusHead: head, codecDelay: preSkip / 48000 * 1e9, duration: total });
+}
+{
+  const _vx = videoExportDlg;
+  videoExportDlg = async function (P = VP) {
+    if (!P || !P.clips.length && !P.titles.length) { toast('Aggiungi prima almeno una clip', true); return; }
+    const fast = await vFastSupport(P.w & ~1, P.h & ~1, P.fps || 30); if (!fast) return _vx(P);
+    const mimeRT = videoMimeAudio(), st = { quality: 'alta', mode: 'veloce' }, tot = vTotal(P);
+    const opts = [['veloce', 'WebM veloce (consigliata)']]; if (mimeRT) opts.push(['tempo', mimeRT.startsWith('video/mp4') ? 'MP4 in tempo reale' : 'WebM in tempo reale']);
+    const ok = await dialog('Esporta video', h('div', { style: { display: 'flex', flexDirection: 'column', gap: '8px', width: '400px', lineHeight: '1.5' } },
+      h('div', null, `${P.w} × ${P.h} px, ${P.fps} fotogrammi al secondo, durata ${tot.toFixed(1)} s, con audio.`),
+      ctlSelect('Modo', st.mode, opts, v => st.mode = v),
+      ctlSelect('Qualità', st.quality, [['alta', 'Alta'], ['media', 'Media (file più piccolo)']], v => st.quality = v),
+      h('div', { style: { color: 'var(--tx2)' } }, 'WebM veloce: i fotogrammi si preparano uno per uno, di solito molto più in fretta della durata del video (con clip video lunghe può servire più tempo). Il tempo reale serve solo se ti serve per forza un MP4.')),
+      [{ label: 'Annulla', value: false }, { label: 'Esporta', value: true, pri: true }]);
+    if (!ok) return;
+    const bitrate = st.quality === 'alta' ? (P.w * P.h > 3e6 ? 20e6 : 8e6) : 2.5e6;
+    if (st.mode === 'tempo') {
+      const c = mkCanvas(P.w & ~1, P.h & ~1); busy(true, 'Registrazione del video…');
+      try { const blob = await vPlay(P, c, { record: true, mime: mimeRT, bitrate, onTime: t => busy(true, `Registrazione del video… ${t.toFixed(1)} / ${tot.toFixed(1)} s`) }); if (blob) await downloadBlob(blob, 'montaggio' + (mimeRT.startsWith('video/mp4') ? '.mp4' : '.webm')); return blob; }
+      catch (e) { toast('Esportazione non riuscita: ' + e.message, true); } finally { busy(false); }
+      return;
+    }
+    busy(true, 'Preparazione del video…'); const t0 = performance.now();
+    try {
+      const blob = await vExportFast(P, { bitrate, onProgress: (q, what) => busy(true, what === 'audio' ? 'Preparazione dell’audio…' : `Preparazione del video… ${Math.round(q * 100)}%`) });
+      if (blob) { await downloadBlob(blob, 'montaggio.webm'); toast(`Video pronto in ${((performance.now() - t0) / 1000).toFixed(1)} s (durata ${tot.toFixed(1)} s)`); }
+      return blob;
+    } catch (e) { toast('Esportazione non riuscita: ' + e.message, true); }
+    finally { busy(false); }
+  };
+}
+
+/* ---- 63_gen19.js ---- */
+/* ===================== 1.9 — Generazione da testo gratuita più affidabile =====================
+   Tre servizi gratuiti, provati uno dopo l'altro (modo «Automatico»):
+   1) Pollinations (senza registrazione); 2) AI Horde (rete di volontari, anonima, a volte con un po' di coda);
+   3) Hugging Face (serve un codice gratuito dell'account). Il testo e la misura vanno solo al servizio usato. */
+const FG_DEF = { ok: false, provider: 'auto', url: 'https://image.pollinations.ai/prompt/{prompt}?width={w}&height={h}&seed={seed}&nologo=true', token: '', hordeKey: '', hfToken: '', hfModel: 'black-forest-labs/FLUX.1-schnell' };
+FreeGen.load = function () { try { return Object.assign({}, FG_DEF, JSON.parse(localStorage.getItem('tav_freegen') || '{}')); } catch (e) { return { ...FG_DEF }; } };
+FreeGen.names = { pollinations: 'Pollinations', horde: 'AI Horde', hf: 'Hugging Face' };
+FreeGen.order = function (s) { if (s.provider && s.provider !== 'auto') return [s.provider]; const o = ['pollinations', 'horde']; if (s.hfToken) o.push('hf'); return o; };
+FreeGen.wait = ms => new Promise(r => setTimeout(r, ms));
+FreeGen.timed = async function (p, ms, what) { let t; try { return await Promise.race([p, new Promise((_, rej) => t = setTimeout(() => rej(new Error(what + ' non ha risposto in tempo')), ms))]); } finally { clearTimeout(t); } };
+FreeGen.pollinations = async function (s, prompt, w, hh, seed) { return await FreeGen.timed(FreeGen.fetchImage(FreeGen.build(s, prompt, w, hh, seed)), 120000, 'Pollinations'); };
+FreeGen.horde = async function (s, prompt, w, hh, seed, status) {
+  const base = 'https://aihorde.net/api/v2', key = s.hordeKey || '0000000000', hd = { 'Content-Type': 'application/json', apikey: key, 'Client-Agent': 'TavolozzaStudio:' + (typeof TAV_VERSION !== 'undefined' ? TAV_VERSION : '1.9') + ':nessuno' };
+  /* gli utenti anonimi hanno immagini fino a circa 512 × 512: poi si ingrandisce */
+  const maxA = s.hordeKey ? 1024 * 1024 : 512 * 512, k = Math.min(1, Math.sqrt(maxA / (w * hh))), W = Math.max(64, Math.floor(w * k / 64) * 64), H = Math.max(64, Math.floor(hh * k / 64) * 64);
+  const r = await fetch(base + '/generate/async', { method: 'POST', headers: hd, body: JSON.stringify({ prompt, params: { width: W, height: H, steps: 25, n: 1, cfg_scale: 7, sampler_name: 'k_euler_a', seed: String(seed) }, nsfw: false, censor_nsfw: true, r2: true, trusted_workers: false, slow_workers: true }) });
+  const j = await r.json().catch(() => ({})); if (!r.ok || !j.id) throw new Error('AI Horde: ' + (j.message || 'errore ' + r.status));
+  const id = j.id, t0 = Date.now();
+  try {
+    while (true) {
+      await FreeGen.wait(4000);
+      if (Date.now() - t0 > 600000) throw new Error('AI Horde: coda troppo lunga, riprova più tardi');
+      const c = await (await fetch(base + '/generate/check/' + id, { headers: { 'Client-Agent': hd['Client-Agent'] } })).json();
+      if (c.faulted) throw new Error('AI Horde: generazione non riuscita');
+      if (c.is_possible === false) throw new Error('AI Horde: nessun computer disponibile per questa richiesta');
+      if (c.done) break;
+      status && status(`AI Horde: in coda (posto ${c.queue_position ?? '?'}, circa ${Math.max(1, Math.round((c.wait_time || 0)))} s)`);
+    }
+    const st = await (await fetch(base + '/generate/status/' + id, { headers: { 'Client-Agent': hd['Client-Agent'] } })).json();
+    const g = st.generations && st.generations[0]; if (!g || !g.img) throw new Error('AI Horde: nessuna immagine ricevuta');
+    if (g.censored) throw new Error('AI Horde: immagine bloccata dal filtro del servizio');
+    const src = /^https?:/.test(g.img) ? g.img : 'data:image/webp;base64,' + g.img;
+    return await FreeGen.fetchImage(src);
+  } catch (e) { fetch(base + '/generate/status/' + id, { method: 'DELETE', headers: { 'Client-Agent': hd['Client-Agent'] } }).catch(() => { }); throw e; }
+};
+FreeGen.hf = async function (s, prompt, w, hh, seed) {
+  if (!s.hfToken) throw new Error('Hugging Face: manca il codice gratuito (token)');
+  const W = Math.max(256, Math.round(w / 64) * 64), H = Math.max(256, Math.round(hh / 64) * 64);
+  const r = await FreeGen.timed(fetch('https://router.huggingface.co/hf-inference/models/' + (s.hfModel || FG_DEF.hfModel), { method: 'POST', headers: { Authorization: 'Bearer ' + s.hfToken, 'Content-Type': 'application/json', Accept: 'image/png' }, body: JSON.stringify({ inputs: prompt, parameters: { width: W, height: H, seed } }) }), 180000, 'Hugging Face');
+  if (!r.ok) { let m = ''; try { m = (await r.json()).error; } catch (e) { } throw new Error('Hugging Face: ' + (m || 'errore ' + r.status)); }
+  return await blobImgCanvas(await r.blob());
+};
+/* prova i servizi in ordine; restituisce { canvas, service } oppure lancia un errore con l'elenco dei tentativi */
+FreeGen.generate = async function (s, prompt, w, hh, seed, status) {
+  const errs = [];
+  for (const p of FreeGen.order(s)) {
+    status && status('Generazione con ' + FreeGen.names[p] + '…');
+    try { const c = await FreeGen[p](s, prompt, w, hh, seed, status); if (c && c.width) return { canvas: c, service: FreeGen.names[p] }; }
+    catch (e) { errs.push(e.message || String(e)); }
+  }
+  const er = new Error(errs.join(' · ') || 'nessun servizio'); er.all = errs; throw er;
+};
+freeGenSettings = async function (first) {
+  const s = FreeGen.load(), stop = e => e.stopPropagation();
+  const inp = (k, type = 'text', ph = '') => { const i = h('input', { type, value: s[k] || '', placeholder: ph, style: { width: '330px' } }); i.oninput = () => s[k] = i.value.trim(); i.onkeydown = stop; return i; };
+  const body = h('div', { style: { display: 'flex', flexDirection: 'column', gap: '8px', width: '480px', lineHeight: '1.5' } },
+    h('p', null, 'La generazione da testo usa servizi esterni gratuiti. A quel servizio vanno solo il testo che scrivi e la misura dell’immagine; nessun’altra immagine o dato tuo.'),
+    ctlSelect('Servizio', s.provider, [['auto', 'Automatico: prova uno dopo l’altro (consigliata)'], ['pollinations', 'Solo Pollinations'], ['horde', 'Solo AI Horde'], ['hf', 'Solo Hugging Face']], v => s.provider = v),
+    h('p', { style: { color: 'var(--tx2)' } }, 'Pollinations è il più veloce. AI Horde è una rete di volontari: funziona anche senza registrazione ma a volte c’è da aspettare in coda (si vede l’attesa). Hugging Face chiede un account gratuito e un codice (token) di lettura.'),
+    h('div', { class: 'frow' }, h('label', null, 'Pollinations: indirizzo'), inp('url')),
+    h('div', { class: 'frow' }, h('label', null, 'Pollinations: codice'), inp('token', 'password', 'facoltativo')),
+    h('div', { class: 'frow' }, h('label', null, 'AI Horde: chiave'), inp('hordeKey', 'password', 'facoltativa (vuota = anonimo)')),
+    h('div', { class: 'frow' }, h('label', null, 'Hugging Face: codice'), inp('hfToken', 'password', 'facoltativo')),
+    h('div', { class: 'frow' }, h('label', null, 'Hugging Face: modello'), inp('hfModel')),
+    h('p', { style: { color: 'var(--tx2)' } }, 'Sono servizi gratuiti senza garanzie: se nessuno risponde, per riempire una selezione puoi usare «Riempimento in base al contenuto», che lavora sul computer.'));
+  const r = await dialog('Generazione gratuita online', body, [{ label: first ? 'Attiva' : 'Salva', value: true, pri: true }, { label: 'Annulla', value: null }]);
+  if (r) { s.ok = true; FreeGen.save(s); return true; } return false;
+};
+freeGenerate = async function (intoSelection) {
+  const d = App.doc; if (!d) return;
+  let s = FreeGen.load(); if (!s.ok) { if (!await freeGenSettings(true)) return; s = FreeGen.load(); }
+  const prompt = await aiPromptDlg(intoSelection ? 'Riempimento generativo gratuito' : 'Genera immagine (gratuito)', intoSelection ? 'Cosa vuoi dentro la selezione? (crea un’immagine nuova, non continua la foto)' : 'Cosa vuoi nell’immagine?', 'es. un vaso di fiori su un tavolo di legno'); if (!prompt) return;
+  const b = intoSelection && d.selection ? selBounds(d) : { x: 0, y: 0, w: d.w, h: d.h };
+  const k = Math.min(1, 1024 / Math.max(b.w, b.h)), w = Math.max(64, Math.round(b.w * k)), hh = Math.max(64, Math.round(b.h * k));
+  busy(true, 'Generazione gratuita…'); let res = null, err = null;
+  try { res = await FreeGen.generate(s, prompt, w, hh, Math.floor(Math.random() * 1e6), m => busy(true, m)); }
+  catch (e) { err = e; } finally { busy(false); }
+  if (res) { aiResultLayer(d, 'Generato: ' + prompt.slice(0, 30), res.canvas, b, intoSelection ? d.selection : null); toast('Immagine generata con ' + res.service); return; }
+  const msg = 'Nessun servizio gratuito ha risposto: ' + (err ? err.message : '');
+  if (intoSelection && d.selection) {
+    const r = await dialog('Generazione non riuscita', h('div', { style: { width: '420px', lineHeight: '1.5' } }, msg, h('p', null, 'Vuoi riempire la selezione con «Riempimento in base al contenuto» (lavora sul computer, senza internet)?')), [{ label: 'Riempi in base al contenuto', value: true, pri: true }, { label: 'Chiudi', value: false }]);
+    if (r) contentAwareFill();
+  } else toast(msg, true);
+};
 </script>
 </body>
 </html>

@@ -1,12 +1,12 @@
 {
  "app": "tavolozza",
- "versione": "1.7.0",
+ "versione": "1.8.0",
  "motore": 1,
- "data": "2026-11-27",
- "note": "Versione 1.7: quasi tutto quello che c'è in Photoshop. Nuovi strumenti (cornice, rimuovi, tavola da disegno, sezioni), 36 filtri nuovi, forme e maschere vettoriali, testo in paragrafo, profili CMYK veri, misurazioni, metodo pila, stili e molto altro.",
+ "data": "2026-11-30",
+ "note": "Filtri neurali locali, super zoom, cielo e soggetto senza AI, librerie; modifica a 16 e 32 bit con HDR; montaggio video con audio e transizioni; scene 3D con modelli, materiali, luci e ombre.",
  "pc": {
   "file": {
-   "Tavolozza.html": "20bdae5ddf709a45b1a8aad2585c0d89a240831368d2a38ffffb005f7958692f"
+   "Tavolozza.html": "b7e88bbf6eb877f1ef92dd8aaa1accc8bb2d7b0ed66e9e7cd8b8f2545d39ea36"
   }
  }
 }

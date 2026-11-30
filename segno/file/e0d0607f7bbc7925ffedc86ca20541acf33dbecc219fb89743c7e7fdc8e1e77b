@@ -79,12 +79,12 @@ select { height: 22px; background: var(--campo); border: 1px solid #151515; bord
 #coloriMini .ico svg { width: 12px; height: 12px; }
 
 /* area di lavoro */
-#lavoro { position: relative; display: grid; grid-template-columns: 18px 1fr; grid-template-rows: 18px 1fr; min-width: 0; min-height: 0; background: var(--tela); }
+#lavoro { position: relative; display: grid; grid-template-columns: 18px 1fr; grid-template-rows: 26px 18px 1fr; min-width: 0; min-height: 0; background: var(--tela); }
 #righelloAngolo { background: #2d2d2d; border-right: 1px solid #222; border-bottom: 1px solid #222; }
 #righelloO, #righelloV { display: block; width: 100%; height: 100%; background: #2d2d2d; }
 #righelloO { cursor: s-resize; }
 #righelloV { cursor: e-resize; }
-#lavoro.senzaRighelli { grid-template-columns: 0 1fr; grid-template-rows: 0 1fr; }
+#lavoro.senzaRighelli { grid-template-columns: 0 1fr; grid-template-rows: 26px 0 1fr; }
 #tela { position: relative; overflow: hidden; min-width: 0; min-height: 0; }
 #tela canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 #tela #sotto, #tela #sopra { pointer-events: none; }
@@ -92,8 +92,8 @@ select { height: 22px; background: var(--campo); border: 1px solid #151515; bord
 #editorTesto.attivo { display: block; }
 
 /* pannelli */
-.schede { display: flex; position: sticky; top: 0; z-index: 3; background: #262626; border-bottom: 1px solid var(--bordo); }
-.scheda { padding: 7px 10px; cursor: pointer; color: var(--tenue); border-right: 1px solid #1d1d1d; }
+.schede { display: flex; flex-wrap: wrap; position: sticky; top: 0; z-index: 3; background: #262626; border-bottom: 1px solid var(--bordo); }
+.scheda { padding: 6px 8px; cursor: pointer; color: var(--tenue); border-right: 1px solid #1d1d1d; }
 .scheda:hover { color: var(--testo); }
 .scheda.attiva { background: var(--pannello); color: #fff; box-shadow: inset 0 2px 0 var(--accento); }
 #pannelli { background: var(--pannello); border-left: 1px solid var(--bordo); overflow-y: auto; overflow-x: hidden; }
@@ -167,3 +167,60 @@ input[type=range] { accent-color: var(--accento); height: 14px; }
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-thumb { background: #4a4a4a; border: 2px solid var(--pannello); border-radius: 5px; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* schede dei documenti */
+#schedeDoc { grid-column: 1 / -1; display: flex; align-items: stretch; background: #262626; border-bottom: 1px solid var(--bordo); overflow: hidden; min-width: 0; }
+.schedaDoc { display: flex; align-items: center; gap: 8px; padding: 0 8px 0 12px; max-width: 220px; min-width: 90px; border-right: 1px solid #1d1d1d; color: var(--tenue); cursor: default; }
+.schedaDoc .n { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.schedaDoc .x { width: 16px; height: 16px; line-height: 15px; text-align: center; border-radius: 3px; color: #888; }
+.schedaDoc .x:hover { background: #555; color: #fff; }
+.schedaDoc:hover { color: var(--testo); }
+.schedaDoc.attiva { background: var(--tela); color: #fff; box-shadow: inset 0 2px 0 var(--accento); }
+.schedaNuova { width: 28px; display: flex; align-items: center; justify-content: center; color: var(--tenue); font-size: 16px; cursor: pointer; }
+.schedaNuova:hover { color: #fff; background: #333; }
+
+/* testo su tracciato: riquadro di scrittura */
+#editorTesto.suTracciato { background: rgba(30,30,30,.9); border: 1px solid var(--accento); border-radius: 3px; padding: 1px 5px; color: #fff !important; caret-color: #fff; }
+
+/* aspetto */
+.aspetto { display: flex; flex-direction: column; gap: 1px; margin-bottom: 6px; }
+.aspT { color: var(--tenue); padding: 2px 0 4px; }
+.aspR { display: flex; align-items: center; gap: 6px; min-height: 24px; padding: 0 4px; background: #2b2b2b; cursor: pointer; }
+.aspR:hover { background: var(--hover); }
+.aspR .n { width: 88px; color: #cfcfcf; flex: none; }
+.aspR.fx .n { flex: 1; width: auto; }
+.aspR .v { color: var(--accento); font-style: italic; }
+.aspR .ico { width: 20px; height: 20px; }
+.aspR .qc { display: inline-block; width: 14px; height: 14px; border: 1px solid #111; vertical-align: -3px; }
+.vuoto { color: var(--tenue); padding: 6px 2px; line-height: 1.4; }
+.barraPan select { max-width: 150px; }
+
+/* simboli */
+.simboli { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.simb { width: 52px; height: 52px; background: #e8e8e8; border: 1px solid #111; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.simb svg { max-width: 44px; max-height: 44px; }
+.simb.attivo { outline: 2px solid var(--accento); }
+.barraPan { display: flex; flex-wrap: wrap; gap: 4px; }
+
+/* pennelli */
+.pennelli { display: flex; flex-direction: column; gap: 2px; margin: 6px 0; }
+.pennTipo { color: var(--tenue); font-size: 10px; text-transform: uppercase; letter-spacing: .04em; margin: 6px 0 2px; }
+.penn { display: flex; align-items: center; gap: 8px; padding: 2px 4px; cursor: pointer; border: 1px solid transparent; }
+.penn:hover { background: var(--hover); }
+.penn.attivo { border-color: var(--accento); background: #2c3a52; }
+.penn .ant { width: 110px; height: 26px; flex: none; background: #262626; }
+.penn .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* modifica di un simbolo */
+.bandaSimbolo { position: absolute; left: 50%; top: 52px; transform: translateX(-50%); z-index: 6; background: #2c3a52; border: 1px solid var(--accento); border-radius: 4px; padding: 6px 10px; display: flex; gap: 10px; align-items: center; box-shadow: 0 4px 16px rgba(0,0,0,.4); }
+
+/* stampa */
+#areaStampa { display: none; }
+@media print {
+  html, body { height: auto; overflow: visible; background: #fff; }
+  body > *:not(#areaStampa) { display: none !important; }
+  #areaStampa { display: block; }
+  .paginaStampa { break-after: page; overflow: hidden; background: #fff; }
+  .paginaStampa:last-child { break-after: auto; }
+  .paginaStampa svg { display: block; }
+}

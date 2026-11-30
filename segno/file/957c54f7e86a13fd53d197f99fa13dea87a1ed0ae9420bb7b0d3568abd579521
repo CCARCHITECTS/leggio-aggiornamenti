@@ -17,6 +17,7 @@
   <div id="corpo">
     <div id="strumenti"></div>
     <div id="lavoro">
+      <div id="schedeDoc"></div>
       <div id="righelloAngolo"></div>
       <canvas id="righelloO"></canvas>
       <canvas id="righelloV"></canvas>

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plastico</title>
+<style>
+:root {
+  --sfondo: #e9e7e2; --pannello: #f6f5f2; --bordo: #cbc7bd; --testo: #222; --tenue: #6d6a62;
+  --accento: #e9622b; --blu: #2f6fe4; --barra: #efeeea;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 13px "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--testo); background: var(--sfondo); overflow: hidden; user-select: none; }
+#app { display: grid; grid-template-rows: 28px 44px auto 1fr 30px; grid-template-columns: 1fr 280px; height: 100%; }
+#schede { grid-row: 3; grid-column: 1 / 2; display: none; gap: 2px; padding: 3px 6px 0; background: var(--barra); border-bottom: 1px solid var(--bordo); }
+#schede button { font: inherit; border: 1px solid var(--bordo); border-bottom: 0; background: #e3e1db; padding: 3px 12px; border-radius: 4px 4px 0 0; cursor: pointer; }
+#schede button.attiva, #schede button:hover { background: #fff; }
+#menuContesto { position: fixed; display: none; z-index: 60; min-width: 220px; background: #fff; border: 1px solid var(--bordo); box-shadow: 0 6px 18px rgba(0,0,0,.15); padding: 4px 0; border-radius: 4px; }
+#menuContesto.visibile { display: block; }
+#menuContesto .riga { padding: 6px 16px; cursor: default; }
+#menuContesto .riga:hover { background: var(--blu); color: #fff; }
+.campioni { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-bottom: 8px; }
+.campione { aspect-ratio: 1; border: 1px solid #bdb9ae; border-radius: 4px; cursor: pointer; padding: 0; }
+.campione.scelto { outline: 2px solid var(--accento); outline-offset: 1px; }
+.campo { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0; }
+.campo input:not([type=checkbox]):not([type=radio]), .campo select { flex: 1; min-width: 0; font: inherit; }
+.campo input[type=color] { flex: none; width: 44px; height: 24px; padding: 0; }
+button.piccolo { font: inherit; font-size: 12px; padding: 2px 8px; border: 1px solid var(--bordo); background: #fff; border-radius: 3px; cursor: pointer; margin-left: 3px; }
+button.piccolo:hover { border-color: var(--blu); }
+.riga-bottoni { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.voce-lista { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; border-bottom: 1px solid #ebe9e3; }
+.voce-albero { padding: 3px 6px; cursor: pointer; border-radius: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.voce-albero:hover { background: #e6edfb; }
+.modificabile { cursor: pointer; }
+.modificabile:hover { text-decoration: underline; }
+.editor { border-top: 1px solid #e4e1da; padding-top: 6px; }
+input.largo { width: 100%; font: inherit; padding: 5px 8px; border: 1px solid var(--bordo); border-radius: 4px; }
+#stampa { display: none; }
+#render { position: fixed; inset: 0; z-index: 70; background: #2b2d31; display: flex; flex-direction: column; }
+#render[hidden] { display: none; }
+#geo { position: fixed; inset: 0; z-index: 70; background: #2b2d31; display: flex; flex-direction: column; } #geo[hidden] { display: none; }
+#geoRiquadro { position: absolute; border: 2px solid #e9622b; box-shadow: 0 0 0 9999px rgba(0,0,0,.25); pointer-events: none; }
+.geo-attr { position: absolute; right: 6px; bottom: 4px; font-size: 11px; background: rgba(255,255,255,.8); padding: 1px 5px; }
+.render-barra { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 8px 12px; background: #f4f3ef; border-bottom: 1px solid var(--bordo); font-size: 13px; }
+.render-barra label { display: flex; gap: 6px; align-items: center; }
+.render-area { flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+#tavole { position: fixed; inset: 0; z-index: 65; background: #e4e3df; display: flex; flex-direction: column; }
+#tavole[hidden] { display: none; }
+.tav-barra { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 8px 12px; background: #f4f3ef; border-bottom: 1px solid var(--bordo); font-size: 13px; }
+.tav-barra .sep { width: 1px; height: 22px; background: var(--bordo); }
+.tav-barra label { display: flex; gap: 6px; align-items: center; }
+.tav-corpo { flex: 1; display: grid; grid-template-columns: 1fr 260px; min-height: 0; }
+.tav-area { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.tav-prop { background: #fff; border-left: 1px solid var(--bordo); padding: 10px 12px; overflow: auto; font-size: 13px; }
+.tav-prop h4 { margin: 8px 0 6px; }
+.tav-prop .campo { display: block; margin-bottom: 6px; }
+.tav-prop .campo input, .tav-prop .campo textarea, .tav-prop .campo select { width: 100%; box-sizing: border-box; }
+.tav-prop .riga2 { display: flex; gap: 8px; } .tav-prop .riga2 > * { flex: 1; }
+.tav-foglio { position: relative; background: #fff; box-shadow: 0 3px 18px rgba(0,0,0,.25); font-family: "Segoe UI", Arial, sans-serif; color: #222; }
+.tav-margine { position: absolute; border: 1px solid #555; pointer-events: none; }
+.tav-el { position: absolute; cursor: move; }
+.tav-el img { width: 100%; height: 100%; display: block; object-fit: fill; user-select: none; }
+.tav-el.bordo { outline: 1px solid #888; }
+.tav-el.scelto { outline: 2px solid var(--blu); }
+.tav-did { position: absolute; left: 0; white-space: nowrap; color: #333; }
+.tav-testo { white-space: pre-wrap; line-height: 1.25; }
+.tav-maniglia { position: absolute; right: -6px; bottom: -6px; width: 11px; height: 11px; background: var(--blu); border: 2px solid #fff; cursor: nwse-resize; }
+.tav-cartiglio { position: absolute; display: grid; grid-template-columns: 1.1fr 1.4fr 1fr; grid-template-rows: repeat(3, 1fr); border: 1px solid #333; }
+.tav-cartiglio > div { border: 0.5px solid #888; padding: 0.2em 0.5em; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.tav-cartiglio span { font-size: .75em; color: #666; }
+.report { max-height: 60vh; overflow: auto; min-width: 420px; } .report h4 { margin: 12px 0 4px; } .report th { text-align: left; color: #666; font-weight: 500; }
+#fotoEditor { position: absolute; inset: 0; z-index: 5; } #fotoEditor svg { position: absolute; inset: 0; width: 100%; height: 100%; } #fotoEditor circle { cursor: move; }
+.foto-barra { position: absolute; left: 8px; top: 8px; right: 8px; background: rgba(255,255,255,.93); padding: 6px 10px; border-radius: 4px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 12px; }
+#vista.carta { background: #fbf8f0 !important; }
+.lib-cat { margin: 8px 0 4px; font-size: 12px; color: #555; } .lib-voci { display: flex; flex-wrap: wrap; gap: 4px; } .lib-voci .piccolo { margin: 0; }
+.render-area canvas { box-shadow: 0 4px 24px rgba(0,0,0,.5); background: #fff; }
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body { background: #fff; overflow: visible; }
+  #app, #dialogo, #aggiornamento, #menuContesto, #render, #tavole, #geo { display: none !important; }
+  body.stampa-tavole #stampa { display: block; }
+  .tav-pagina { position: relative; overflow: hidden; break-after: page; }
+  .tav-pagina .tav-foglio { box-shadow: none !important; }
+  #stampa { display: block; }
+  .foglio { display: flex; flex-direction: column; align-items: center; }
+  .cartiglio { margin-top: 6mm; width: 100%; display: flex; justify-content: space-between; border-top: 0.4mm solid #000; padding-top: 2mm; font-size: 10pt; }
+}
+#testa { grid-column: 1 / 3; display: flex; align-items: center; background: var(--pannello); border-bottom: 1px solid var(--bordo); padding-left: 8px; gap: 6px; }
+#logo svg { width: 18px; height: 18px; display: block; }
+#menu { display: flex; height: 100%; }
+#menu .voce { position: relative; padding: 0 10px; display: flex; align-items: center; cursor: default; border-radius: 3px; }
+#menu .voce:hover, #menu.aperto .voce.su { background: #dfddd6; }
+.tendina { display: none; position: absolute; top: 27px; left: 0; min-width: 240px; background: #fff; border: 1px solid var(--bordo); box-shadow: 0 6px 18px rgba(0,0,0,.15); padding: 4px 0; z-index: 50; border-radius: 4px; }
+#menu.aperto .voce.su .tendina { display: block; }
+.tendina .riga { display: flex; justify-content: space-between; padding: 6px 16px 6px 22px; gap: 20px; }
+.tendina .riga:hover { background: var(--blu); color: #fff; }
+.tendina .riga:hover kbd { color: #dde6fb; }
+.tendina kbd { font: inherit; color: var(--tenue); }
+.tendina hr { border: 0; border-top: 1px solid #e4e1da; margin: 4px 0; }
+#titoloFile { margin-left: auto; margin-right: 12px; color: var(--tenue); }
+#barra { grid-column: 1 / 3; display: flex; align-items: center; gap: 2px; padding: 0 6px; background: var(--barra); border-bottom: 1px solid var(--bordo); overflow-x: auto; }
+.bt { width: 36px; height: 36px; border: 1px solid transparent; background: none; border-radius: 5px; padding: 5px; color: #2a2a2a; cursor: pointer; flex: none; }
+.bt svg { width: 24px; height: 24px; display: block; }
+.bt:hover { background: #fff; border-color: var(--bordo); }
+.bt.attivo { background: #fde3d6; border-color: var(--accento); }
+.sep { width: 1px; height: 26px; background: var(--bordo); margin: 0 5px; flex: none; }
+#vista { grid-row: 4; grid-column: 1 / 2; position: relative; background: linear-gradient(#d6e0e9 0%, #eef1f3 55%, #f5f4f0 100%); overflow: hidden; cursor: crosshair; }
+#vista[data-strumento="seleziona"] { cursor: default; }
+#vista[data-strumento="orbita"], #vista[data-strumento="panoramica"] { cursor: grab; }
+#vista canvas { position: absolute; left: 0; top: 0; }
+#vista canvas.sovrapposto { pointer-events: none; }
+#vassoio { grid-row: 3 / 5; grid-column: 2; background: var(--pannello); border-left: 1px solid var(--bordo); overflow-y: auto; }
+.pannello { border-bottom: 1px solid var(--bordo); }
+.pannello h3 { margin: 0; padding: 8px 10px; font-size: 12px; font-weight: 600; background: #ebe9e3; cursor: pointer; display: flex; justify-content: space-between; }
+.pannello h3::after { content: "▾"; color: var(--tenue); }
+.pannello.chiuso h3::after { content: "▸"; }
+.pannello.chiuso .corpo { display: none; }
+.pannello .corpo { padding: 8px 12px; line-height: 1.45; }
+.pannello p { margin: 3px 0; }
+.tenue { color: var(--tenue); }
+#nomeStrumento { font-weight: 600; margin-bottom: 4px; }
+#vassoio .viste { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+#vassoio .viste button { padding: 5px 0; border: 1px solid var(--bordo); background: #fff; border-radius: 4px; cursor: pointer; font: inherit; }
+#vassoio .viste button:hover { border-color: var(--blu); }
+#stato { grid-row: 5; grid-column: 1 / 3; display: flex; align-items: center; gap: 10px; padding: 0 8px; background: var(--pannello); border-top: 1px solid var(--bordo); }
+#suggerimento { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #3b3a36; }
+#vcbEtichetta { color: var(--tenue); }
+#vcb { width: 180px; height: 22px; border: 1px solid var(--bordo); border-radius: 3px; padding: 0 6px; font: inherit; background: #fff; }
+#vcb.errore { background: #ffd9d3; }
+#unita { height: 22px; font: inherit; }
+#dialogo, #aggiornamento { position: fixed; display: none; z-index: 100; }
+#dialogo { inset: 0; background: rgba(30,30,30,.25); align-items: center; justify-content: center; }
+#dialogo.visibile { display: flex; }
+#dialogo .scatola { background: #fff; border-radius: 8px; padding: 18px 20px 14px; min-width: 340px; max-width: 560px; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+#dialogo .bottoni { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; }
+button.primario, #dialogo button, #aggiornamento button { font: inherit; padding: 6px 14px; border-radius: 4px; border: 1px solid var(--bordo); background: #fff; cursor: pointer; }
+#dialogo button.primario, #aggiornamento button.installa { background: var(--accento); border-color: var(--accento); color: #fff; }
+table.tasti { border-collapse: collapse; margin-top: 8px; }
+table.tasti td { padding: 3px 10px 3px 0; }
+table.tasti td:nth-child(odd) { font-weight: 600; white-space: nowrap; }
+.info-logo { display: flex; gap: 14px; align-items: center; }
+.info-logo svg { width: 48px; height: 48px; }
+#aggiornamento { right: 276px; bottom: 44px; background: #fff; border: 1px solid var(--bordo); border-left: 4px solid var(--accento); border-radius: 6px; padding: 12px 14px; box-shadow: 0 8px 26px rgba(0,0,0,.18); max-width: 380px; }
+#aggiornamento.visibile { display: block; }
+#aggiornamento .bottoni { display: flex; gap: 8px; margin-top: 10px; }
+#versione { color: var(--tenue); font-size: 11px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="testa"><span id="logo"></span><div id="menu"></div><span id="titoloFile"></span></div>
+  <div id="barra"></div>
+  <div id="schede"></div>
+  <div id="vista" data-strumento="seleziona"></div>
+  <div id="vassoio">
+    <div class="pannello" id="pInfo"><h3>Informazioni elemento</h3><div class="corpo" id="info"></div></div>
+    <div class="pannello" id="pIstr"><h3>Istruzioni</h3><div class="corpo"><div id="nomeStrumento"></div><div id="istruzioni"></div></div></div>
+    <div class="pannello" id="pMat"><h3>Materiali</h3><div class="corpo" id="materiali"></div></div>
+    <div class="pannello chiuso" id="pLib"><h3>Libreria</h3><div class="corpo" id="libreriaPan"></div></div>
+    <div class="pannello" id="pComp"><h3>Componenti</h3><div class="corpo" id="componenti"></div></div>
+    <div class="pannello" id="pTag"><h3>Tag</h3><div class="corpo" id="tag"></div></div>
+    <div class="pannello chiuso" id="pStr"><h3>Struttura</h3><div class="corpo" id="struttura"></div></div>
+    <div class="pannello chiuso" id="pScene"><h3>Scene</h3><div class="corpo" id="scenePan"></div></div>
+    <div class="pannello chiuso" id="pOmbre"><h3>Ombre e sole</h3><div class="corpo" id="ombrePan"></div></div>
+    <div class="pannello chiuso" id="pNuv"><h3>Nuvole di punti</h3><div class="corpo" id="nuvolePan"></div></div>
+    <div class="pannello chiuso" id="pSez"><h3>Sezioni</h3><div class="corpo" id="sezioniPan"></div></div>
+    <div class="pannello chiuso" id="pViste"><h3>Viste</h3><div class="corpo"><div class="viste">
+      <button onclick="app.vista.vistaStandard('iso')">Iso</button><button onclick="app.vista.vistaStandard('alto')">Alto</button>
+      <button onclick="app.vista.vistaStandard('fronte')">Fronte</button><button onclick="app.vista.vistaStandard('destra')">Destra</button>
+      <button onclick="app.vista.vistaStandard('retro')">Retro</button><button onclick="app.vista.vistaStandard('sinistra')">Sinistra</button>
+      <button onclick="app.vista.vistaStandard('basso')">Basso</button><button onclick="app.vista.zoomEstensioni()">Tutto</button>
+    </div></div></div>
+    <div class="pannello" id="pVer"><h3>Plastico</h3><div class="corpo"><div id="versione"></div><div class="tenue">CC architects</div></div></div>
+  </div>
+  <div id="stato">
+    <span id="suggerimento"></span>
+    <span id="vcbEtichetta">Misure</span><input id="vcb" autocomplete="off" spellcheck="false">
+    <select id="unita" title="Unità di misura"><option value="mm">mm</option><option value="cm">cm</option><option value="m">m</option></select>
+  </div>
+</div>
+<div id="menuContesto"></div>
+<div id="stampa"></div>
+<div id="render" hidden></div>
+<div id="geo" hidden></div>
+<div id="tavole" hidden></div>
+<div id="dialogo"><div class="scatola"><div class="testo"></div><div class="bottoni"></div></div></div>
+<div id="aggiornamento"><div class="testo"></div><div class="bottoni"><button class="installa">Installa e riavvia</button><button class="dopo">Più tardi</button></div></div>
+<script src="plastico.js"></script>
+</body>
+</html>

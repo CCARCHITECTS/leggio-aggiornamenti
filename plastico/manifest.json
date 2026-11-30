@@ -1,15 +1,16 @@
 {
  "app": "plastico",
- "versione": "0.4.0",
+ "versione": "0.5.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Seguimi, strumenti solidi (unione, sottrai, intersezione, taglia, guscio), terreni da curve di livello e a griglia con Modella terreno, report quantità con CSV.",
+ "note": "Libreria di modelli pronti, apertura delle nuvole LAZ ed E57, Seguimi, strumenti solidi, terreni, luogo del progetto con ombre reali, abbina foto, video tra le scene, stili a mano libera, componenti dinamici, report quantità, estensioni.",
  "pc": {
   "file": {
-   "LICENZE.txt": "724516bebebfc1b496f123c5da02d2961a84b8b9a8dfc69e8b0340ab38396f0f",
+   "LICENZE.txt": "dca9dff8c20fa81559e6925dee35124a62b788e557f0cc0b1b4388a1a4a2bd00",
    "ifc.js": "ea743e5bd2696fa332ac24db7c391c240ae791532557bd29ba5e8607756f80ae",
-   "index.html": "5b0d8c32ced271462b742242ddb7149d2ca116cfe7a7196b0829d07b08cb4cb9",
-   "plastico.js": "b24124807607de09980544085b50c9efa7d7ddfd92f05caee658660f20c6b4d9"
+   "index.html": "6a934fb46e3a987876f0e5f2e4f893a6c3cb78dc59530f752b76a7978436eb66",
+   "laz.js": "5ec133a8c65fcc0d323fc71e62aa1de9a9a76bc7dad1d37e4e221e5c88721d36",
+   "plastico.js": "154ff45a42e82ee3b1981836124977566d2b23de657b6f372d2beea2ab238cc7"
   }
  }
 }

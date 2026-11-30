@@ -1,14 +1,15 @@
 {
  "app": "plastico",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Gruppi e componenti, ruota, scala, offset, arco, quote e testi, materiali con texture, ombre, sezioni, scene, stili, importa DAE/OBJ/STL, esporta DAE/OBJ/STL/DXF, stampa in scala.",
+ "note": "Render fotorealistico, nuvole di punti (PLY, LAS, XYZ) con piano dalla nuvola, importazione IFC da Revit e Archicad, tavole e impaginazione con stampa e PDF in scala.",
  "pc": {
   "file": {
-   "LICENZE.txt": "b43515d75b61b913d053e990541d8f9f1db767aad5fa4125bdb2cd5776541dd1",
-   "index.html": "d1e49904d1f0e0852516a49a8e175e5aa11034c88f7f8f1e6a83c2e4ca78657f",
-   "plastico.js": "4458225c889424638ddf9011073669e47eeebfc0e0ce91d84f2622a78133e002"
+   "LICENZE.txt": "cd9f682ca90dd626bffddcc2bc3bbdaec0569c7bb73ebc11e0bf53cc98994bc2",
+   "ifc.js": "ea743e5bd2696fa332ac24db7c391c240ae791532557bd29ba5e8607756f80ae",
+   "index.html": "f39a937728c5d04a0ad967795246f527484b60c47faad532d2af2acfa4617277",
+   "plastico.js": "f621d863f3ca858b69ac7b4ab33fe84be5b98e61bb95ef807cf5e589fa53a0ea"
   }
  }
 }

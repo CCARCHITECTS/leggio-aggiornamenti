@@ -1,15 +1,15 @@
 {
  "app": "plastico",
- "versione": "0.3.0",
+ "versione": "0.4.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Render fotorealistico, nuvole di punti (PLY, LAS, XYZ) con piano dalla nuvola, importazione IFC da Revit e Archicad, tavole e impaginazione con stampa e PDF in scala.",
+ "note": "Seguimi, strumenti solidi (unione, sottrai, intersezione, taglia, guscio), terreni da curve di livello e a griglia con Modella terreno, report quantità con CSV.",
  "pc": {
   "file": {
-   "LICENZE.txt": "cd9f682ca90dd626bffddcc2bc3bbdaec0569c7bb73ebc11e0bf53cc98994bc2",
+   "LICENZE.txt": "724516bebebfc1b496f123c5da02d2961a84b8b9a8dfc69e8b0340ab38396f0f",
    "ifc.js": "ea743e5bd2696fa332ac24db7c391c240ae791532557bd29ba5e8607756f80ae",
-   "index.html": "f39a937728c5d04a0ad967795246f527484b60c47faad532d2af2acfa4617277",
-   "plastico.js": "f621d863f3ca858b69ac7b4ab33fe84be5b98e61bb95ef807cf5e589fa53a0ea"
+   "index.html": "5b0d8c32ced271462b742242ddb7149d2ca116cfe7a7196b0829d07b08cb4cb9",
+   "plastico.js": "b24124807607de09980544085b50c9efa7d7ddfd92f05caee658660f20c6b4d9"
   }
  }
 }

@@ -1,0 +1,14 @@
+{
+ "app": "plastico",
+ "versione": "0.1.0",
+ "motore": 1,
+ "data": "2026-11-30",
+ "note": "Prima versione: linee, rettangoli, cerchi, spingi/tira, sposta e copia, gomma, metro, agganci, salva/apri, OBJ/STL/PNG.",
+ "pc": {
+  "file": {
+   "LICENZE.txt": "b43515d75b61b913d053e990541d8f9f1db767aad5fa4125bdb2cd5776541dd1",
+   "index.html": "36def8d5081750baa1fe4add503bb2a1bb14fc7e7d60103f8f421919a5f4cca5",
+   "plastico.js": "b06e373d00cc31fb44ac37c6d31864d957bb7246bffbd7df5bb289214062b085"
+  }
+ }
+}

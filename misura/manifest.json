@@ -1,0 +1,21 @@
+{
+ "app": "misura",
+ "versione": "1.0.0",
+ "motore": 1,
+ "data": "2026-11-30",
+ "note": "Prima versione: computo metrico estimativo, elenco prezzi e analisi, importazione di prezzari e file XPWE, libretto delle misure, registro, SAL e certificati di pagamento, quadro economico, 15 stampe in PDF ed esportazione Excel.",
+ "pc": {
+  "file": {
+   "assets/core-b35iMLeV.js": "ada02ee5c5efb6042405d571333db17eed87593fa7efb6f07effea39fe2b32c9",
+   "assets/dist-js-BVnfSihy.js": "ac073fa92809e82a22c7787d85ad3e722e6f75ced44c02105daec04c5e4c8451",
+   "assets/html2canvas.esm-DXEQVQnt.js": "7b07a9ca175c614e8e7de447198d35b0d161dd50db2c63b5f7fd6ea0e1e876f2",
+   "assets/index-CeIxp8dq.js": "27767da18c160c1725c78006fc3d4d4933f6c5dad9f108ca878eca5a59cea696",
+   "assets/index-u4G40OI3.css": "4e1ff173770a4cab4377f19e7fe9f193f8ba2fa05c9a751009ee86301f68e4c2",
+   "assets/index.es-LKd53MoX.js": "65827d2254d0aa4b705eb4c250fc8f9adea880759ed1848eb2d17f49b10b5e81",
+   "assets/purify.es-DxdA0B9h.js": "d47511346960b1210a33e678ff8cdb15777bc462404cb2c3a4eb6996f4e9ada2",
+   "assets/window-BLIh1fjo.js": "04e713748ee2c1e4f526b167db55950b0ee1e402a767b59cc63b4064777e73ad",
+   "index.html": "f105e8379d9c439fc1e294c5df797c24e2438ef799a600b1f94eea8a29272c7d",
+   "versione.json": "f273884966968024d28633cd257835626fb10bbe0794580f11cdb04dd8a9bda6"
+  }
+ }
+}

@@ -224,3 +224,10 @@ input[type=range] { accent-color: var(--accento); height: 14px; }
   .paginaStampa:last-child { break-after: auto; }
   .paginaStampa svg { display: block; }
 }
+/* 0.3: stili grafici */
+.stiliGrafici { display: flex; flex-direction: column; gap: 2px; margin-bottom: 6px; max-height: 220px; overflow: auto; }
+.stileG { display: flex; align-items: center; gap: 8px; padding: 3px 4px; cursor: pointer; border: 1px solid transparent; }
+.stileG:hover { background: rgba(255,255,255,.06); }
+.stileG.attivo { border-color: var(--accento); }
+/* barra degli strumenti più compatta sugli schermi bassi */
+@media (max-height: 900px) { #strumenti .st { height: 25px; } #strumenti hr { margin: 2px 0; } #colori { margin: 4px 0 2px; } }

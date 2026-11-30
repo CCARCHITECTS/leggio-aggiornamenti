@@ -1,17 +1,17 @@
 {
  "app": "segno",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Testo in area e su tracciato, crea profili, simboli, effetti e pannello Aspetto, pennelli, più documenti a schede, stampa.",
+ "note": "Novità 0.3: apertura dei file .ai compatibili PDF, motivi di riempimento da architetto, stili grafici, fusioni, distorsione involucro, griglia prospettica, 3D, grafici, ricalco immagine, pittura dinamica, generatore forme, trama sfumata, larghezza variabile e nuovi strumenti (coltello, curvatura, spirale, griglie, sfumatura, inclina, altera).",
  "pc": {
   "file": {
    "index.html": "957c54f7e86a13fd53d197f99fa13dea87a1ed0ae9420bb7b0d3568abd579521",
    "segno-caratteri.js": "284f28adc71aabc1eb402117e48e2d7e793a6839008f294963f559c6a419c44d",
    "segno-pdf.js": "3c17b610026298ec3921231c79f755d284bc8267186ac0b30181ba922b35e228",
    "segno-pdf.js.LEGAL.txt": "13a2998ec85cf04a55e17d1225086618b3aa2eadcdd1b3cf1af3125a531b7f47",
-   "segno.css": "e0d0607f7bbc7925ffedc86ca20541acf33dbecc219fb89743c7e7fdc8e1e77b",
-   "segno.js": "82a3ce8d659964766d424b5f8baaaa5dc5207a50cda982f8bf9b234183b4b52d",
+   "segno.css": "2924768da9dcef09ae3d8f285e5f815ef96647a9895b05a803f98fdd65a57179",
+   "segno.js": "23ada551df4d03431445af2f88c44791774a2a97f0ed7941d6ff3310ef07001c",
    "segno.js.LEGAL.txt": "786bdb9e2ac56c9fad39344e3071c8ee84ace1bbf5c6664ae097037c241e22ec"
   }
  }

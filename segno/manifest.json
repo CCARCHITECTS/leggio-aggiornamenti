@@ -1,17 +1,18 @@
 {
  "app": "segno",
- "versione": "0.5.0",
+ "versione": "0.6.0",
  "motore": 1,
  "data": "2026-11-30",
- "note": "Testo concatenato, testo verticale e crenatura per coppie; tinte piatte dalla tua libreria .ase e sovrastampa; maschere di opacità; pannello Collegamenti; variabili e unione dati; scorciatoie personalizzabili; ruota vista; strumento Riflesso; esportazione EPS e PSD.",
+ "note": "Segno 0.6: grafica con l'AI (genera, riempi una forma, ricolora con una descrizione), libreria condivisa dello studio, ritocco di singole lettere, funzioni OpenType, apertura di file EPS e PSD.",
  "pc": {
   "file": {
    "index.html": "9408968637398bb37b9877054d48bf4f82c2ca83588333008382c15fb08eb19b",
-   "segno-caratteri.js": "284f28adc71aabc1eb402117e48e2d7e793a6839008f294963f559c6a419c44d",
+   "segno-caratteri.js": "60e9fd023def7816b7a6e5a842212815d4c525f08073dff5529848e139b474f1",
+   "segno-ia.js": "17787e338114a115c7f5d71366b484f654e168870fb5f3ac45140f9cfd3c4da2",
    "segno-pdf.js": "486b9b43bbb1601129377184b7ec44b144efe1c95287d44795b6f1d95fec5923",
    "segno-pdf.js.LEGAL.txt": "13a2998ec85cf04a55e17d1225086618b3aa2eadcdd1b3cf1af3125a531b7f47",
-   "segno.css": "b185383b9355e05f80f4ff326b65ec11eb7f42fcdd57b175409d3eb0048d850b",
-   "segno.js": "2d830b45e6d2c30f0d8a787d42add48260e12a4996c3d9565a6feaea98cb03cf",
+   "segno.css": "0ebff97a47d8df9f5a3f9fb593aaa1434e5a4cb90c35700894f1f4362f7dd7c7",
+   "segno.js": "e6edb6f0e7e795783c185b771c559bd4f5aac2079639b07407a9e1684630d0b4",
    "segno.js.LEGAL.txt": "786bdb9e2ac56c9fad39344e3071c8ee84ace1bbf5c6664ae097037c241e22ec"
   }
  }

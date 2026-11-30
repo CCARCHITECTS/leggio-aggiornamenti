@@ -40,6 +40,7 @@ input, select, button, textarea { font: inherit; color: inherit; }
 .num:focus, .testo:focus, select:focus { outline: 1px solid var(--accento); }
 .num.corto { width: 48px; }
 .testo { height: 22px; background: var(--campo); border: 1px solid #151515; border-radius: 2px; padding: 0 5px; }
+textarea { background: var(--campo); border: 1px solid #151515; border-radius: 2px; padding: 4px 6px; box-sizing: border-box; resize: vertical; }
 select { height: 22px; background: var(--campo); border: 1px solid #151515; border-radius: 2px; }
 .btn { height: 24px; padding: 0 10px; background: #474747; border: 1px solid #222; border-radius: 3px; cursor: pointer; }
 .btn:hover { background: #555; }

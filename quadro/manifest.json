@@ -1,16 +1,16 @@
 {
- "versione": "1.8.4",
+ "versione": "1.9.0",
  "motore": 1,
  "data": "2026-12-01",
- "note": "Quadro 1.8.4: nuova finestra Guida > Eccezione antivirus, con il percorso esatto di Quadro da copiare in AVG e i passi precisi.",
+ "note": "Quadro 1.9.0: formattazione completa come Excel. Tutti i colori (anche personalizzati, recenti e contagocce), tutti i caratteri installati sul PC, apice e pedice, sottolineatura contabilità, 13 stili di bordo e bordi diagonali, riempimenti a motivo e sfumati, Centra nelle colonne, Distribuito, Riduci e adatta. Colonne e righe intere: formattazione condizionale, incolla e copia formato valgono per tutta la colonna o riga.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.8.4.pacchetto",
-  "sha256": "0db2ba40b20792cf35c0e9083d9142ee176a28e02741a2fb9d821e89afb99296",
-  "dimensione": 2367616
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.0.pacchetto",
+  "sha256": "c8fd65b62d135527c04415f5591598e48350cce0eaf8bfce66017787c3a128b3",
+  "dimensione": 2381883
  },
  "file": {
-  "app.js": "5d580f04a5c3aa3d5fade885a604f20e5d4ace88a324ff432f5e2985cdb148a7",
-  "app.css": "e3b695a65410f37d6fed59171932ed41042e91915d5549fbd6187a6f45f512f1",
+  "app.js": "a5ae14cd98fd17c2488a092f4fb5317eb286c1abb06fdb1587071f613aff4534",
+  "app.css": "f20a39ba061582bb4c756dd0654441f9b49c3cf3d3c297c23a22a1f1123eb85c",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",
   "dizionario-it.aff": "5770cd3e16d494c045b4a9a4a9fcd7962577e642d0384a7129c020a12cdd2c79",

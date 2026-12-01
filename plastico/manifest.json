@@ -1,16 +1,16 @@
 {
  "app": "plastico",
- "versione": "0.5.0",
+ "versione": "0.5.1",
  "motore": 1,
- "data": "2026-11-30",
- "note": "Libreria di modelli pronti, apertura delle nuvole LAZ ed E57, Seguimi, strumenti solidi, terreni, luogo del progetto con ombre reali, abbina foto, video tra le scene, stili a mano libera, componenti dinamici, report quantità, estensioni.",
+ "data": "2026-12-01",
+ "note": "Apertura dei modelli .plastico con doppio clic (con il nuovo setup).",
  "pc": {
   "file": {
    "LICENZE.txt": "dca9dff8c20fa81559e6925dee35124a62b788e557f0cc0b1b4388a1a4a2bd00",
    "ifc.js": "ea743e5bd2696fa332ac24db7c391c240ae791532557bd29ba5e8607756f80ae",
    "index.html": "6a934fb46e3a987876f0e5f2e4f893a6c3cb78dc59530f752b76a7978436eb66",
    "laz.js": "5ec133a8c65fcc0d323fc71e62aa1de9a9a76bc7dad1d37e4e221e5c88721d36",
-   "plastico.js": "154ff45a42e82ee3b1981836124977566d2b23de657b6f372d2beea2ab238cc7"
+   "plastico.js": "eee54bef842319103b863efad2e465091e3fd45ea36468d05c36e461342c4f7d"
   }
  }
 }

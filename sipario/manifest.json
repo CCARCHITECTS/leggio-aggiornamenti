@@ -1,0 +1,17 @@
+{
+ "app": "sipario",
+ "versione": "1.0.0",
+ "motore": 1,
+ "data": "2026-12-01",
+ "note": "Prima versione di Sipario.",
+ "pc": {
+  "file": {
+   "LICENZE.txt": "9c16e552d83d6f7053359d13aaf9a2722f235e881cb1772feec5b3ee9add49c3",
+   "app.css": "2abcb26456fe43deb06510c7d4ef70ab9be91ed12468260f032f65756d8700d9",
+   "app.js": "f1b84d67a3b4d6e4c4c262130e418e2643ef52a44f08e4785e393e954c370617",
+   "icona.png": "d694f014a84e70a07b485967d31a404bc3139fd3f233f080373b8be7cf0a2eeb",
+   "index.html": "fc6e9a2834517775278024f8654be6a93f5de7172c58736850642096ae6317b9",
+   "versione.txt": "92521fc3cbd964bdc9f584a991b89fddaa5754ed1cc96d6d42445338669c1305"
+  }
+ }
+}

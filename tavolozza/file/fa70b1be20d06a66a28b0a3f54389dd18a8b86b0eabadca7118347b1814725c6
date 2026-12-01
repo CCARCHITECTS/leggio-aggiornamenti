@@ -28922,6 +28922,7 @@ const MENUS = [
     { label: 'Cerca comando…', k: 'F3', fn: () => commandSearchDlg() },
     { label: 'Scorciatoie da tastiera', k: 'F1', fn: shortcutsDlg },
     { label: 'Cerca aggiornamenti', fn: () => checkUpdatesNow() },
+    { label: 'Usa come programma predefinito…', fn: () => defaultAppDlg(false), dis: () => !(window.__TAV_NATIVE && window.__TAV_NATIVE.defaults) },
     { label: 'Informazioni su Tavolozza Studio', fn: aboutDlg },
   ]],
 ];
@@ -36849,7 +36850,7 @@ async function adaptiveWideAngleDlg() {
 
 /* ---- 45_update.js ---- */
 /* ===================== 1.6 — Versione e aggiornamento automatico (solo nel programma per Windows) ===================== */
-const TAV_VERSION = '1.9.0';
+const TAV_VERSION = '1.9.1';
 function tavNative() { return window.__TAV_NATIVE || null; }
 function tavVersion() { const n = tavNative(); return n && n.version || TAV_VERSION; }
 function hasUnsaved() { return App.docs.some(d => d.modified); }
@@ -36864,7 +36865,7 @@ window.__tavUpdate = async info => {
   const note = info.note ? h('div', { style: { whiteSpace: 'pre-wrap', background: 'var(--bg2, #1b1d21)', padding: '8px', borderRadius: '4px', maxHeight: '180px', overflow: 'auto' } }, info.note) : null;
   if (info.stato === 'installatore') {
     await dialog('Aggiornamento disponibile', h('div', { style: { width: '440px', display: 'flex', flexDirection: 'column', gap: '8px', lineHeight: '1.5' } },
-      h('div', null, `È uscita Tavolozza Studio ${info.versione}. Questa versione ha bisogno del nuovo installatore (.msi): chiedilo a chi gestisce i programmi dello studio, oppure scaricalo dalla cartella «tavolozza» del repository CCARCHITECTS/leggio-aggiornamenti su GitHub.`), note), [{ label: 'Chiudi', value: true, pri: true }]);
+      h('div', null, `È uscita Tavolozza Studio ${info.versione}. Questa versione ha bisogno del nuovo programma di installazione (file «…_x64-setup.exe»): chiedilo a chi gestisce i programmi dello studio, oppure scaricalo dalla cartella «tavolozza» del repository CCARCHITECTS/leggio-aggiornamenti su GitHub.`), note), [{ label: 'Chiudi', value: true, pri: true }]);
     return;
   }
   const busyDocs = hasUnsaved();
@@ -42266,6 +42267,25 @@ freeGenerate = async function (intoSelection) {
     if (r) contentAwareFill();
   } else toast(msg, true);
 };
+
+/* ---- 64_win19.js ---- */
+/* ===================== 1.9 — Programma predefinito per le immagini (app per Windows) =====================
+   Al primo avvio dopo l'installazione chiede una sola volta se usare Tavolozza Studio come programma predefinito.
+   Windows non permette ai programmi di diventarlo da soli: si apre la schermata «App predefinite» già sulla pagina giusta. */
+async function defaultAppDlg(first) {
+  const N = window.__TAV_NATIVE; if (!N || !N.defaults || !window.ipc) { toast('Disponibile nell’app per Windows', true); return; }
+  try { localStorage.setItem('tav_default_asked', '1'); } catch (e) { }
+  const body = h('div', { style: { width: '440px', lineHeight: '1.5', display: 'flex', flexDirection: 'column', gap: '8px' } },
+    h('p', null, first ? 'Vuoi che le immagini (PSD, PNG, JPG, WebP, TIFF, HDR, EXR…) si aprano con Tavolozza Studio quando fai doppio clic?' : 'Puoi far aprire le immagini con Tavolozza Studio quando fai doppio clic.'),
+    h('p', { style: { color: 'var(--tx2)' } }, 'Si apre la schermata «App predefinite» di Windows: per ogni tipo di file (per esempio .psd o .png) fai clic sul programma attuale e scegli «Tavolozza Studio». Puoi farlo anche più tardi da Aiuto › Usa come programma predefinito.'));
+  const r = await dialog('Programma predefinito', body, [{ label: 'Più tardi', value: false }, { label: 'Apri le impostazioni', value: true, pri: true }]);
+  if (r) window.ipc.postMessage('defaults:open');
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const N = window.__TAV_NATIVE; if (!N || !N.defaults || !window.ipc) return;
+  let asked = null; try { asked = localStorage.getItem('tav_default_asked'); } catch (e) { asked = '1'; }
+  if (!asked) setTimeout(() => { if (!document.querySelector('.dlg')) defaultAppDlg(true); else try { localStorage.removeItem('tav_default_asked'); } catch (e) { } }, 2500);
+});
 </script>
 </body>
 </html>

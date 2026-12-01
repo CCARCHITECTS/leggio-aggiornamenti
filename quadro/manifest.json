@@ -1,15 +1,15 @@
 {
- "versione": "1.9.0",
+ "versione": "1.9.1",
  "motore": 1,
  "data": "2026-12-01",
- "note": "Quadro 1.9.0: formattazione completa come Excel. Tutti i colori (anche personalizzati, recenti e contagocce), tutti i caratteri installati sul PC, apice e pedice, sottolineatura contabilità, 13 stili di bordo e bordi diagonali, riempimenti a motivo e sfumati, Centra nelle colonne, Distribuito, Riduci e adatta. Colonne e righe intere: formattazione condizionale, incolla e copia formato valgono per tutta la colonna o riga.",
+ "note": "Quadro 1.9.1: la formattazione condizionale «Testo che contiene» non colora più tutte le celle dopo aver salvato e riaperto il file (anche i file già salvati tornano giusti). Il testo della regola viene salvato anche per Excel.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.0.pacchetto",
-  "sha256": "c8fd65b62d135527c04415f5591598e48350cce0eaf8bfce66017787c3a128b3",
-  "dimensione": 2381883
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.1.pacchetto",
+  "sha256": "5d257ebafde9f888c316ae5ddb7abc2f7815f8db4d495b5d4fcabe0d8d5f59a8",
+  "dimensione": 2381298
  },
  "file": {
-  "app.js": "a5ae14cd98fd17c2488a092f4fb5317eb286c1abb06fdb1587071f613aff4534",
+  "app.js": "f64e6526e0ce3e3c1b2fd53f2d2e502432a07c2b24f39705c0b9c1312f1c0962",
   "app.css": "f20a39ba061582bb4c756dd0654441f9b49c3cf3d3c297c23a22a1f1123eb85c",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

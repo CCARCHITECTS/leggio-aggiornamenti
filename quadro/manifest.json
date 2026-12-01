@@ -1,16 +1,16 @@
 {
- "versione": "1.9.1",
+ "versione": "1.9.2",
  "motore": 1,
  "data": "2026-12-01",
- "note": "Quadro 1.9.1: la formattazione condizionale «Testo che contiene» non colora più tutte le celle dopo aver salvato e riaperto il file (anche i file già salvati tornano giusti). Il testo della regola viene salvato anche per Excel.",
+ "note": "Formattazione condizionale: testo senza virgolette e maiuscole/minuscole come Excel; Gestisci regole con selezione multipla; Cancella regole dalle celle selezionate",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.1.pacchetto",
-  "sha256": "5d257ebafde9f888c316ae5ddb7abc2f7815f8db4d495b5d4fcabe0d8d5f59a8",
-  "dimensione": 2381298
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.2.pacchetto",
+  "sha256": "e32e26e689a5f4c7820088fcd3c8b072ca154021c877b52e764af3242eb50d0a",
+  "dimensione": 2382699
  },
  "file": {
-  "app.js": "f64e6526e0ce3e3c1b2fd53f2d2e502432a07c2b24f39705c0b9c1312f1c0962",
-  "app.css": "f20a39ba061582bb4c756dd0654441f9b49c3cf3d3c297c23a22a1f1123eb85c",
+  "app.js": "e3303a79f34215acf44f4f488d5168206d4e0a9d1f59e931708b067b15a82d95",
+  "app.css": "8d51142e350c401e7ba7fa26e36cc019a0c82801c3a46045e8a6c26cfd98a86d",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",
   "dizionario-it.aff": "5770cd3e16d494c045b4a9a4a9fcd7962577e642d0384a7129c020a12cdd2c79",

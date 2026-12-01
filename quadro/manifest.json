@@ -1,15 +1,15 @@
 {
- "versione": "1.9.3",
+ "versione": "1.9.4",
  "motore": 1,
  "data": "2026-12-01",
- "note": "Formattazione condizionale: le regole con un testo fisso (es. = FINITO) funzionano sempre, anche se il motore delle formule non è pronto. Gestisci regole mostra il testo tra virgolette come Excel. Dopo un aggiornamento Quadro si riavvia da solo e riapre il file (se non ci sono modifiche da salvare); altrimenti compare la barra «Riavvia ora».",
+ "note": "Formattazione condizionale: le regole salvate con il testo senza virgolette (es. finito) vengono sistemate da sole all'apertura e al salvataggio. Gestisci regole mostra C:C per la colonna intera.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.3.pacchetto",
-  "sha256": "98348ea47d9753247c0b39646059f79728fa8489b805eb18d5eed6f72c70c0dd",
-  "dimensione": 2382622
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.4.pacchetto",
+  "sha256": "04162591b351dd2ed285f7aa5df61b4643d1554132cc25ad1709b070c8624bd9",
+  "dimensione": 2382951
  },
  "file": {
-  "app.js": "9ddc488f79b776e08d2a7ad35595c2166ab631605e0eb6d414e832201cda50dd",
+  "app.js": "421afacec25fedbc7e6098d7737e914663744f5b940e8b59ffcb2140463583b2",
   "app.css": "8d51142e350c401e7ba7fa26e36cc019a0c82801c3a46045e8a6c26cfd98a86d",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

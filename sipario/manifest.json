@@ -1,17 +1,17 @@
 {
  "app": "sipario",
- "versione": "1.0.0",
- "motore": 1,
+ "versione": "1.1.0",
+ "motore": 2,
  "data": "2026-12-01",
- "note": "Prima versione di Sipario.",
+ "note": "Grafici modificabili, SmartArt, video e audio, vista relatore su secondo schermo, prova tempi e registrazione della voce, commenti, ortografia e lingua, schema diapositiva, idee di progettazione e modifica insieme ai colleghi. Questa versione richiede il setup nuovo.",
  "pc": {
   "file": {
-   "LICENZE.txt": "9c16e552d83d6f7053359d13aaf9a2722f235e881cb1772feec5b3ee9add49c3",
-   "app.css": "2abcb26456fe43deb06510c7d4ef70ab9be91ed12468260f032f65756d8700d9",
-   "app.js": "f1b84d67a3b4d6e4c4c262130e418e2643ef52a44f08e4785e393e954c370617",
+   "LICENZE.txt": "2ceaf2d073574af8ca5c3cac20cf6a153f9eeb6f8d52dde5ba8be8ceb32a38b1",
+   "app.css": "c5ec9ad3dcae9111bb22727b4dc77a59183da814e263fb6403e2835e133eab9f",
+   "app.js": "66ecf1d7b0657e87fc9363cb254f6a15f94c7ddb37a6dea218bc2fb798ca6676",
    "icona.png": "d694f014a84e70a07b485967d31a404bc3139fd3f233f080373b8be7cf0a2eeb",
    "index.html": "fc6e9a2834517775278024f8654be6a93f5de7172c58736850642096ae6317b9",
-   "versione.txt": "92521fc3cbd964bdc9f584a991b89fddaa5754ed1cc96d6d42445338669c1305"
+   "versione.txt": "7fbd210ebec11f65a97190ef900795c4b8da3805af3f5a1b8d1d272556b292ca"
   }
  }
 }

@@ -1,15 +1,15 @@
 {
- "versione": "1.8.0",
+ "versione": "1.8.2",
  "motore": 1,
- "data": "2026-11-27",
- "note": "Quadro 1.8: forme e caselle di testo, interruzioni di pagina e Layout di pagina, controllo ortografia, collegamenti ad altri file, Valuta formula e controllo errori, scenari e Consolida, filtro avanzato, linee di tendenza e nuovi grafici (anche mappe), Dividi e Nuova finestra, temi e sfondo, password di apertura, INFO.DATI.TAB.PIVOT, Rileva modifiche, Verifica accessibilità, Traduci.",
+ "data": "2026-12-01",
+ "note": "Quadro 1.8.2: nuovo dischetto sul pulsante Salva in alto; pulsante Guida > Programma predefinito (la domanda all'avvio e lo schermo senza nero arrivano con il nuovo installatore 1.8.2).",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.8.0.pacchetto",
-  "sha256": "af5fbeb8aa32542538d946cfa895dbf5366fd994a0182eda751041dbad22667b",
-  "dimensione": 2364822
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.8.2.pacchetto",
+  "sha256": "76a51c6bdbe0d62fadcbf4d780bb984775b9a107e2ba2fc1e02f8b2e1dbcbd7b",
+  "dimensione": 2365109
  },
  "file": {
-  "app.js": "58c82945cf44e9d44be3176e8b9f945a380dc999e063b451788e7ec1b468d2b7",
+  "app.js": "8bcdfbf7b3f3835bc4c4c2fa1a5e76833fbb4c2ea397eeb100c9308159aea4b0",
   "app.css": "e3b695a65410f37d6fed59171932ed41042e91915d5549fbd6187a6f45f512f1",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

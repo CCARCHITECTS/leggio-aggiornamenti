@@ -1,27 +1,27 @@
 {
  "app": "misura",
- "versione": "1.2.0",
+ "versione": "1.2.1",
  "motore": 1,
- "data": "2026-11-30",
- "note": "Versione 1.2.0: verbali (consegna, sospensione, ripresa, proroga, ultimazione) con calcolo di scadenza e penali; revisione dei prezzi; lavori a corpo per gruppi; curva di avanzamento; misure cliccando sul disegno; apertura dei DWG; modelli di stampa; stampe in Word ed Excel; ricerca dei prezzari regionali; lavori condivisi online tra più persone.",
+ "data": "2026-12-01",
+ "note": "Versione 1.2.1: al primo avvio Misura chiede se aprire con un doppio clic anche i file XPWE; piccole correzioni.",
  "pc": {
   "file": {
    "assets/__vite-browser-external-BIHI7g3E.js": "82507b0bb9ac4affaeb17c40968d830cbd6d14a2ffa04d8994faf1a78e58e1b5",
    "assets/core-b35iMLeV.js": "ada02ee5c5efb6042405d571333db17eed87593fa7efb6f07effea39fe2b32c9",
    "assets/dist-5ELnHyEO.js": "50d45781a869b0093f1724c93b59de8279e964565915c537cc79a84de3af60ce",
    "assets/dist-js-BVnfSihy.js": "ac073fa92809e82a22c7787d85ad3e722e6f75ced44c02105daec04c5e4c8451",
-   "assets/esporta-BasjBfqY.js": "5f561b6f32e32901617cf4aed65bfcd7e6dfb73565de477d5ff15a99ab33d77b",
+   "assets/esporta-DJ_0I4Cv.js": "dec1e0ada38529d9e0386405d146f45298a8a416eaab7e1882d03212b2146f21",
    "assets/html2canvas.esm-DXEQVQnt.js": "7b07a9ca175c614e8e7de447198d35b0d161dd50db2c63b5f7fd6ea0e1e876f2",
    "assets/index-B3JvEkxH.css": "92b768dc8b1aa5d42756b3feedc569543b5ef241c348197d42ff81301e36dc00",
-   "assets/index-Dl_0N9Jw.js": "d56b6c3a3d9fc52d2f3ef31908b20299a8aed72d5116030aaa018075272455fb",
-   "assets/index.es-B8IYrQIh.js": "a1e5af58e73e04e6413de7ce7c9a127f014b7657ad912c521ee2d7ca3330f145",
-   "assets/libredwg-web-BTor33g1.js": "66877df5dc7801a30b95489cf6c755d1cf046250eb02a3a87cf541894642e5df",
+   "assets/index-DWH6-C6W.js": "8a0f4d7946a5397b1874b7e8d81114583190a2e915853125189b6ef57586fe8d",
+   "assets/index.es-BY6m2Lvb.js": "861b1598c148750b9b4fcf2c4f02e38d79135e70e516bfd904bf3642e29a569b",
+   "assets/libredwg-web-B8ITVBZ-.js": "39962cb00a4e11a01823148f2cde184b5bbb1eac2d9d04346b5a93692126c3c2",
    "assets/libredwg-web-Bbdwj3Qz.js": "45eef4906f4421e0473e44f895e08e983ffc01a24cf06f9202715747aedaf53f",
    "assets/libredwg-web-BylJnUsB.wasm": "8818e41bde5b3e2ae1df93f4a56aaf4c8d02a9bccc63cbe85cc429b9b9fe8eeb",
    "assets/purify.es-DxdA0B9h.js": "d47511346960b1210a33e678ff8cdb15777bc462404cb2c3a4eb6996f4e9ada2",
    "assets/window-BLIh1fjo.js": "04e713748ee2c1e4f526b167db55950b0ee1e402a767b59cc63b4064777e73ad",
-   "index.html": "dc9d2feb8ea24e3d663478e8af579a622ecaf6167e5b51827e20d85c6abbcb52",
-   "versione.json": "6ac15972d47ab6d6ee33c64112c82757364ca771202fef1b46fda61be912168d"
+   "index.html": "3a405973b7de54484b59c3a16d9849f2684efc8210c9c6dab0cd22f79a03b84a",
+   "versione.json": "aaf43c942c125d1bd5f080315e21abba7be390299135af2b814f3817af51ac9a"
   }
  }
 }

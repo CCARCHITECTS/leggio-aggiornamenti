@@ -1,15 +1,15 @@
 {
- "versione": "1.8.3",
+ "versione": "1.8.4",
  "motore": 1,
  "data": "2026-12-01",
- "note": "Quadro 1.8.3: da ora gli aggiornamenti si installano da soli, senza premere Installa.",
+ "note": "Quadro 1.8.4: nuova finestra Guida > Eccezione antivirus, con il percorso esatto di Quadro da copiare in AVG e i passi precisi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.8.3.pacchetto",
-  "sha256": "2a8f401369b2ad49c09a7770ba7e252f7dd540709ebf2e4395d6130d602723d5",
-  "dimensione": 2365542
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.8.4.pacchetto",
+  "sha256": "0db2ba40b20792cf35c0e9083d9142ee176a28e02741a2fb9d821e89afb99296",
+  "dimensione": 2367616
  },
  "file": {
-  "app.js": "f5b3db52ee3e85accf13c6ee00af335e8303e19b7c5438dc57ebaa5986bf2f6e",
+  "app.js": "5d580f04a5c3aa3d5fade885a604f20e5d4ace88a324ff432f5e2985cdb148a7",
   "app.css": "e3b695a65410f37d6fed59171932ed41042e91915d5549fbd6187a6f45f512f1",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

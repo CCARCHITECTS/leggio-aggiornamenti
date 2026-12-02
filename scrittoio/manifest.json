@@ -1,16 +1,16 @@
 {
  "app": "scrittoio",
- "versione": "4.9.2",
+ "versione": "4.9.3",
  "motore": 1,
  "data": "2026-12-02",
- "note": "Menu dei caratteri con tutti i caratteri installati, come Word. La domanda per diventare programma predefinito ora funziona.",
+ "note": "Copiando il testo in un'email non arriva più lo sfondo grigio: passa solo la formattazione vera, come Word.",
  "pc": {
   "file": {
    "fonts/fraunces-latin-opsz-normal.woff2": "7234ed860a9cc83045413c4faee63c960a8f2d1917adcf728119307d56e0d783",
    "fonts/ibm-plex-sans-latin-400-normal.woff2": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
    "fonts/ibm-plex-sans-latin-500-normal.woff2": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203",
    "fonts/ibm-plex-sans-latin-600-normal.woff2": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
-   "index.html": "b8ab78bcef7748370db3711bffb11ea2a9ddc6dcb49378023ccffdbd2eae395a",
+   "index.html": "167413c46bd5a15f97a8e59a82abc452be5482b8a169efc2c9803006f8739f9b",
    "lib/docx.umd.js": "02d568d203c0180af37609bcf5ff6c0919d220f933a88ca896eba0556a08faad",
    "lib/html2canvas.min.js": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
    "lib/jspdf.umd.min.js": "98ccf17aa10c20bb1301762618fcc9b6ab3a4e7f26b6071d64d0b41154df3875",
@@ -25,7 +25,7 @@
    "fonts/ibm-plex-sans-latin-400-normal.woff2": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
    "fonts/ibm-plex-sans-latin-500-normal.woff2": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203",
    "fonts/ibm-plex-sans-latin-600-normal.woff2": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
-   "index.html": "8d2b6afceccd25af9cfb8a042fb1c7c9817437f05bc0ef6c8fe490959fdce6fb",
+   "index.html": "ae068121a8a8e9bb3baec18231e2e942d13ffd28edb3df97f4cb7ef09b671d19",
    "lib/docx.umd.js": "02d568d203c0180af37609bcf5ff6c0919d220f933a88ca896eba0556a08faad",
    "lib/html2canvas.min.js": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
    "lib/jspdf.umd.min.js": "98ccf17aa10c20bb1301762618fcc9b6ab3a4e7f26b6071d64d0b41154df3875",

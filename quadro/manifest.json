@@ -1,15 +1,15 @@
 {
- "versione": "1.9.4",
+ "versione": "1.9.5",
  "motore": 1,
- "data": "2026-12-01",
- "note": "Formattazione condizionale: le regole salvate con il testo senza virgolette (es. finito) vengono sistemate da sole all'apertura e al salvataggio. Gestisci regole mostra C:C per la colonna intera.",
+ "data": "2026-12-03",
+ "note": "Menu Bordi: ogni voce ha il suo disegnino come in Excel; il pulsante Bordi ripete l'ultimo bordo scelto.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.4.pacchetto",
-  "sha256": "04162591b351dd2ed285f7aa5df61b4643d1554132cc25ad1709b070c8624bd9",
-  "dimensione": 2382951
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.9.5.pacchetto",
+  "sha256": "58de4ee4e6db850a33d33fe9827e8f217d8fcdd78509c543e8959b63f6a63bc9",
+  "dimensione": 2383859
  },
  "file": {
-  "app.js": "421afacec25fedbc7e6098d7737e914663744f5b940e8b59ffcb2140463583b2",
+  "app.js": "f244bb211206b07dfc99d384b8bf4377c2000d9b30035f8d9597d201025b1b32",
   "app.css": "8d51142e350c401e7ba7fa26e36cc019a0c82801c3a46045e8a6c26cfd98a86d",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

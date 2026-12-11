@@ -1,16 +1,20 @@
 {
- "versione": "1.1.0",
+ "versione": "1.2.0",
  "motore": 1,
  "data": "2026-12-11",
- "note": "Arreda 1.1: quote e scritte fisse in pianta, posa del pavimento, porte scorrevoli e a scomparsa, materiali ambientCG, cucine e armadi a moduli, muri curvi, tetti, 244 arredi, import di arredi dei produttori (zip, OBJ, DAE, 3DS, STL), libreria personale.",
+ "note": "Arreda 1.2: legge anche i modelli di SketchUp (.skp), IFC (da Revit, Archicad, Allplan), Rhino (.3dm), KMZ, VRML, AMF, USDZ; più file trascinati insieme; spiega come esportare i formati chiusi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.1.0.pacchetto",
-  "sha256": "4d58b3336f5c8b03e49b65534b7561e29f70ee1fb095793cf75934bd32852914",
-  "dimensione": 848113
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.2.0.pacchetto",
+  "sha256": "bf74152e076875e5f8fcb66b545aba52abef3730d80c20ecd6a64691f8dba8ce",
+  "dimensione": 3104519
  },
  "file": {
-  "app.js": "8a717f383553971a586462b6fbfe667e753fe16a66efd039a3dd37c8a8afa706",
+  "app.js": "91ff0fe05570b9f391c608a98ef219cda51ac1ccd9754e5a07c588454bcc602c",
   "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
-  "app.js.LEGAL.txt": "cdde924215a1eb403866dd9ad9249bc6e2106ac5ddb26521d89ec7aa79e92c34"
+  "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
+  "rhino3dm.wasm": "18cb4b663cda1167d510e49c7780808a14f8ea3b609bcf751f5b6062e7692df2",
+  "web-ifc.wasm": "401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569",
+  "LICENZE-TERZE-PARTI.txt": "35f9e53f623b599baf1efcd92f7964247bad3992f6f5597855f9355bdfe7bc47",
+  "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  }
 }

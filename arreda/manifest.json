@@ -1,16 +1,16 @@
 {
- "versione": "1.0.0",
+ "versione": "1.1.0",
  "motore": 1,
  "data": "2026-12-11",
- "note": "Arreda 1.0: strumento Stanza, muri spostabili, più piani, immagine di pianta da ricalcare, selezione multipla e copia/incolla, pareti singole, battiscopa e cornici, quote, stampa PDF in scala, elenco arredi per Excel, video, tour virtuale, catalogo online gratuito, arredamento con l'IA, copia di sicurezza automatica.",
+ "note": "Arreda 1.1: quote e scritte fisse in pianta, posa del pavimento, porte scorrevoli e a scomparsa, materiali ambientCG, cucine e armadi a moduli, muri curvi, tetti, 244 arredi, import di arredi dei produttori (zip, OBJ, DAE, 3DS, STL), libreria personale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.0.0.pacchetto",
-  "sha256": "5c723ea2489fb4893ca636be9b71c490ff0578418af4917288e2b005bce7e652",
-  "dimensione": 805066
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.1.0.pacchetto",
+  "sha256": "4d58b3336f5c8b03e49b65534b7561e29f70ee1fb095793cf75934bd32852914",
+  "dimensione": 848113
  },
  "file": {
-  "app.js": "035a0aff2af5c77bf34d02b74764a515ff6d06f7e15c53b580086f645e96ecdd",
-  "app.css": "b68761a30c87548626ce5fd0c640a88d9a1e22b0c243868da0dd4fcb7cec9bc9",
-  "app.js.LEGAL.txt": "aac0d0beefdb19ece14cb8e97e82ce435b08037a867a66c5d5416510242cf24a"
+  "app.js": "8a717f383553971a586462b6fbfe667e753fe16a66efd039a3dd37c8a8afa706",
+  "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
+  "app.js.LEGAL.txt": "cdde924215a1eb403866dd9ad9249bc6e2106ac5ddb26521d89ec7aa79e92c34"
  }
 }

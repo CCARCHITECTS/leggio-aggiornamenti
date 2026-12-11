@@ -352,3 +352,50 @@ body.vista-schema #barra-stato { background: var(--cotto-ch); }
 .codice-condivisione { font-size: 26px; font-weight: 700; letter-spacing: 2px; text-align: center; padding: 14px; margin: 10px 0; background: var(--cotto-ch); border-radius: 6px; user-select: all; font-family: Consolas, monospace; }
 .collab-box { max-width: 440px; }
 .collab-box label { display: block; margin: 6px 0; }
+
+/* ---- 1.2: gruppi, copia formato, collegamenti, riquadro di selezione, animazioni, icone ---- */
+.sel.sel-membro { border: 1px dashed var(--cotto); opacity: .7; }
+.sel.sel-gruppo { border: 1px solid var(--cotto); }
+.badge-anim.enfasi { background: #C99A06; }
+.badge-anim.uscita { background: #B3261E; }
+body.pennello #area, body.pennello #area * { cursor: copy !important; }
+.diapo a.link { color: inherit; text-decoration: underline; }
+#pannello-selezione { display: none; width: 262px; flex: none; background: var(--pannello); border-left: 1px solid var(--linea); overflow-y: auto; padding: 8px; font-size: 12.5px; }
+body.con-selezione #pannello-selezione { display: block; }
+body.vista-sequenza #pannello-selezione { display: none; }
+.ps-testa { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.ps-azioni { display: flex; gap: 4px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+.ps-azioni > button:not(.btn) { border: 1px solid var(--linea); background: #fff; border-radius: 4px; padding: 3px 7px; font-size: 11.5px; }
+.ps-voce { display: flex; align-items: center; gap: 4px; padding: 3px 6px; border-radius: 4px; cursor: pointer; }
+.ps-voce:hover { background: rgba(0,0,0,.05); }
+.ps-voce.scelta { background: var(--cotto-ch); }
+.ps-voce.spenta .ps-nome { opacity: .45; font-style: italic; }
+.ps-voce.rientro { padding-left: 20px; }
+.ps-voce.gruppo .ps-nome { font-weight: 600; }
+.ps-nome { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ps-voce input { flex: 1; height: 22px; font-size: 12px; }
+.ps-occhio { width: 24px; height: 22px; }
+.galleria-anim { display: flex; flex-direction: column; gap: 2px; }
+.anim-riga { display: flex; gap: 3px; align-items: center; }
+.anim-cat { width: 46px; font-size: 10.5px; color: var(--tenue); text-align: right; padding-right: 3px; }
+.galleria-anim .eff { width: 92px; height: 27px; flex-direction: row; justify-content: flex-start; gap: 4px; padding: 0 5px; font-size: 11px; line-height: 1.05; text-align: left; }
+.eff.enfasi .ico { color: #C99A06; }
+.eff.uscita .ico { color: #B3261E; }
+.eff.entrata .ico { color: #2E8B57; }
+.griglia-campi.una { grid-template-columns: 1fr; min-width: 340px; }
+.campo-modale select { height: 28px; border: 1px solid #CFC8BF; border-radius: 4px; color: var(--testo); }
+.campo-modale select[size] { height: auto; }
+.campo-modale.cursore { flex-direction: row; align-items: center; gap: 8px; }
+.campo-modale.cursore > span:first-child { width: 70px; }
+.campo-modale.cursore input { flex: 1; height: auto; }
+.campo-modale .valore { width: 40px; text-align: right; }
+.rientro { padding-left: 24px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.rientro input[type=text] { height: 26px; border: 1px solid #CFC8BF; border-radius: 4px; padding: 0 6px; min-width: 200px; }
+.scegli-icone { width: min(640px, 80vw); display: flex; flex-direction: column; gap: 8px; }
+.scegli-icone > input { height: 30px; border: 1px solid #CFC8BF; border-radius: 4px; padding: 0 8px; }
+.riga-colori { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.griglia-icone { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 6px; max-height: 50vh; overflow-y: auto; padding: 2px; }
+.icona-lib { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 2px 4px; border: 1px solid var(--linea); border-radius: 6px; background: #fff; font-size: 10.5px; }
+.icona-lib svg { width: 34px; height: 34px; }
+.icona-lib:hover { border-color: var(--cotto); }
+.icona-lib.scelta { border: 2px solid var(--cotto); background: var(--cotto-ch); }

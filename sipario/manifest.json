@@ -1,17 +1,17 @@
 {
  "app": "sipario",
- "versione": "1.1.0",
+ "versione": "1.2.0",
  "motore": 2,
- "data": "2026-12-01",
- "note": "Grafici modificabili, SmartArt, video e audio, vista relatore su secondo schermo, prova tempi e registrazione della voce, commenti, ortografia e lingua, schema diapositiva, idee di progettazione e modifica insieme ai colleghi. Questa versione richiede il setup nuovo.",
+ "data": "2026-12-11",
+ "note": "Raggruppa, copia formato, trova e sostituisci, collegamenti, piè di pagina, ombra e trasparenza, ritaglio, icone, riquadro di selezione, animazioni di enfasi e uscita, ciclo continuo, esporta immagini, recupero automatico.",
  "pc": {
   "file": {
    "LICENZE.txt": "2ceaf2d073574af8ca5c3cac20cf6a153f9eeb6f8d52dde5ba8be8ceb32a38b1",
-   "app.css": "c5ec9ad3dcae9111bb22727b4dc77a59183da814e263fb6403e2835e133eab9f",
-   "app.js": "66ecf1d7b0657e87fc9363cb254f6a15f94c7ddb37a6dea218bc2fb798ca6676",
+   "app.css": "50e80a6cf981cd6875fd3da87b31d47ca80b3b893c30f4e36c63df9c6bc73a62",
+   "app.js": "82d9b28989aaeebe63c951fe95e4a4cf8ed1fe55f8abe9cebf0198256b93b12a",
    "icona.png": "d694f014a84e70a07b485967d31a404bc3139fd3f233f080373b8be7cf0a2eeb",
    "index.html": "fc6e9a2834517775278024f8654be6a93f5de7172c58736850642096ae6317b9",
-   "versione.txt": "7fbd210ebec11f65a97190ef900795c4b8da3805af3f5a1b8d1d272556b292ca"
+   "versione.txt": "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2"
   }
  }
 }

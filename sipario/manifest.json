@@ -1,17 +1,17 @@
 {
  "app": "sipario",
- "versione": "1.2.0",
+ "versione": "1.2.1",
  "motore": 2,
- "data": "2026-12-11",
- "note": "Raggruppa, copia formato, trova e sostituisci, collegamenti, piè di pagina, ombra e trasparenza, ritaglio, icone, riquadro di selezione, animazioni di enfasi e uscita, ciclo continuo, esporta immagini, recupero automatico.",
+ "data": "2026-12-12",
+ "note": "Correzioni: file più adatti a OneDrive, recupero automatico anche dei video, gruppi duplicati indipendenti, animazioni dei gruppi compatibili con PowerPoint, piè di pagina condiviso in Modifica insieme.",
  "pc": {
   "file": {
    "LICENZE.txt": "2ceaf2d073574af8ca5c3cac20cf6a153f9eeb6f8d52dde5ba8be8ceb32a38b1",
    "app.css": "50e80a6cf981cd6875fd3da87b31d47ca80b3b893c30f4e36c63df9c6bc73a62",
-   "app.js": "82d9b28989aaeebe63c951fe95e4a4cf8ed1fe55f8abe9cebf0198256b93b12a",
+   "app.js": "6c56699060990f46336f42678897241984debd69597e6c8cd421d870a66d3e05",
    "icona.png": "d694f014a84e70a07b485967d31a404bc3139fd3f233f080373b8be7cf0a2eeb",
    "index.html": "fc6e9a2834517775278024f8654be6a93f5de7172c58736850642096ae6317b9",
-   "versione.txt": "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2"
+   "versione.txt": "206620a657f1ccc8af72b866fdcef20e641c48f39ce27f338ce8313949c63e53"
   }
  }
 }

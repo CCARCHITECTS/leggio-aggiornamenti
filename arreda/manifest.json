@@ -1,20 +1,20 @@
 {
- "versione": "1.4.3",
+ "versione": "1.4.4",
  "motore": 1,
  "data": "2026-12-12",
- "note": "Render più veri: luce di rimbalzo negli interni, strisce LED e faretti, boiserie, pietra e mattoni, 11 arredi veri, 22 piante e alberi nuovi (anche in autunno), materiali da foto, sera con finestre calde e applique, notte con le stelle, sera dopo la pioggia",
+ "note": "Lame di sole negli interni, 6 cieli fotografici veri (Poly Haven, CC0), applique di facciata calde, interni di sera più morbidi, alberi lontani più naturali",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.3.pacchetto",
-  "sha256": "1c02477b002ccba44437c1eda8950719c2338ddc7f965f4c34472c828ecdedbd",
-  "dimensione": 20808785
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.4.pacchetto",
+  "sha256": "f49a5ddb1e4f4a52cd819f5b4b1689f969e1926e2af0ffe0f69bcb97ad442239",
+  "dimensione": 28261495
  },
  "file": {
-  "app.js": "6a6be4d847dd4f10bc758a1180c8f4375291b820ebf76205ca731ce93f6fad1f",
+  "app.js": "82aed05607372440ecdd150c55465f70ce924f515f540cc40dc1c624985de479",
   "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "rhino3dm.wasm": "18cb4b663cda1167d510e49c7780808a14f8ea3b609bcf751f5b6062e7692df2",
   "web-ifc.wasm": "401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569",
-  "LICENZE-TERZE-PARTI.txt": "d4bd4384f3fd9aa3f49bed312e9cffe60489519cb182d43f9ef305c84bc9e6a6",
+  "LICENZE-TERZE-PARTI.txt": "17e0573908cb98e8654ef13d951e71479c4d07a98c88db010bdba073f5c43672",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd",
   "foto/asphalt_02/ao.jpg": "ec6b70b2f94a404344eb157e973c30c480f4cf179d7dc0635ab4d51b96727e5d",
   "foto/asphalt_02/diffuse.jpg": "47b056a259037fd5f11e56336455d491adcff48cedfb4c9ffdb67bc6512f26b0",
@@ -92,6 +92,12 @@
   "modelli/sofa_03.glb": "04f6c6b5107a9349ba24ae2c2460d5c26488ddfd7b5cb76404fb68dcb37c5c29",
   "modelli/steel_frame_shelves_01.glb": "d54b299f7587ff1bf1b8056c8ef8fc0d5d1450722ff150241ae8376bedcdf9c9",
   "modelli/television_02.glb": "2cb1462409ed082d6b2ad70d202734f81bda783e174de933e9ae4b4ef2feab74",
-  "modelli/wooden_table_02.glb": "3b3d6a031fe2118ff581d344e737bf32c67a5189f15358b5394e9073915811b6"
+  "modelli/wooden_table_02.glb": "3b3d6a031fe2118ff581d344e737bf32c67a5189f15358b5394e9073915811b6",
+  "cieli/blouberg_sunrise_2_1k.hdr": "1cb809a131ff3cb7df94b639d5967fc6fc08ecd25b6c43930af3b5d99f1d8855",
+  "cieli/kiara_1_dawn_1k.hdr": "ee70fb8c8fb3e34566802191d83b299e179ecc392b97639e6c750f66e161c8e2",
+  "cieli/quarry_01_1k.hdr": "a3101f0ae89ed847dbed88da3ffa3ddb17b5acf8063099b26ceae08f640eea9b",
+  "cieli/rooitou_park_1k.hdr": "af15cb5ca49de469e2ee74fcb6622cb32b36e3f9ee95504fc762d9c3d62c5163",
+  "cieli/spruit_sunrise_4k.hdr.jpg": "49372dff4f9db4aab995f0a22462df4c25d31d5ac16ce9620b7e69d2dac69ddd",
+  "cieli/venice_sunset_1k.hdr": "0e72ed46b5316cb5fb67fc81ff85b024a09146fd89ef3811a8d2299647ada118"
  }
 }

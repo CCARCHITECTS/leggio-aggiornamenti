@@ -1,15 +1,15 @@
 {
- "versione": "1.4.1",
+ "versione": "1.4.2",
  "motore": 1,
  "data": "2026-12-12",
- "note": "Luce più dorata e pietre più calde nel giorno, sfocatura dello sfondo anche nel render rapido, interni senza fessure di luce tra soffitto e muri, parquet più vero.",
+ "note": "Render rapido: vetrate che riflettono alberi e cielo, palme nuove, fuoco del braciere più vero, fari della piscina accesi la sera, tetto pulito",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.1.pacchetto",
-  "sha256": "974b6e0868dea0047047bae5fc279470dbba5273319e7659f1c0a808904bbfe6",
-  "dimensione": 6262018
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.2.pacchetto",
+  "sha256": "e6792534aa40c3d61f841ac673fd22a619689891ae750351dee064b3f58650c8",
+  "dimensione": 6264647
  },
  "file": {
-  "app.js": "18e088473352d0145100cd8c72b10362a1ce7b8ce6d49b0654633b9be069eb86",
+  "app.js": "371a2e753b904eefbf4a34741a94b530324988c80f2b6c12fc6fe9c07316883f",
   "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "rhino3dm.wasm": "18cb4b663cda1167d510e49c7780808a14f8ea3b609bcf751f5b6062e7692df2",

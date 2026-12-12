@@ -1,28 +1,28 @@
 {
  "app": "misura",
- "versione": "1.4.0",
+ "versione": "1.5.0",
  "motore": 1,
  "data": "2026-12-12",
- "note": "Misura 1.4.0: computo automatico più preciso. Legge i calcoli con parentesi, misure con nome e dati tra quadre; regole complete (fornitura, posa e voci collegate); controlli prima di mettere le voci nel computo (quantità e prezzi a zero, voci sbagliate, lavorazioni che mancano); totale con forchetta e domande in ordine di importanza.",
+ "note": "Computo automatico: 70 regole (pavimenti, rivestimenti, massetti, facciate, lattonerie, impianti), demolizioni e forniture non si scambiano più, spessore dell'isolante dal testo, controlli migliori",
  "pc": {
   "file": {
    "assets/__vite-browser-external-BIHI7g3E.js": "82507b0bb9ac4affaeb17c40968d830cbd6d14a2ffa04d8994faf1a78e58e1b5",
    "assets/core-b35iMLeV.js": "ada02ee5c5efb6042405d571333db17eed87593fa7efb6f07effea39fe2b32c9",
    "assets/dist-5ELnHyEO.js": "50d45781a869b0093f1724c93b59de8279e964565915c537cc79a84de3af60ce",
    "assets/dist-js-BVnfSihy.js": "ac073fa92809e82a22c7787d85ad3e722e6f75ced44c02105daec04c5e4c8451",
-   "assets/esporta-DX5vHvJ4.js": "1a0b983f67fca884c54bdb2cb933664e5f8d5ed7404eb63e4438b5305ae6f351",
+   "assets/esporta-DSzoCXXR.js": "7e2cc86a8738d850f27c09d62e80a5504d7c68d3d0dfb546459ae86d9ccd70aa",
    "assets/html2canvas.esm-DXEQVQnt.js": "7b07a9ca175c614e8e7de447198d35b0d161dd50db2c63b5f7fd6ea0e1e876f2",
    "assets/index-B3JvEkxH.css": "92b768dc8b1aa5d42756b3feedc569543b5ef241c348197d42ff81301e36dc00",
-   "assets/index-Ds6kTctQ.js": "90a1456ed63428c1d9ea3af1717b9e70beee7be5df5fe5c418283b8303f67919",
-   "assets/index.es-CvbNkAyx.js": "e381bc13fcb54d939b99bcc9b611b646c0f57bddc8430db4e1a0ae923dc03109",
+   "assets/index-CXgRlPnW.js": "ce67a4b4400d46ee3f3c78af50c923c0a52e94b8299a8f82111ce7608f94c2b1",
+   "assets/index.es-DL5CrL-6.js": "b2db08b248a73273f1944fdf5f855cd55384015aa8fe8e9c5aacd9344599aceb",
    "assets/libredwg-web-Bbdwj3Qz.js": "45eef4906f4421e0473e44f895e08e983ffc01a24cf06f9202715747aedaf53f",
    "assets/libredwg-web-BylJnUsB.wasm": "8818e41bde5b3e2ae1df93f4a56aaf4c8d02a9bccc63cbe85cc429b9b9fe8eeb",
-   "assets/libredwg-web-_WSft01N.js": "c75a44b94fc882d9bd051b108edd942364d47fcf5976bf19863da371ea7f592b",
+   "assets/libredwg-web-cWQmz4uL.js": "d45fd1214918660bf341e83c55762b670f93418efad6a440f0b105ea3dfbd97b",
    "assets/purify.es-DxdA0B9h.js": "d47511346960b1210a33e678ff8cdb15777bc462404cb2c3a4eb6996f4e9ada2",
    "assets/window-BLIh1fjo.js": "04e713748ee2c1e4f526b167db55950b0ee1e402a767b59cc63b4064777e73ad",
-   "index.html": "60469c66b9e0986c56382480c73de49fb629ac7a52f27da83c8211406763d1a6",
+   "index.html": "856f55d8c717c5304f1cb84e5e496003c8058b3e1ac7de42ade4c5fc46f93973",
    "prezzari/piemonte-2026.json": "d7fbcbd58b85c17b91b6486937997c1a070c798dec3e526ae325e1ee5500e5e5",
-   "versione.json": "4cf8d78a84c08223703920d9732e8cb233cb42404ff6a27f97f840c09a0b7aeb"
+   "versione.json": "0dc6b2f366aa703777b6acb0a41b0e5601b456ad86d3b7b5e85f8017b82a9bf5"
   }
  }
 }

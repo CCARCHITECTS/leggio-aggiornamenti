@@ -1,20 +1,20 @@
 {
- "versione": "1.3.0",
+ "versione": "1.4.0",
  "motore": 1,
  "data": "2026-12-12",
- "note": "Render bellissimi senza IA: cielo vero, sole per ora e mese, stili (giorno, tramonto, sera, notte, interni), pulizia del rumore. Piscine a misura, acqua turchese, lettini a onda, braciere, prato, alberi, palme, siepi, alberi in lontananza. Nuova «Foto IA» (sul PC serve il nuovo installabile 1.3).",
+ "note": "Render rapido come Lumion (pochi secondi): sole e cielo veri, ombre morbide, acqua con riflessi, luce dalle finestre negli interni, colori da rivista. Panorama, tour virtuale, video e Foto IA usano il render rapido. Nuvole più naturali, pulizia professionale Intel per il render fisico (serve il setup 1.4).",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.3.0.pacchetto",
-  "sha256": "3fe178354d2d3c3655315c3586c9e63e18ccc2383e59b86a653c26ba860f3ffa",
-  "dimensione": 6133773
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.0.pacchetto",
+  "sha256": "45ce5c8e1c4897b24a66a09ac13570d92210a2f1457cbcd578ccba456027f8b7",
+  "dimensione": 6260495
  },
  "file": {
-  "app.js": "4bd04da2807655569696154cc7eb561fe9df980537c0ba8642587f78a648d4ea",
+  "app.js": "0db6e5583ef59cb87515961c08843d1aec6c059cc16d70307901c56def95653b",
   "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "rhino3dm.wasm": "18cb4b663cda1167d510e49c7780808a14f8ea3b609bcf751f5b6062e7692df2",
   "web-ifc.wasm": "401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569",
-  "LICENZE-TERZE-PARTI.txt": "a3822f0a1f5f6673d4e44720d91e84b61c6ac3a92a4e28d50878859090252eab",
+  "LICENZE-TERZE-PARTI.txt": "9abf36f32b78dd3c4b12d5051bff6a4037bbae5127f396cd92ac7e639e2844d0",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  }
 }

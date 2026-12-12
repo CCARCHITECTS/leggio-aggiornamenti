@@ -1,15 +1,15 @@
 {
- "versione": "1.4.0",
+ "versione": "1.4.1",
  "motore": 1,
  "data": "2026-12-12",
- "note": "Render rapido come Lumion (pochi secondi): sole e cielo veri, ombre morbide, acqua con riflessi, luce dalle finestre negli interni, colori da rivista. Panorama, tour virtuale, video e Foto IA usano il render rapido. Nuvole più naturali, pulizia professionale Intel per il render fisico (serve il setup 1.4).",
+ "note": "Luce più dorata e pietre più calde nel giorno, sfocatura dello sfondo anche nel render rapido, interni senza fessure di luce tra soffitto e muri, parquet più vero.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.0.pacchetto",
-  "sha256": "45ce5c8e1c4897b24a66a09ac13570d92210a2f1457cbcd578ccba456027f8b7",
-  "dimensione": 6260495
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.1.pacchetto",
+  "sha256": "974b6e0868dea0047047bae5fc279470dbba5273319e7659f1c0a808904bbfe6",
+  "dimensione": 6262018
  },
  "file": {
-  "app.js": "0db6e5583ef59cb87515961c08843d1aec6c059cc16d70307901c56def95653b",
+  "app.js": "18e088473352d0145100cd8c72b10362a1ce7b8ce6d49b0654633b9be069eb86",
   "app.css": "15a78bf08f437eb0f2f7519f2d8f5a57696a7854d28b6e1c9eee08fd3f2be89d",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "rhino3dm.wasm": "18cb4b663cda1167d510e49c7780808a14f8ea3b609bcf751f5b6062e7692df2",

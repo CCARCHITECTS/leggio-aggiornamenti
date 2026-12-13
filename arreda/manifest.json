@@ -1,15 +1,15 @@
 {
- "versione": "1.4.6",
+ "versione": "1.4.7",
  "motore": 1,
- "data": "2026-12-12",
- "note": "1.4.6: 9 difetti del render corretti (lampade, pavimenti, puntini neri, erba), sera più calda, aggiornamenti più leggeri",
+ "data": "2026-12-13",
+ "note": "1.4.7: acqua visibile dietro i vetri, materiali e arredi più veri (pietre, marmo, quadri, lettini, ombrellone), cielo foto corretto, meno memoria",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.6.pacchetto",
-  "sha256": "333a69bf2009c1b26c7af1dfb295a2427200348f2ad52909297a911bcfaf6585",
-  "dimensione": 4674721
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.7.pacchetto",
+  "sha256": "8051faa12742a205edb8dc266040a5f3f4569ffdf02ae3942726e473343b3de0",
+  "dimensione": 4680008
  },
  "file": {
-  "app.js": "a600215a41dcb5f4647c510eb2977e8884af12cd3f89543cf0c90217b77b35ad",
+  "app.js": "400c84589ef9b262ba2e985d994c75cf4138403afe21bfc0fac8ed545d0bc412",
   "app.css": "da1e44dc49d3245bcf96843d7c689e8bb8203481088a11a66cf8f972633523b9",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6530be71f0cc771c28f7b2ceede141592b95c70dd0058c555ceec818aed4750c",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a600215a41dcb5f4647c510eb2977e8884af12cd3f89543cf0c90217b77b35ad",
-   "dimensione": 11876487
+   "sha256": "400c84589ef9b262ba2e985d994c75cf4138403afe21bfc0fac8ed545d0bc412",
+   "dimensione": 11890367
   },
   "app.css": {
    "sha256": "da1e44dc49d3245bcf96843d7c689e8bb8203481088a11a66cf8f972633523b9",

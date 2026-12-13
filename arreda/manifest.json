@@ -1,29 +1,29 @@
 {
- "versione": "1.4.7",
+ "versione": "1.4.8",
  "motore": 1,
  "data": "2026-12-13",
- "note": "1.4.7: acqua visibile dietro i vetri, materiali e arredi più veri (pietre, marmo, quadri, lettini, ombrellone), cielo foto corretto, meno memoria",
+ "note": "1.4.8: luce degli interni con griglia di sonde, alberi più veri, resa fotografica, render fisico tarato su Cycles, 196 arredi veri, Libreria dello studio",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.7.pacchetto",
-  "sha256": "8051faa12742a205edb8dc266040a5f3f4569ffdf02ae3942726e473343b3de0",
-  "dimensione": 4680008
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.8.pacchetto",
+  "sha256": "19ecca21659b33fce292693264eb541d4735dd3416f2f28914574de9ee6ce84c",
+  "dimensione": 4697895
  },
  "file": {
-  "app.js": "400c84589ef9b262ba2e985d994c75cf4138403afe21bfc0fac8ed545d0bc412",
-  "app.css": "da1e44dc49d3245bcf96843d7c689e8bb8203481088a11a66cf8f972633523b9",
+  "app.js": "81773fb3a6f64320937942aac78163b724c9d03eeaa4b0e476812a19c34096ff",
+  "app.css": "7afc83df34d73822493c0fe556a5489bf5a23dc172e95792c4187646cf78aa92",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
-  "LICENZE-TERZE-PARTI.txt": "6530be71f0cc771c28f7b2ceede141592b95c70dd0058c555ceec818aed4750c",
+  "LICENZE-TERZE-PARTI.txt": "e8da34ec6c0789f59328e40ce7c1f29add7d3e6c5daeba81202efea3e00fad3e",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  },
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "400c84589ef9b262ba2e985d994c75cf4138403afe21bfc0fac8ed545d0bc412",
-   "dimensione": 11890367
+   "sha256": "81773fb3a6f64320937942aac78163b724c9d03eeaa4b0e476812a19c34096ff",
+   "dimensione": 11938960
   },
   "app.css": {
-   "sha256": "da1e44dc49d3245bcf96843d7c689e8bb8203481088a11a66cf8f972633523b9",
-   "dimensione": 12212
+   "sha256": "7afc83df34d73822493c0fe556a5489bf5a23dc172e95792c4187646cf78aa92",
+   "dimensione": 13001
   },
   "rhino3dm.js": {
    "sha256": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
@@ -40,8 +40,8 @@
    "risorsa": "risorse/401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569.wasm"
   },
   "LICENZE-TERZE-PARTI.txt": {
-   "sha256": "6530be71f0cc771c28f7b2ceede141592b95c70dd0058c555ceec818aed4750c",
-   "dimensione": 20510
+   "sha256": "e8da34ec6c0789f59328e40ce7c1f29add7d3e6c5daeba81202efea3e00fad3e",
+   "dimensione": 20729
   },
   "app.js.LEGAL.txt": {
    "sha256": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd",
@@ -382,20 +382,60 @@
    "dimensione": 562572,
    "risorsa": "risorse/23c9e812fe60739ff244c1a24fa0a14d66afc699eabf693591a55c6147fba0fa.glb"
   },
+  "modelli/Chandelier_01.glb": {
+   "sha256": "601bdd3fddd5cec43193116c8802316796cf008efe9eea2bacfb31e320f50489",
+   "dimensione": 796896,
+   "risorsa": "risorse/601bdd3fddd5cec43193116c8802316796cf008efe9eea2bacfb31e320f50489.glb"
+  },
+  "modelli/Chandelier_02.glb": {
+   "sha256": "54843a64df3dcf2b434f24e2c2d16aa0bac356d4ba5c67ef2b6ad25721c1dc7c",
+   "dimensione": 694480,
+   "risorsa": "risorse/54843a64df3dcf2b434f24e2c2d16aa0bac356d4ba5c67ef2b6ad25721c1dc7c.glb"
+  },
   "modelli/Chandelier_03.glb": {
    "sha256": "299d03d01d8ec4028f1330fdb26d61756df00f550dc29d1b485009fa6c33b2cf",
    "dimensione": 806356,
    "risorsa": "risorse/299d03d01d8ec4028f1330fdb26d61756df00f550dc29d1b485009fa6c33b2cf.glb"
+  },
+  "modelli/ClassicConsole_01.glb": {
+   "sha256": "91dcf1b39a9e23fc2a92a1ff2d3bd927e48ad813b4160ebfa10266f7dae10fb1",
+   "dimensione": 445236,
+   "risorsa": "risorse/91dcf1b39a9e23fc2a92a1ff2d3bd927e48ad813b4160ebfa10266f7dae10fb1.glb"
   },
   "modelli/ClassicNightstand_01.glb": {
    "sha256": "ee5e6d4657116c4cab23bd23fdf3bbaa629493ea05a18699be2216826bfd07cb",
    "dimensione": 233104,
    "risorsa": "risorse/ee5e6d4657116c4cab23bd23fdf3bbaa629493ea05a18699be2216826bfd07cb.glb"
   },
+  "modelli/CoffeeTable_01.glb": {
+   "sha256": "653e33df759f1b5c4e6a409165326e9edd01adb40d2764eaddae931406236c07",
+   "dimensione": 474700,
+   "risorsa": "risorse/653e33df759f1b5c4e6a409165326e9edd01adb40d2764eaddae931406236c07.glb"
+  },
   "modelli/GothicBed_01.glb": {
    "sha256": "5d8b48f133527652da5d220cea2ddb1e5098f2be8302461fbe99441204d8c8be",
    "dimensione": 835364,
    "risorsa": "risorse/5d8b48f133527652da5d220cea2ddb1e5098f2be8302461fbe99441204d8c8be.glb"
+  },
+  "modelli/GothicCabinet_01.glb": {
+   "sha256": "ee2ca3272079196db38da24a9c9a29917cb02eb1a9170295d1f07eed86137fbd",
+   "dimensione": 595112,
+   "risorsa": "risorse/ee2ca3272079196db38da24a9c9a29917cb02eb1a9170295d1f07eed86137fbd.glb"
+  },
+  "modelli/GothicCommode_01.glb": {
+   "sha256": "c2747b0bc96416a5e8dcaac2427d0e633d431effd9e36419928b29fbbe5aef7b",
+   "dimensione": 306448,
+   "risorsa": "risorse/c2747b0bc96416a5e8dcaac2427d0e633d431effd9e36419928b29fbbe5aef7b.glb"
+  },
+  "modelli/GreenChair_01.glb": {
+   "sha256": "c80d4f048814ead5623324f032b79f6fc42ecdbf4c0ab6d0a046fd95e4b9cd48",
+   "dimensione": 410776,
+   "risorsa": "risorse/c80d4f048814ead5623324f032b79f6fc42ecdbf4c0ab6d0a046fd95e4b9cd48.glb"
+  },
+  "modelli/Lantern_01.glb": {
+   "sha256": "109bdd287a432d2230db2cf865fb41ee7ef3de837e8308ac43da87282aa4274c",
+   "dimensione": 807600,
+   "risorsa": "risorse/109bdd287a432d2230db2cf865fb41ee7ef3de837e8308ac43da87282aa4274c.glb"
   },
   "modelli/Ottoman_01.glb": {
    "sha256": "42b0e799c6d41c472c05bdf0931d028c4ed814fff7d3696f7b91639184868861",
@@ -407,6 +447,11 @@
    "dimensione": 538088,
    "risorsa": "risorse/327b61fbe507b343f08ab2bbaafa9a06febfe03b2ba908babda1af2dc469fe5e.glb"
   },
+  "modelli/SchoolDesk_01.glb": {
+   "sha256": "32fe5261a3ec3346706c0692dcb6bf9e2d599fcd6668e45e909994d76ff42fbf",
+   "dimensione": 230644,
+   "risorsa": "risorse/32fe5261a3ec3346706c0692dcb6bf9e2d599fcd6668e45e909994d76ff42fbf.glb"
+  },
   "modelli/Shelf_01.glb": {
    "sha256": "5b38db8f399299e3e8b48bafe0a997c9a2783287873e57c2944aad9d9eafad34",
    "dimensione": 268820,
@@ -417,15 +462,110 @@
    "dimensione": 344124,
    "risorsa": "risorse/8564203f1a119258b89bef313f6c2d51a7b9fbf2dff4598900c221b9b826cdd2.glb"
   },
+  "modelli/WoodenChair_01.glb": {
+   "sha256": "4a702219993871b9526b6fa66ea743cffdcee01c9fa9ff4b992a0ac538d11d18",
+   "dimensione": 710504,
+   "risorsa": "risorse/4a702219993871b9526b6fa66ea743cffdcee01c9fa9ff4b992a0ac538d11d18.glb"
+  },
+  "modelli/WoodenTable_01.glb": {
+   "sha256": "e3947614b0281273c3efe2d5d6c9e5e4ea8811b1937ad6d56c0f8b83e0e1c53e",
+   "dimensione": 256632,
+   "risorsa": "risorse/e3947614b0281273c3efe2d5d6c9e5e4ea8811b1937ad6d56c0f8b83e0e1c53e.glb"
+  },
+  "modelli/WoodenTable_03.glb": {
+   "sha256": "3acf5b338ebe6329b9bf0774a94dfd016d0a4cbff4c880251533409ac79e7c00",
+   "dimensione": 307020,
+   "risorsa": "risorse/3acf5b338ebe6329b9bf0774a94dfd016d0a4cbff4c880251533409ac79e7c00.glb"
+  },
+  "modelli/alarm_clock_01.glb": {
+   "sha256": "f17d2ab728f634e3581df7a5fe5c8d89bd083e03b7a9a76bb7c2255099e1e6ef",
+   "dimensione": 311708,
+   "risorsa": "risorse/f17d2ab728f634e3581df7a5fe5c8d89bd083e03b7a9a76bb7c2255099e1e6ef.glb"
+  },
+  "modelli/anthurium_botany_01.glb": {
+   "sha256": "1bda58825b3f9aed42e3b6eb5a04eb162480de29831693448f607d82f04444d7",
+   "dimensione": 535724,
+   "risorsa": "risorse/1bda58825b3f9aed42e3b6eb5a04eb162480de29831693448f607d82f04444d7.glb"
+  },
   "modelli/antique_ceramic_vase_01.glb": {
    "sha256": "db5201c1f0486c3e14a93580ceaa4a588a26f9a3409116ca26cd72b1d38452e6",
    "dimensione": 236640,
    "risorsa": "risorse/db5201c1f0486c3e14a93580ceaa4a588a26f9a3409116ca26cd72b1d38452e6.glb"
   },
+  "modelli/atelier_arch_wardrobe.glb": {
+   "sha256": "d6c1a6f8477deed8a62fe9b16471b8c8a922a12586a6bf3a4213cf8a676b306e",
+   "dimensione": 788784,
+   "risorsa": "risorse/d6c1a6f8477deed8a62fe9b16471b8c8a922a12586a6bf3a4213cf8a676b306e.glb"
+  },
   "modelli/bar_chair_round_01.glb": {
    "sha256": "ba3ecdc632b02b17d179a036e61e0733f8a1d31ad597c1721a8cb04d56434647",
    "dimensione": 946960,
    "risorsa": "risorse/ba3ecdc632b02b17d179a036e61e0733f8a1d31ad597c1721a8cb04d56434647.glb"
+  },
+  "modelli/bath_bidet.glb": {
+   "sha256": "29040fcf2243ee3fec4eac5af660a9ca63537883f507a4b1c05ef21c40cfe83e",
+   "dimensione": 159284,
+   "risorsa": "risorse/29040fcf2243ee3fec4eac5af660a9ca63537883f507a4b1c05ef21c40cfe83e.glb"
+  },
+  "modelli/bath_clawfoot_tub.glb": {
+   "sha256": "7f0bf788870176ce386fe5dd2080dfe76326fd7241c06906f04b8107b244cbb9",
+   "dimensione": 249816,
+   "risorsa": "risorse/7f0bf788870176ce386fe5dd2080dfe76326fd7241c06906f04b8107b244cbb9.glb"
+  },
+  "modelli/bath_double_vanity.glb": {
+   "sha256": "396da9eb65940ce1f0076ec58626c715eb8c07e56dbe908fc16721318b224e7d",
+   "dimensione": 753688,
+   "risorsa": "risorse/396da9eb65940ce1f0076ec58626c715eb8c07e56dbe908fc16721318b224e7d.glb"
+  },
+  "modelli/bath_floor_wc.glb": {
+   "sha256": "d53ef8db79e1530d9ed459838be4893efc457c3d9c0a049b493b7aa6246cd3fa",
+   "dimensione": 404908,
+   "risorsa": "risorse/d53ef8db79e1530d9ed459838be4893efc457c3d9c0a049b493b7aa6246cd3fa.glb"
+  },
+  "modelli/bath_pedestal_basin.glb": {
+   "sha256": "c81e82bf22278c69eb5d416cd60c739e2a0941dd86b1f3a6a69168d7fae9e9b7",
+   "dimensione": 531300,
+   "risorsa": "risorse/c81e82bf22278c69eb5d416cd60c739e2a0941dd86b1f3a6a69168d7fae9e9b7.glb"
+  },
+  "modelli/bath_round_mirror.glb": {
+   "sha256": "dcef0898d46bfcbf0b5faede9e47457b1b8f73fcff97eb16d3020f4abe5e401e",
+   "dimensione": 78176,
+   "risorsa": "risorse/dcef0898d46bfcbf0b5faede9e47457b1b8f73fcff97eb16d3020f4abe5e401e.glb"
+  },
+  "modelli/bath_shower_column.glb": {
+   "sha256": "f2029a5135b44b35f5ff014cb73085c0604077624dbc41e8661a7e568ae74d12",
+   "dimensione": 515684,
+   "risorsa": "risorse/f2029a5135b44b35f5ff014cb73085c0604077624dbc41e8661a7e568ae74d12.glb"
+  },
+  "modelli/bath_shower_enclosure.glb": {
+   "sha256": "1a0bf3cb5ea2930bac6cb6a0e1910af71ae52e9fac20acd3bdb3a5ce14cd6630",
+   "dimensione": 478700,
+   "risorsa": "risorse/1a0bf3cb5ea2930bac6cb6a0e1910af71ae52e9fac20acd3bdb3a5ce14cd6630.glb"
+  },
+  "modelli/bath_single_vanity.glb": {
+   "sha256": "95419a38aa4f777002fdfd542010016043a8abcc12ca5534e496888be59678a2",
+   "dimensione": 1153404,
+   "risorsa": "risorse/95419a38aa4f777002fdfd542010016043a8abcc12ca5534e496888be59678a2.glb"
+  },
+  "modelli/bath_storage_tower.glb": {
+   "sha256": "b782d963b64f09f7ee3824b60393854a1871d1b02f1b478b22318f4c2b786e86",
+   "dimensione": 542832,
+   "risorsa": "risorse/b782d963b64f09f7ee3824b60393854a1871d1b02f1b478b22318f4c2b786e86.glb"
+  },
+  "modelli/bath_towel_warmer.glb": {
+   "sha256": "45d4ac3a82ef18ea43dc41ebe7d96de18e1980c533150139d83b866e121c41f5",
+   "dimensione": 283852,
+   "risorsa": "risorse/45d4ac3a82ef18ea43dc41ebe7d96de18e1980c533150139d83b866e121c41f5.glb"
+  },
+  "modelli/bath_tub_filler.glb": {
+   "sha256": "33aedbd480247690cc1a6de64e0c0fbec9c861fdd4d89ad5cf5ae51ebbbbaa4e",
+   "dimensione": 186492,
+   "risorsa": "risorse/33aedbd480247690cc1a6de64e0c0fbec9c861fdd4d89ad5cf5ae51ebbbbaa4e.glb"
+  },
+  "modelli/bath_wall_wc.glb": {
+   "sha256": "267c34bc329eef33402f52c21afa9f3bb2b2f6e95bfcfe8c7b50f7bf21f090c7",
+   "dimensione": 578576,
+   "risorsa": "risorse/267c34bc329eef33402f52c21afa9f3bb2b2f6e95bfcfe8c7b50f7bf21f090c7.glb"
   },
   "modelli/book_encyclopedia_set_01.glb": {
    "sha256": "47b93a25e4aaf6417d7c4694c1de3c7c8b528ac3a6956ff4ff32bce5f3c9ce02",
@@ -437,6 +577,31 @@
    "dimensione": 813692,
    "risorsa": "risorse/8f15b2f6793da4354e3200ecb2930851f09a07c45dd05cdd928842103289450c.glb"
   },
+  "modelli/brass_diya_lantern.glb": {
+   "sha256": "fe7ad15091b75e092654cba6e1d551fc9e3dfecfc69e52e582509014a7194d64",
+   "dimensione": 383732,
+   "risorsa": "risorse/fe7ad15091b75e092654cba6e1d551fc9e3dfecfc69e52e582509014a7194d64.glb"
+  },
+  "modelli/brass_goblets.glb": {
+   "sha256": "14448e4634a3c42a7f48be874403bfe9e002c532a481d72a1bdf43a60dc95f24",
+   "dimensione": 522348,
+   "risorsa": "risorse/14448e4634a3c42a7f48be874403bfe9e002c532a481d72a1bdf43a60dc95f24.glb"
+  },
+  "modelli/brass_pan_01.glb": {
+   "sha256": "005d4f4032e02f6fd8e21d6cbe93e575aa60497f1e0c716d064e7990631ba473",
+   "dimensione": 174384,
+   "risorsa": "risorse/005d4f4032e02f6fd8e21d6cbe93e575aa60497f1e0c716d064e7990631ba473.glb"
+  },
+  "modelli/brass_pot_01.glb": {
+   "sha256": "c5b19d9eced6895db0637e1cc80e95030c711a6c25340ef33b8c7e868ade4192",
+   "dimensione": 151068,
+   "risorsa": "risorse/c5b19d9eced6895db0637e1cc80e95030c711a6c25340ef33b8c7e868ade4192.glb"
+  },
+  "modelli/brass_pot_02.glb": {
+   "sha256": "9636a3944cbe73215d1fa19880c71af71c43786897ce583a54365a7da3cc81ab",
+   "dimensione": 143328,
+   "risorsa": "risorse/9636a3944cbe73215d1fa19880c71af71c43786897ce583a54365a7da3cc81ab.glb"
+  },
   "modelli/brass_vase_01.glb": {
    "sha256": "30afc75b4e0c6bb4c09d0a853de4e5e5fc131d2efe4d98a9956d085f67c7a7b6",
    "dimensione": 441192,
@@ -447,10 +612,90 @@
    "dimensione": 227124,
    "risorsa": "risorse/0703428eb307d889a2ba43aa89bf4a830ee0d37b7c52927fcea388981890ae2b.glb"
   },
+  "modelli/brass_vase_03.glb": {
+   "sha256": "2d0c97a1cad972ddabd181adf0fec74a6c8eeb7d3895cc83a52dcf61352b590a",
+   "dimensione": 143920,
+   "risorsa": "risorse/2d0c97a1cad972ddabd181adf0fec74a6c8eeb7d3895cc83a52dcf61352b590a.glb"
+  },
+  "modelli/brass_vase_04.glb": {
+   "sha256": "6449d3f1ccb0b03a78e1f8412f837eee16b1cac28b825744dfa9140c02780463",
+   "dimensione": 122404,
+   "risorsa": "risorse/6449d3f1ccb0b03a78e1f8412f837eee16b1cac28b825744dfa9140c02780463.glb"
+  },
+  "modelli/cabinet_butcher_island.glb": {
+   "sha256": "31f698294be0f052d629f43f21c92bb36a396ea61aa1863722f4f29538995716",
+   "dimensione": 995988,
+   "risorsa": "risorse/31f698294be0f052d629f43f21c92bb36a396ea61aa1863722f4f29538995716.glb"
+  },
+  "modelli/cabinet_farmhouse_sink.glb": {
+   "sha256": "7de81b079600b451b837ea845275ec2c15296ecee6240896c21b6819aaabc200",
+   "dimensione": 402224,
+   "risorsa": "risorse/7de81b079600b451b837ea845275ec2c15296ecee6240896c21b6819aaabc200.glb"
+  },
+  "modelli/cabinet_oven_tower.glb": {
+   "sha256": "da52a67ce8042577f3abab82e4cf27ffe222e5312e6384eb6bba4a6d1d72ceb7",
+   "dimensione": 440928,
+   "risorsa": "risorse/da52a67ce8042577f3abab82e4cf27ffe222e5312e6384eb6bba4a6d1d72ceb7.glb"
+  },
+  "modelli/cabinet_pantry.glb": {
+   "sha256": "19dc67266c52bb01876ad3fe12599c815751a612d18061125f6873e94c65ce39",
+   "dimensione": 940356,
+   "risorsa": "risorse/19dc67266c52bb01876ad3fe12599c815751a612d18061125f6873e94c65ce39.glb"
+  },
+  "modelli/cabinet_pull_down_tap.glb": {
+   "sha256": "7c10a4165c23000d85b289c9c64074476c15dd075d512d972d987a3d467c8079",
+   "dimensione": 86460,
+   "risorsa": "risorse/7c10a4165c23000d85b289c9c64074476c15dd075d512d972d987a3d467c8079.glb"
+  },
+  "modelli/cabinet_sink_base.glb": {
+   "sha256": "a8c32100e8b55795beae06a23c12f43ec270e116ee3e438f7e264cc87c7d4dd1",
+   "dimensione": 1041788,
+   "risorsa": "risorse/a8c32100e8b55795beae06a23c12f43ec270e116ee3e438f7e264cc87c7d4dd1.glb"
+  },
+  "modelli/cabinet_steel_sink.glb": {
+   "sha256": "8010fe93a6a06fe43f32122f76e627808377886c78c1f3dd45079363d09e4e2c",
+   "dimensione": 381052,
+   "risorsa": "risorse/8010fe93a6a06fe43f32122f76e627808377886c78c1f3dd45079363d09e4e2c.glb"
+  },
+  "modelli/cabinet_wall_shaker.glb": {
+   "sha256": "e4c691a1272b95066ee0845d1dc389436d23da035a7020190680f6f7eb7f9b77",
+   "dimensione": 365576,
+   "risorsa": "risorse/e4c691a1272b95066ee0845d1dc389436d23da035a7020190680f6f7eb7f9b77.glb"
+  },
+  "modelli/cabinet_walnut_shaker.glb": {
+   "sha256": "23d8d27dca14ce2695a47296940e4b10f136fe6e2b07e3a2f041b83657e33b92",
+   "dimensione": 554400,
+   "risorsa": "risorse/23d8d27dca14ce2695a47296940e4b10f136fe6e2b07e3a2f041b83657e33b92.glb"
+  },
+  "modelli/caged_hanging_light.glb": {
+   "sha256": "f8cf8fc3c1de7fdb6bf3860a1d6793f0fa28ec1a9b0a94f16ce50aa936bf2c1a",
+   "dimensione": 643548,
+   "risorsa": "risorse/f8cf8fc3c1de7fdb6bf3860a1d6793f0fa28ec1a9b0a94f16ce50aa936bf2c1a.glb"
+  },
   "modelli/calathea_orbifolia_01.glb": {
    "sha256": "773888e8dbd318040faad8ad9233394bc08785eae7719c239a32bb9185f6c0a7",
    "dimensione": 366652,
    "risorsa": "risorse/773888e8dbd318040faad8ad9233394bc08785eae7719c239a32bb9185f6c0a7.glb"
+  },
+  "modelli/carved_wooden_elephant.glb": {
+   "sha256": "f5c7b1ce4c6772da537378b852037a2020716e8de8fa48b07bf80ad7a010d194",
+   "dimensione": 158136,
+   "risorsa": "risorse/f5c7b1ce4c6772da537378b852037a2020716e8de8fa48b07bf80ad7a010d194.glb"
+  },
+  "modelli/carved_wooden_plate.glb": {
+   "sha256": "347caf8d479e0e9746918dbc3cb295b1a585bab10969fd5095237c7072b47ac7",
+   "dimensione": 134068,
+   "risorsa": "risorse/347caf8d479e0e9746918dbc3cb295b1a585bab10969fd5095237c7072b47ac7.glb"
+  },
+  "modelli/ceiling_fan.glb": {
+   "sha256": "0ca129ba61bdff94b1f80ad1a97f98449798bb118fc5839544de1b4ff57fa1b7",
+   "dimensione": 419204,
+   "risorsa": "risorse/0ca129ba61bdff94b1f80ad1a97f98449798bb118fc5839544de1b4ff57fa1b7.glb"
+  },
+  "modelli/ceramic_pot.glb": {
+   "sha256": "54df1ad439aa589973796862a4d776cc7013aed5c3acd6be45a5374fb581eb20",
+   "dimensione": 161304,
+   "risorsa": "risorse/54df1ad439aa589973796862a4d776cc7013aed5c3acd6be45a5374fb581eb20.glb"
   },
   "modelli/ceramic_vase_01.glb": {
    "sha256": "179de9b6b89b46d50535ed787825e6d972bf769dba038c49464f9865fb136ef1",
@@ -467,10 +712,55 @@
    "dimensione": 305904,
    "risorsa": "risorse/8d121de2f9583da51887c30d1f9a9c3a12bdf34efe0e2cecd9184b4cfb81c799.glb"
   },
+  "modelli/ceramic_vase_04.glb": {
+   "sha256": "ebc9bee108e24a7d2053e056e8aefa4a8214ddf327641a2f4b3ba9960ef19f49",
+   "dimensione": 241928,
+   "risorsa": "risorse/ebc9bee108e24a7d2053e056e8aefa4a8214ddf327641a2f4b3ba9960ef19f49.glb"
+  },
+  "modelli/cheiridopsis_succulent.glb": {
+   "sha256": "5c4ceeed7a1abfa067d50fd0beef4f61981af00da2c305f93ff7be10c9f86384",
+   "dimensione": 141964,
+   "risorsa": "risorse/5c4ceeed7a1abfa067d50fd0beef4f61981af00da2c305f93ff7be10c9f86384.glb"
+  },
   "modelli/chinese_armchair.glb": {
    "sha256": "6de428e7cea669d06ed883e6b4bf66ff83cff864c17d203d1740ff41a5f92d35",
    "dimensione": 331720,
    "risorsa": "risorse/6de428e7cea669d06ed883e6b4bf66ff83cff864c17d203d1740ff41a5f92d35.glb"
+  },
+  "modelli/chinese_cabinet.glb": {
+   "sha256": "512f0db9fd113e3d750fe42b1c3d07aeb7842ae7fd033f929a61b978ee8131a5",
+   "dimensione": 588988,
+   "risorsa": "risorse/512f0db9fd113e3d750fe42b1c3d07aeb7842ae7fd033f929a61b978ee8131a5.glb"
+  },
+  "modelli/chinese_chandelier.glb": {
+   "sha256": "de77787912cc79ffad61d97c9532f953fe1a34d75a67c9dd7e4e888d0f59406c",
+   "dimensione": 495512,
+   "risorsa": "risorse/de77787912cc79ffad61d97c9532f953fe1a34d75a67c9dd7e4e888d0f59406c.glb"
+  },
+  "modelli/chinese_commode.glb": {
+   "sha256": "29a94673062122f4d87a9e4d7bb8a1417e9b42268a58e328dcb862aa107066e8",
+   "dimensione": 415532,
+   "risorsa": "risorse/29a94673062122f4d87a9e4d7bb8a1417e9b42268a58e328dcb862aa107066e8.glb"
+  },
+  "modelli/chinese_console_table.glb": {
+   "sha256": "de09f3df983049d07008ad14015b7f29264d0efd665abea0bc306727b4106fc4",
+   "dimensione": 714488,
+   "risorsa": "risorse/de09f3df983049d07008ad14015b7f29264d0efd665abea0bc306727b4106fc4.glb"
+  },
+  "modelli/chinese_screen_panels.glb": {
+   "sha256": "b7d1f1951b338bb85e514833864caaf9f847ead79ceae2ac31d1e8974a93609c",
+   "dimensione": 297996,
+   "risorsa": "risorse/b7d1f1951b338bb85e514833864caaf9f847ead79ceae2ac31d1e8974a93609c.glb"
+  },
+  "modelli/chinese_sofa.glb": {
+   "sha256": "7fd3ae716b87f55f1ab0c576d42332fc33a039d228b251c54077b2e67fb8d75f",
+   "dimensione": 358624,
+   "risorsa": "risorse/7fd3ae716b87f55f1ab0c576d42332fc33a039d228b251c54077b2e67fb8d75f.glb"
+  },
+  "modelli/chinese_stool.glb": {
+   "sha256": "aa64800fad6a6824c715b432256cad93b765b05c0f7586889176ed9a177462d3",
+   "dimensione": 123924,
+   "risorsa": "risorse/aa64800fad6a6824c715b432256cad93b765b05c0f7586889176ed9a177462d3.glb"
   },
   "modelli/chinese_tea_table.glb": {
    "sha256": "e35c3ea99caf7de4aeec397edfc9bc60896ff5183621ce69815710389c7a992f",
@@ -482,15 +772,35 @@
    "dimensione": 267208,
    "risorsa": "risorse/85ce8c3649c495589eb80718a3bbb86b17ca9b90684cab94e67c962e07813515.glb"
   },
+  "modelli/concrete_cat_statue.glb": {
+   "sha256": "042a5df480e5f4d0b23461590f49a280c9de813f5de9aaeb739d0b7be7ca9138",
+   "dimensione": 404888,
+   "risorsa": "risorse/042a5df480e5f4d0b23461590f49a280c9de813f5de9aaeb739d0b7be7ca9138.glb"
+  },
   "modelli/desk_lamp_arm_01.glb": {
    "sha256": "8fda7a7f6f22294c654ee2f5d3618a980361596bf6f88669daca51c43cdd1658",
    "dimensione": 660004,
    "risorsa": "risorse/8fda7a7f6f22294c654ee2f5d3618a980361596bf6f88669daca51c43cdd1658.glb"
   },
+  "modelli/dining_cane_chair.glb": {
+   "sha256": "976084c4aad7092ba73079f5d8bd1cc79d274b7c928c3f6e471815f5657a43c9",
+   "dimensione": 748324,
+   "risorsa": "risorse/976084c4aad7092ba73079f5d8bd1cc79d274b7c928c3f6e471815f5657a43c9.glb"
+  },
   "modelli/dining_chair_02.glb": {
    "sha256": "c1d12fa297fca541f989d59c57b49f2d5e7dc0e3219d7986b21dc00e90e6f8c1",
    "dimensione": 550132,
    "risorsa": "risorse/c1d12fa297fca541f989d59c57b49f2d5e7dc0e3219d7986b21dc00e90e6f8c1.glb"
+  },
+  "modelli/dining_oak_chair.glb": {
+   "sha256": "1b6a09056fa2e5c135b28c3ff9c4c3422646a3b14ffdc96099d32d44bcd7dc9f",
+   "dimensione": 469448,
+   "risorsa": "risorse/1b6a09056fa2e5c135b28c3ff9c4c3422646a3b14ffdc96099d32d44bcd7dc9f.glb"
+  },
+  "modelli/dining_table.glb": {
+   "sha256": "9d0d5758445277be3a646f51ac477191dda3ea1d5d77560468ca87ad5bf6fcea",
+   "dimensione": 383052,
+   "risorsa": "risorse/9d0d5758445277be3a646f51ac477191dda3ea1d5d77560468ca87ad5bf6fcea.glb"
   },
   "modelli/drawer_cabinet.glb": {
    "sha256": "6e1a459e4baf12e6cde7fa888e6aaaade1c9a8217697f55e354937ad6eb8d7d9",
@@ -507,6 +817,16 @@
    "dimensione": 790588,
    "risorsa": "risorse/4e920dc5cb4d8428a334e9144d2efb6d33481f46cf36e357c136e607e7c5dfa9.glb"
   },
+  "modelli/fern_02.glb": {
+   "sha256": "3b534990a64d76f4bb487475839c1520960b239f15e6a53565ee5f99a62627a3",
+   "dimensione": 191360,
+   "risorsa": "risorse/3b534990a64d76f4bb487475839c1520960b239f15e6a53565ee5f99a62627a3.glb"
+  },
+  "modelli/folding_wooden_stool.glb": {
+   "sha256": "3119bb3e326004934f7da11a43ae4014354f5057bca0ca7ca424c677d87b836e",
+   "dimensione": 264440,
+   "risorsa": "risorse/3119bb3e326004934f7da11a43ae4014354f5057bca0ca7ca424c677d87b836e.glb"
+  },
   "modelli/gallinera_chair.glb": {
    "sha256": "13d5bdcbcd705a54b2e3d9af30d674e279f3cfa337baf425fdad7f36dca3669a",
    "dimensione": 512712,
@@ -516,6 +836,11 @@
    "sha256": "d61b7d0e9d208c7384ad41c8c2b912643ca5df93dcb59700afc19b40c2a2eb26",
    "dimensione": 363508,
    "risorsa": "risorse/d61b7d0e9d208c7384ad41c8c2b912643ca5df93dcb59700afc19b40c2a2eb26.glb"
+  },
+  "modelli/gothic_coffee_table.glb": {
+   "sha256": "0465012792bf0faec610c5c8047bba0b145f0c0029c3b828c01c0977fb941e81",
+   "dimensione": 933956,
+   "risorsa": "risorse/0465012792bf0faec610c5c8047bba0b145f0c0029c3b828c01c0977fb941e81.glb"
   },
   "modelli/hanging_industrial_lamp.glb": {
    "sha256": "88d35b3be8a8fb5e86bfa394e6456bf37a877903d947cbe626980bf58f454a74",
@@ -532,20 +857,100 @@
    "dimensione": 551864,
    "risorsa": "risorse/ed4e9d74f131d330ff244a1814af4718b64f8af02d313b27e5d8f5642db81223.glb"
   },
+  "modelli/horse_statue_01.glb": {
+   "sha256": "1348b54187b6a1f93f76d51adf3e07fcfd7aafac7ba98e4ec32ec2f0ad0d662c",
+   "dimensione": 493420,
+   "risorsa": "risorse/1348b54187b6a1f93f76d51adf3e07fcfd7aafac7ba98e4ec32ec2f0ad0d662c.glb"
+  },
+  "modelli/industrial_coffee_table.glb": {
+   "sha256": "a15efe5d9a8e0082d46bcb6f7ea5efe79f20de4843da5a04581ab6f118163ca3",
+   "dimensione": 1194472,
+   "risorsa": "risorse/a15efe5d9a8e0082d46bcb6f7ea5efe79f20de4843da5a04581ab6f118163ca3.glb"
+  },
+  "modelli/industrial_pipe_lamp.glb": {
+   "sha256": "21b66d032d3573dd290792aa716ed6125466bf8fcb2978b3d451c29f6190d24c",
+   "dimensione": 309104,
+   "risorsa": "risorse/21b66d032d3573dd290792aa716ed6125466bf8fcb2978b3d451c29f6190d24c.glb"
+  },
   "modelli/industrial_wall_lamp.glb": {
    "sha256": "d17185e02e61294623f1b6e235b47b028f01a530535527a114714cda94b9ca2a",
    "dimensione": 217640,
    "risorsa": "risorse/d17185e02e61294623f1b6e235b47b028f01a530535527a114714cda94b9ca2a.glb"
+  },
+  "modelli/industrial_wall_sconce.glb": {
+   "sha256": "024f3193517c9850396451251b956bc390fafd54ebf4b45f3d5baa439b831737",
+   "dimensione": 299912,
+   "risorsa": "risorse/024f3193517c9850396451251b956bc390fafd54ebf4b45f3d5baa439b831737.glb"
   },
   "modelli/jug_01.glb": {
    "sha256": "b6b8e020e74ca6228de92854b364b6ed7e52e9dd452c4358bb9164afaa16120f",
    "dimensione": 136408,
    "risorsa": "risorse/b6b8e020e74ca6228de92854b364b6ed7e52e9dd452c4358bb9164afaa16120f.glb"
   },
+  "modelli/kitchen_chimney_hood.glb": {
+   "sha256": "ad5ed74fdb8c40e4f88bd5abd0666480cf6b96e0d956cf948d37b228ab8c35bb",
+   "dimensione": 364336,
+   "risorsa": "risorse/ad5ed74fdb8c40e4f88bd5abd0666480cf6b96e0d956cf948d37b228ab8c35bb.glb"
+  },
+  "modelli/kitchen_counter_microwave.glb": {
+   "sha256": "057fad7fdc3190d01dea93341914e14aa15fcc2545348ff477b7c635a2b08b22",
+   "dimensione": 345256,
+   "risorsa": "risorse/057fad7fdc3190d01dea93341914e14aa15fcc2545348ff477b7c635a2b08b22.glb"
+  },
+  "modelli/kitchen_gas_range.glb": {
+   "sha256": "f24cf9ff9074736ce59c187c860b87135af193d65790c6e2b9d882935059f92d",
+   "dimensione": 803572,
+   "risorsa": "risorse/f24cf9ff9074736ce59c187c860b87135af193d65790c6e2b9d882935059f92d.glb"
+  },
+  "modelli/kitchen_induction_hob.glb": {
+   "sha256": "8044a7246238ecd8308a452eb2b744133d545ff86aa32b5156a888cef547c5f2",
+   "dimensione": 241688,
+   "risorsa": "risorse/8044a7246238ecd8308a452eb2b744133d545ff86aa32b5156a888cef547c5f2.glb"
+  },
+  "modelli/kitchen_kettle.glb": {
+   "sha256": "c3527cb558bfffbbb5bf3bd406ecf0e42d6f9cb332e82131f0c2ff47ef1256b2",
+   "dimensione": 108756,
+   "risorsa": "risorse/c3527cb558bfffbbb5bf3bd406ecf0e42d6f9cb332e82131f0c2ff47ef1256b2.glb"
+  },
+  "modelli/kitchen_side_by_side.glb": {
+   "sha256": "d7420e4dc620dd587f3cd2ee2d6324ffd18841013ede2a33c86d1532831a5d43",
+   "dimensione": 470900,
+   "risorsa": "risorse/d7420e4dc620dd587f3cd2ee2d6324ffd18841013ede2a33c86d1532831a5d43.glb"
+  },
+  "modelli/kitchen_toaster.glb": {
+   "sha256": "0d27b028e819c8ba6b04466e40df7c26b3f62a594e7c5fe99a7b80f66244b066",
+   "dimensione": 445008,
+   "risorsa": "risorse/0d27b028e819c8ba6b04466e40df7c26b3f62a594e7c5fe99a7b80f66244b066.glb"
+  },
   "modelli/lantern_chandelier_01.glb": {
    "sha256": "abd7657e7f15aad9d943c8e6f0774105551f029bdb66073df90a99ee40291060",
    "dimensione": 496916,
    "risorsa": "risorse/abd7657e7f15aad9d943c8e6f0774105551f029bdb66073df90a99ee40291060.glb"
+  },
+  "modelli/lounge_barrel_chair.glb": {
+   "sha256": "6368022b656c466edde0f7fb6f88980ffe706cd4080ef825540bf8a67dfe8c99",
+   "dimensione": 507112,
+   "risorsa": "risorse/6368022b656c466edde0f7fb6f88980ffe706cd4080ef825540bf8a67dfe8c99.glb"
+  },
+  "modelli/lounge_ottoman.glb": {
+   "sha256": "aa11e4fa5c928c4c1e205a79409aa911754379737131a407ba346174627f93a6",
+   "dimensione": 412196,
+   "risorsa": "risorse/aa11e4fa5c928c4c1e205a79409aa911754379737131a407ba346174627f93a6.glb"
+  },
+  "modelli/mantel_clock_01.glb": {
+   "sha256": "96e3479afaf00a5461c014a7ff4b9c24f03961662222c6c74582bd4b4ed2b577",
+   "dimensione": 574992,
+   "risorsa": "risorse/96e3479afaf00a5461c014a7ff4b9c24f03961662222c6c74582bd4b4ed2b577.glb"
+  },
+  "modelli/marble_bust_01.glb": {
+   "sha256": "7b4a9d2be2fc8c549d967119a62dc59d5ff6ee23d06285105fe90b7eb1e5eae7",
+   "dimensione": 414352,
+   "risorsa": "risorse/7b4a9d2be2fc8c549d967119a62dc59d5ff6ee23d06285105fe90b7eb1e5eae7.glb"
+  },
+  "modelli/metal_jug.glb": {
+   "sha256": "496d4e0ce9bbde46636366a30d402850317663cbd1c8e7934d37ac00d28ae7be",
+   "dimensione": 190008,
+   "risorsa": "risorse/496d4e0ce9bbde46636366a30d402850317663cbd1c8e7934d37ac00d28ae7be.glb"
   },
   "modelli/metal_office_desk.glb": {
    "sha256": "5b2b50c488a5cca3f976c1399c65f62a3aff07bf5ae97de60676c03a656f31d0",
@@ -556,6 +961,16 @@
    "sha256": "1df0b8210c7dae86d992ea1d576684849dec4013163493bf6bf903f079f5f710",
    "dimensione": 273816,
    "risorsa": "risorse/1df0b8210c7dae86d992ea1d576684849dec4013163493bf6bf903f079f5f710.glb"
+  },
+  "modelli/metal_stool_02.glb": {
+   "sha256": "17015245af2199235b74666cc71d24d3bcc7b12d2e8997832c4148e67f5e1174",
+   "dimensione": 250244,
+   "risorsa": "risorse/17015245af2199235b74666cc71d24d3bcc7b12d2e8997832c4148e67f5e1174.glb"
+  },
+  "modelli/metal_stool_03.glb": {
+   "sha256": "35102a7432f34479b78236c03a250e3f449701bc949b500a8196ce529c05d191",
+   "dimensione": 253356,
+   "risorsa": "risorse/35102a7432f34479b78236c03a250e3f449701bc949b500a8196ce529c05d191.glb"
   },
   "modelli/mid_century_lounge_chair.glb": {
    "sha256": "4bcc61b1fd4a8a00072ce95de5c0aaab10fb622ea522b23c926baf3dcf1611e0",
@@ -607,15 +1022,70 @@
    "dimensione": 243512,
    "risorsa": "risorse/1065104de3c5588589625abc17d3b4033f4ccd6a1c7395bb869d30a01e591699.glb"
   },
+  "modelli/painted_wooden_cabinet.glb": {
+   "sha256": "6d56c39e96af07d1b0b823f80beaf4979ca602717489c9f1c4e20a924b43046d",
+   "dimensione": 347636,
+   "risorsa": "risorse/6d56c39e96af07d1b0b823f80beaf4979ca602717489c9f1c4e20a924b43046d.glb"
+  },
+  "modelli/painted_wooden_cabinet_02.glb": {
+   "sha256": "b424a063c1347bf80f73a945307f1c5e5e2be9f71e1fffb880334348cc8dbb4b",
+   "dimensione": 250744,
+   "risorsa": "risorse/b424a063c1347bf80f73a945307f1c5e5e2be9f71e1fffb880334348cc8dbb4b.glb"
+  },
+  "modelli/painted_wooden_chair_01.glb": {
+   "sha256": "811094c55ced6a2ee018934a0ea7ae2010ac8f9f88c93080ea2b3fc6eafd774a",
+   "dimensione": 281484,
+   "risorsa": "risorse/811094c55ced6a2ee018934a0ea7ae2010ac8f9f88c93080ea2b3fc6eafd774a.glb"
+  },
+  "modelli/painted_wooden_chair_02.glb": {
+   "sha256": "10720dfa98323397aba96fd8593fba6facd951694be06b3aae15b03a77a76838",
+   "dimensione": 328828,
+   "risorsa": "risorse/10720dfa98323397aba96fd8593fba6facd951694be06b3aae15b03a77a76838.glb"
+  },
   "modelli/painted_wooden_nightstand.glb": {
    "sha256": "55b0c7310f0b4702ec9f6b76fdb7115e5f004133ecc9187684b000fed727b775",
    "dimensione": 464068,
    "risorsa": "risorse/55b0c7310f0b4702ec9f6b76fdb7115e5f004133ecc9187684b000fed727b775.glb"
   },
+  "modelli/painted_wooden_shelves.glb": {
+   "sha256": "36647186a92922618fcf4b3636b57230853b459013afb746b963334e6f43f43c",
+   "dimensione": 241336,
+   "risorsa": "risorse/36647186a92922618fcf4b3636b57230853b459013afb746b963334e6f43f43c.glb"
+  },
+  "modelli/painted_wooden_sofa.glb": {
+   "sha256": "b309633fdf59895a9a5e34bbc22d29a2527de88754df7e91a62e13b136f76bc6",
+   "dimensione": 441576,
+   "risorsa": "risorse/b309633fdf59895a9a5e34bbc22d29a2527de88754df7e91a62e13b136f76bc6.glb"
+  },
+  "modelli/painted_wooden_stool.glb": {
+   "sha256": "0de2c554c77cf6a18277e441aab7d1f3825a341e3656e3e4b4f68700fe112a42",
+   "dimensione": 139416,
+   "risorsa": "risorse/0de2c554c77cf6a18277e441aab7d1f3825a341e3656e3e4b4f68700fe112a42.glb"
+  },
+  "modelli/painted_wooden_table.glb": {
+   "sha256": "d8eb4118e460a8c36dba7d501aea9733c8f0dc0df39824ecf1b926ab6c5e40ce",
+   "dimensione": 203116,
+   "risorsa": "risorse/d8eb4118e460a8c36dba7d501aea9733c8f0dc0df39824ecf1b926ab6c5e40ce.glb"
+  },
+  "modelli/periwinkle_plant.glb": {
+   "sha256": "0320f19a63a6813259c61662e5db098d7c6ddea5376823856a567b5a02f541d3",
+   "dimensione": 402480,
+   "risorsa": "risorse/0320f19a63a6813259c61662e5db098d7c6ddea5376823856a567b5a02f541d3.glb"
+  },
   "modelli/planter_box_01.glb": {
    "sha256": "9290d7c50a28f00dbd711900850b460036bdbba0b74a9b350be037be1fcfd980",
    "dimensione": 469124,
    "risorsa": "risorse/9290d7c50a28f00dbd711900850b460036bdbba0b74a9b350be037be1fcfd980.glb"
+  },
+  "modelli/planter_box_02.glb": {
+   "sha256": "43046b875b57b637e9f0759e7dc25da80d6c61ef1f82b48bba55ca1853d6b9cf",
+   "dimensione": 546184,
+   "risorsa": "risorse/43046b875b57b637e9f0759e7dc25da80d6c61ef1f82b48bba55ca1853d6b9cf.glb"
+  },
+  "modelli/planter_box_03.glb": {
+   "sha256": "30c4b014c2a6e0a45899bcf43a42ac8bb122fc9c00f347391165b343507148cc",
+   "dimensione": 605076,
+   "risorsa": "risorse/30c4b014c2a6e0a45899bcf43a42ac8bb122fc9c00f347391165b343507148cc.glb"
   },
   "modelli/planter_pot_clay.glb": {
    "sha256": "585dc392a7ed14a3c395391d4830c65191c23a82f6d67a0706d8b51949592bef",
@@ -647,10 +1117,55 @@
    "dimensione": 477600,
    "risorsa": "risorse/788be28779b051335b84212ed29a3f163641b8cd0515a766d840955e30248d80.glb"
   },
+  "modelli/premium_grey_marble_dining.glb": {
+   "sha256": "e3cc53743fc12c5255488aa5cd3181da0ee06d1652ab7a8c7ecb8e819b8df2a4",
+   "dimensione": 672256,
+   "risorsa": "risorse/e3cc53743fc12c5255488aa5cd3181da0ee06d1652ab7a8c7ecb8e819b8df2a4.glb"
+  },
+  "modelli/premium_walnut_bedside.glb": {
+   "sha256": "347de46d1c49acc1ab6d72bc62978d5434a913f1b83341946e2d5acb7ef119c0",
+   "dimensione": 741720,
+   "risorsa": "risorse/347de46d1c49acc1ab6d72bc62978d5434a913f1b83341946e2d5acb7ef119c0.glb"
+  },
+  "modelli/refined_low_walnut_bed.glb": {
+   "sha256": "0ba7c105d1b3846965e84b5ad344dfed1b5d9774603ee4318a93b6a0084ced8b",
+   "dimensione": 1834784,
+   "risorsa": "risorse/0ba7c105d1b3846965e84b5ad344dfed1b5d9774603ee4318a93b6a0084ced8b.glb"
+  },
+  "modelli/refined_oak_platform_bed.glb": {
+   "sha256": "c42154107b60d4554c7ce7571ec6f9bfb09cfef5228e7c95361c55b676ea970f",
+   "dimensione": 1309848,
+   "risorsa": "risorse/c42154107b60d4554c7ce7571ec6f9bfb09cfef5228e7c95361c55b676ea970f.glb"
+  },
+  "modelli/refined_upholstered_divan_bed.glb": {
+   "sha256": "bb6202466f825a1573fcf04f312f7d92736be66410c508c65e45dce9c9368b54",
+   "dimensione": 1938656,
+   "risorsa": "risorse/bb6202466f825a1573fcf04f312f7d92736be66410c508c65e45dce9c9368b54.glb"
+  },
+  "modelli/residential_dishwasher.glb": {
+   "sha256": "5b199e94ca24e1a367e743e7f51d168ed8014089b2425458828faa9eb619c19a",
+   "dimensione": 106848,
+   "risorsa": "risorse/5b199e94ca24e1a367e743e7f51d168ed8014089b2425458828faa9eb619c19a.glb"
+  },
+  "modelli/residential_powder_vanity.glb": {
+   "sha256": "e72e306b5dc32e212210ed42a262f71257c3ae371abe9254ec5c4a06e3f9e12c",
+   "dimensione": 587992,
+   "risorsa": "risorse/e72e306b5dc32e212210ed42a262f71257c3ae371abe9254ec5c4a06e3f9e12c.glb"
+  },
   "modelli/round_wooden_table_01.glb": {
    "sha256": "1613099e0b787fcd8ea9bf4488719008d9864c8140c4376c17ec4e66c9eb9aec",
    "dimensione": 345764,
    "risorsa": "risorse/1613099e0b787fcd8ea9bf4488719008d9864c8140c4376c17ec4e66c9eb9aec.glb"
+  },
+  "modelli/round_wooden_table_02.glb": {
+   "sha256": "cc919a67067746952287a7b99d6b239556a74c34a8ce61301ae92e8f10091467",
+   "dimensione": 321076,
+   "risorsa": "risorse/cc919a67067746952287a7b99d6b239556a74c34a8ce61301ae92e8f10091467.glb"
+  },
+  "modelli/scandinavian_masonry_heater.glb": {
+   "sha256": "20db6b6f5095c8c862dbe5687b23bfedec0369b016dd4b530412f740c9053009",
+   "dimensione": 525288,
+   "risorsa": "risorse/20db6b6f5095c8c862dbe5687b23bfedec0369b016dd4b530412f740c9053009.glb"
   },
   "modelli/side_table_01.glb": {
    "sha256": "64af2974557a0584e3563af79d667029e1bdd43617ae548cc2ae9937b04e0648",
@@ -661,6 +1176,11 @@
    "sha256": "f0ed3727806c9dae3e5b45b66bf3f18c48c857c632c644a3fe6591387fae8e4d",
    "dimensione": 322416,
    "risorsa": "risorse/f0ed3727806c9dae3e5b45b66bf3f18c48c857c632c644a3fe6591387fae8e4d.glb"
+  },
+  "modelli/small_wooden_table_01.glb": {
+   "sha256": "6e1f3da95e94eda0c32f5d47ceccfa6e8a5d883cd2867c81c597093f35a2e935",
+   "dimensione": 247516,
+   "risorsa": "risorse/6e1f3da95e94eda0c32f5d47ceccfa6e8a5d883cd2867c81c597093f35a2e935.glb"
   },
   "modelli/sofa_02.glb": {
    "sha256": "6be9ca327f0fec8ad2785161e26372fd4f96d79615e736bd12ab80c650409095",
@@ -677,10 +1197,30 @@
    "dimensione": 121840,
    "risorsa": "risorse/41c2e471203434800d09ea65541bc8f25e405e9c7eabddec7eea4c2fdf77079c.glb"
   },
+  "modelli/standing_picture_frame_02.glb": {
+   "sha256": "d82a2829304853acdcbeb97b2b45c4a10871a742ea6b3df8c94440ecdbc18cca",
+   "dimensione": 169580,
+   "risorsa": "risorse/d82a2829304853acdcbeb97b2b45c4a10871a742ea6b3df8c94440ecdbc18cca.glb"
+  },
   "modelli/steel_frame_shelves_01.glb": {
    "sha256": "d54b299f7587ff1bf1b8056c8ef8fc0d5d1450722ff150241ae8376bedcdf9c9",
    "dimensione": 389892,
    "risorsa": "risorse/d54b299f7587ff1bf1b8056c8ef8fc0d5d1450722ff150241ae8376bedcdf9c9.glb"
+  },
+  "modelli/steel_frame_shelves_02.glb": {
+   "sha256": "743838b3e5c8c9c60bde753ccc2c575cd1f6de898249cea97559eed018ec2094",
+   "dimensione": 309952,
+   "risorsa": "risorse/743838b3e5c8c9c60bde753ccc2c575cd1f6de898249cea97559eed018ec2094.glb"
+  },
+  "modelli/steel_frame_shelves_03.glb": {
+   "sha256": "954a00a58210d801fcc069955ee13de7f15aa9c7a54c52385b6a2f7b85e00635",
+   "dimensione": 549764,
+   "risorsa": "risorse/954a00a58210d801fcc069955ee13de7f15aa9c7a54c52385b6a2f7b85e00635.glb"
+  },
+  "modelli/stone_fire_pit.glb": {
+   "sha256": "e6317aa37d0c7997e3bc74c1ecc9ac8e23f1fd476b1939d01b0f0e11d12615fa",
+   "dimensione": 393120,
+   "risorsa": "risorse/e6317aa37d0c7997e3bc74c1ecc9ac8e23f1fd476b1939d01b0f0e11d12615fa.glb"
   },
   "modelli/street_lamp_01.glb": {
    "sha256": "a4a9ae32fd5bf6c6f7dca50251af263b3fd9db3d520ba7d304e8f77061f67631",
@@ -691,6 +1231,11 @@
    "sha256": "85eb7983dc2de7a3605a8e11edc44e15ea20e223617b97e86f11ee7f5e0819a7",
    "dimensione": 543928,
    "risorsa": "risorse/85eb7983dc2de7a3605a8e11edc44e15ea20e223617b97e86f11ee7f5e0819a7.glb"
+  },
+  "modelli/studio_l_sofa_left.glb": {
+   "sha256": "5a52593a8b096651c3804f72e18a84ee077bcd44b306aa11574d38e92d36dffc",
+   "dimensione": 992672,
+   "risorsa": "risorse/5a52593a8b096651c3804f72e18a84ee077bcd44b306aa11574d38e92d36dffc.glb"
   },
   "modelli/tea_set_01.glb": {
    "sha256": "5f478df44b30d7b2283520f4454e146a14456bde4a3ecea291c664050ff16ecf",
@@ -707,15 +1252,85 @@
    "dimensione": 291992,
    "risorsa": "risorse/e0bc49c88c228f18522c8e8975e2aaf3a928b5b16ff63a3b36e227a7dfe014cd.glb"
   },
+  "modelli/vintage_cabinet_01.glb": {
+   "sha256": "52fa8d06030a5dbcfb0573182bc03069a8ab33e2f58da0152a9a0c3d2332dd5d",
+   "dimensione": 1518452,
+   "risorsa": "risorse/52fa8d06030a5dbcfb0573182bc03069a8ab33e2f58da0152a9a0c3d2332dd5d.glb"
+  },
+  "modelli/vintage_day_bed.glb": {
+   "sha256": "41f439181f70ea8d5c7e833a426f65d4de5169166aefd007a8d586d08f19c104",
+   "dimensione": 658940,
+   "risorsa": "risorse/41f439181f70ea8d5c7e833a426f65d4de5169166aefd007a8d586d08f19c104.glb"
+  },
+  "modelli/vintage_electric_kettle.glb": {
+   "sha256": "d0750309b18f4ae450f2d4aebe6db2ea73f6305ec72c866e28195685727ec192",
+   "dimensione": 429684,
+   "risorsa": "risorse/d0750309b18f4ae450f2d4aebe6db2ea73f6305ec72c866e28195685727ec192.glb"
+  },
+  "modelli/vintage_grandfather_clock_01.glb": {
+   "sha256": "de11278457bf9a57740892f14b2339e9b1d547b2e30dc718c4c3d20e10c1efc9",
+   "dimensione": 514228,
+   "risorsa": "risorse/de11278457bf9a57740892f14b2339e9b1d547b2e30dc718c4c3d20e10c1efc9.glb"
+  },
+  "modelli/vintage_oil_lamp.glb": {
+   "sha256": "80fd1350f327debfd6deb51de24da17d6df16d6b36867354ff07ebafdca62cc8",
+   "dimensione": 232656,
+   "risorsa": "risorse/80fd1350f327debfd6deb51de24da17d6df16d6b36867354ff07ebafdca62cc8.glb"
+  },
+  "modelli/vintage_suitcase.glb": {
+   "sha256": "9ec891bd8ac4bb929609f2901e44afbc05581a3b5e281247ffcd0200b2b9e21b",
+   "dimensione": 283364,
+   "risorsa": "risorse/9ec891bd8ac4bb929609f2901e44afbc05581a3b5e281247ffcd0200b2b9e21b.glb"
+  },
+  "modelli/vintage_wooden_drawer_01.glb": {
+   "sha256": "d348fecfabc8c2bb5d16ffc64e53380a36a215911c70528aa3725b3635328279",
+   "dimensione": 446780,
+   "risorsa": "risorse/d348fecfabc8c2bb5d16ffc64e53380a36a215911c70528aa3725b3635328279.glb"
+  },
+  "modelli/watering_can_metal_01.glb": {
+   "sha256": "81f683bdab9bdeb09cdad9887738b2e4622ae0c3200d437d42dea5a7ff88fe09",
+   "dimensione": 367768,
+   "risorsa": "risorse/81f683bdab9bdeb09cdad9887738b2e4622ae0c3200d437d42dea5a7ff88fe09.glb"
+  },
   "modelli/wicker_basket_01.glb": {
    "sha256": "432e9382e1fa044c557ebf048881e9d9209a5b7bc91beb0543de81d3de8ba645",
    "dimensione": 550720,
    "risorsa": "risorse/432e9382e1fa044c557ebf048881e9d9209a5b7bc91beb0543de81d3de8ba645.glb"
   },
+  "modelli/wicker_basket_02.glb": {
+   "sha256": "711674a33ddfcd0a1c81087b340bc202e323f69c9c450f8493e3ea145ae282d1",
+   "dimensione": 505776,
+   "risorsa": "risorse/711674a33ddfcd0a1c81087b340bc202e323f69c9c450f8493e3ea145ae282d1.glb"
+  },
+  "modelli/wine_bottles_01.glb": {
+   "sha256": "996c8a4ec252030c3174f6a48de7d3ac847dc47dd0e44b2ae5f0c1abe14e0214",
+   "dimensione": 703976,
+   "risorsa": "risorse/996c8a4ec252030c3174f6a48de7d3ac847dc47dd0e44b2ae5f0c1abe14e0214.glb"
+  },
+  "modelli/wooden_bookshelf_worn.glb": {
+   "sha256": "4564302ee9ecb6c47c5d31075203fe202365c829f11ba7880a266acaecf5ecf9",
+   "dimensione": 589204,
+   "risorsa": "risorse/4564302ee9ecb6c47c5d31075203fe202365c829f11ba7880a266acaecf5ecf9.glb"
+  },
   "modelli/wooden_bowl_01.glb": {
    "sha256": "9a82be14b1fe78586499b74714f653386806d4a02bc4690735714039d036e8f3",
    "dimensione": 326652,
    "risorsa": "risorse/9a82be14b1fe78586499b74714f653386806d4a02bc4690735714039d036e8f3.glb"
+  },
+  "modelli/wooden_bowl_02.glb": {
+   "sha256": "1428154b22ed55420511f7906189857d3c77353e9128b93bf0c93da4ab7d9cd3",
+   "dimensione": 256952,
+   "risorsa": "risorse/1428154b22ed55420511f7906189857d3c77353e9128b93bf0c93da4ab7d9cd3.glb"
+  },
+  "modelli/wooden_cutting_board.glb": {
+   "sha256": "dfeb223c3c3bd063ec909ccdc72a60eb369dff327ca061e81bc98c265eda6d56",
+   "dimensione": 173676,
+   "risorsa": "risorse/dfeb223c3c3bd063ec909ccdc72a60eb369dff327ca061e81bc98c265eda6d56.glb"
+  },
+  "modelli/wooden_display_shelves_01.glb": {
+   "sha256": "6df096e8a28fef5a72362ce3df3fdf8d4213760741129348a61ed3d4427eb0fc",
+   "dimensione": 272904,
+   "risorsa": "risorse/6df096e8a28fef5a72362ce3df3fdf8d4213760741129348a61ed3d4427eb0fc.glb"
   },
   "modelli/wooden_lantern_01.glb": {
    "sha256": "a33ba4f4ab038f6115d4e4f42e943f379743b2969bbd278dfc001f9944991c77",
@@ -731,6 +1346,11 @@
    "sha256": "98ad8201468bd24641165c0c9f66e28eb30829fee5cc669c02b59dec37641603",
    "dimensione": 552772,
    "risorsa": "risorse/98ad8201468bd24641165c0c9f66e28eb30829fee5cc669c02b59dec37641603.glb"
+  },
+  "modelli/wooden_stool_02.glb": {
+   "sha256": "f761d6f781eed75fcecb17438058ea67589c00d56f7a513f0b5b4c4a22ab9290",
+   "dimensione": 345376,
+   "risorsa": "risorse/f761d6f781eed75fcecb17438058ea67589c00d56f7a513f0b5b4c4a22ab9290.glb"
   },
   "modelli/wooden_table_02.glb": {
    "sha256": "3b3d6a031fe2118ff581d344e737bf32c67a5189f15358b5394e9073915811b6",

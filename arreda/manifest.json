@@ -1,29 +1,29 @@
 {
- "versione": "1.4.8",
+ "versione": "1.4.9",
  "motore": 1,
- "data": "2026-12-13",
- "note": "1.4.8: luce degli interni con griglia di sonde, alberi più veri, resa fotografica, render fisico tarato su Cycles, 196 arredi veri, Libreria dello studio",
+ "data": "2026-12-14",
+ "note": "Corteccia da foto vere, palme e ulivi più veri, acero nuovo; cucine, armadi, tavoli e sedie rifatti; tende, tappeti, libri e letti; ricerca arredi su Sketchfab; render rapido con 40% di memoria video in meno e circa metà del tempo, riprova da solo se la memoria finisce; render fisico con luce dalle finestre più pulita e villa grande senza blocchi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.8.pacchetto",
-  "sha256": "19ecca21659b33fce292693264eb541d4735dd3416f2f28914574de9ee6ce84c",
-  "dimensione": 4697895
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.9.pacchetto",
+  "sha256": "14c7083d3bc6da4d99c74336e1d86098f57e4ed73d979dcffec4c8e284737561",
+  "dimensione": 4736162
  },
  "file": {
-  "app.js": "81773fb3a6f64320937942aac78163b724c9d03eeaa4b0e476812a19c34096ff",
-  "app.css": "7afc83df34d73822493c0fe556a5489bf5a23dc172e95792c4187646cf78aa92",
+  "app.js": "713b1ccdcd6748b62dde020c70f1fa4558466f18a80a4deb37a4ee9d76596100",
+  "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
-  "LICENZE-TERZE-PARTI.txt": "e8da34ec6c0789f59328e40ce7c1f29add7d3e6c5daeba81202efea3e00fad3e",
+  "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  },
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "81773fb3a6f64320937942aac78163b724c9d03eeaa4b0e476812a19c34096ff",
-   "dimensione": 11938960
+   "sha256": "713b1ccdcd6748b62dde020c70f1fa4558466f18a80a4deb37a4ee9d76596100",
+   "dimensione": 12035729
   },
   "app.css": {
-   "sha256": "7afc83df34d73822493c0fe556a5489bf5a23dc172e95792c4187646cf78aa92",
-   "dimensione": 13001
+   "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
+   "dimensione": 13984
   },
   "rhino3dm.js": {
    "sha256": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
@@ -40,8 +40,8 @@
    "risorsa": "risorse/401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569.wasm"
   },
   "LICENZE-TERZE-PARTI.txt": {
-   "sha256": "e8da34ec6c0789f59328e40ce7c1f29add7d3e6c5daeba81202efea3e00fad3e",
-   "dimensione": 20729
+   "sha256": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
+   "dimensione": 20970
   },
   "app.js.LEGAL.txt": {
    "sha256": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd",
@@ -106,6 +106,66 @@
    "sha256": "ed1b7afcc5c944fe70a1ead6ceba4b05101e4edeed19fa37e470b66adcc2954e",
    "dimensione": 31091,
    "risorsa": "risorse/ed1b7afcc5c944fe70a1ead6ceba4b05101e4edeed19fa37e470b66adcc2954e.jpg"
+  },
+  "foto/corteccia_frassino/diffuse.jpg": {
+   "sha256": "4eb6087f60539eb8d5603396efbf863a1602a7d9955ba32283b4398749330be1",
+   "dimensione": 76495,
+   "risorsa": "risorse/4eb6087f60539eb8d5603396efbf863a1602a7d9955ba32283b4398749330be1.jpg"
+  },
+  "foto/corteccia_frassino/normal.jpg": {
+   "sha256": "d86ce2eae25e0f75c7e322ac3e47ae4e2cd344fe330e4fa08d391b0caf8b70d2",
+   "dimensione": 165215,
+   "risorsa": "risorse/d86ce2eae25e0f75c7e322ac3e47ae4e2cd344fe330e4fa08d391b0caf8b70d2.jpg"
+  },
+  "foto/corteccia_frassino/ra.jpg": {
+   "sha256": "e4dd0cb67307c54da9b365f75402d9d3a240628463e889d5d8aa0ece12c098cf",
+   "dimensione": 55640,
+   "risorsa": "risorse/e4dd0cb67307c54da9b365f75402d9d3a240628463e889d5d8aa0ece12c098cf.jpg"
+  },
+  "foto/corteccia_pino/diffuse.jpg": {
+   "sha256": "cdcb946b6bab8f17669c33505674f67adb464428ba16f60f884c43efed724c90",
+   "dimensione": 61331,
+   "risorsa": "risorse/cdcb946b6bab8f17669c33505674f67adb464428ba16f60f884c43efed724c90.jpg"
+  },
+  "foto/corteccia_pino/normal.jpg": {
+   "sha256": "79acc5ce3014136cf3b6eb1f8282ee8d6d0a80f5b8051cb0199bd4809aac81c3",
+   "dimensione": 111733,
+   "risorsa": "risorse/79acc5ce3014136cf3b6eb1f8282ee8d6d0a80f5b8051cb0199bd4809aac81c3.jpg"
+  },
+  "foto/corteccia_pino/ra.jpg": {
+   "sha256": "0b00ed4657ed35ff6ae4db93c84026bc5ac6f65fc728eb17f2ba8fc250e4f004",
+   "dimensione": 49742,
+   "risorsa": "risorse/0b00ed4657ed35ff6ae4db93c84026bc5ac6f65fc728eb17f2ba8fc250e4f004.jpg"
+  },
+  "foto/corteccia_quercia/diffuse.jpg": {
+   "sha256": "fcfa059eb66a3df3165eb9c6409070f3ec4983da1bcec5771fb86a8e6fa72223",
+   "dimensione": 58770,
+   "risorsa": "risorse/fcfa059eb66a3df3165eb9c6409070f3ec4983da1bcec5771fb86a8e6fa72223.jpg"
+  },
+  "foto/corteccia_quercia/normal.jpg": {
+   "sha256": "c36b9991ee266dc7b6d5b8fcba21f2ca63b7b950d957aa4a71836da623bb18ea",
+   "dimensione": 59522,
+   "risorsa": "risorse/c36b9991ee266dc7b6d5b8fcba21f2ca63b7b950d957aa4a71836da623bb18ea.jpg"
+  },
+  "foto/corteccia_quercia/ra.jpg": {
+   "sha256": "75a5d619042086ce9423e7940bbf43a4af4d6add97c80982c3612b0ba226a349",
+   "dimensione": 40342,
+   "risorsa": "risorse/75a5d619042086ce9423e7940bbf43a4af4d6add97c80982c3612b0ba226a349.jpg"
+  },
+  "foto/corteccia_ulivo/diffuse.jpg": {
+   "sha256": "4c77492755472eaa6bb950404a4a183c6f3f450ae14611a1d84b3b2976cc702b",
+   "dimensione": 88004,
+   "risorsa": "risorse/4c77492755472eaa6bb950404a4a183c6f3f450ae14611a1d84b3b2976cc702b.jpg"
+  },
+  "foto/corteccia_ulivo/normal.jpg": {
+   "sha256": "509a43ad7dd294914a3208e8e398cdba1965d5642459465d105b4d00c36f76f8",
+   "dimensione": 135757,
+   "risorsa": "risorse/509a43ad7dd294914a3208e8e398cdba1965d5642459465d105b4d00c36f76f8.jpg"
+  },
+  "foto/corteccia_ulivo/ra.jpg": {
+   "sha256": "afef57e297094bb07775b2d954adcdaa89d54c23eb2410201054561ab52d70b2",
+   "dimensione": 63915,
+   "risorsa": "risorse/afef57e297094bb07775b2d954adcdaa89d54c23eb2410201054561ab52d70b2.jpg"
   },
   "foto/fabric_pattern_05/ao.jpg": {
    "sha256": "713faa7244b4a0ca8899c3a6a38ed33d32b76204e1d713248f26a884c42cceea",

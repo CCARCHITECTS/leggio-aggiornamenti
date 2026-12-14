@@ -1,15 +1,15 @@
 {
- "versione": "1.4.9",
+ "versione": "1.4.10",
  "motore": 1,
  "data": "2026-12-14",
- "note": "Corteccia da foto vere, palme e ulivi più veri, acero nuovo; cucine, armadi, tavoli e sedie rifatti; tende, tappeti, libri e letti; ricerca arredi su Sketchfab; render rapido con 40% di memoria video in meno e circa metà del tempo, riprova da solo se la memoria finisce; render fisico con luce dalle finestre più pulita e villa grande senza blocchi",
+ "note": "Interni di sera più caldi e veri (luce delle lampade, legno visibile, volume di luce che ora funziona); sfondo del giardino a strati senza il finto albero della foto del cielo; prato senza chiazze; bordo piscina giusto; render finale con meno puntini luminosi e interni non più slavati",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.9.pacchetto",
-  "sha256": "14c7083d3bc6da4d99c74336e1d86098f57e4ed73d979dcffec4c8e284737561",
-  "dimensione": 4736162
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.10.pacchetto",
+  "sha256": "4efb8d3afccacedcae571a3ac8de2ea2da27b0a98e2d1863c578c43d5501c167",
+  "dimensione": 4742227
  },
  "file": {
-  "app.js": "713b1ccdcd6748b62dde020c70f1fa4558466f18a80a4deb37a4ee9d76596100",
+  "app.js": "c20c83161a160b5946813cf039657c418c62a900fc2e7bc7fca55e1da856ffd8",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "713b1ccdcd6748b62dde020c70f1fa4558466f18a80a4deb37a4ee9d76596100",
-   "dimensione": 12035729
+   "sha256": "c20c83161a160b5946813cf039657c418c62a900fc2e7bc7fca55e1da856ffd8",
+   "dimensione": 12053109
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

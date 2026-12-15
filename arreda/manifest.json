@@ -1,15 +1,15 @@
 {
- "versione": "1.4.11",
+ "versione": "1.4.12",
  "motore": 1,
- "data": "2026-12-14",
- "note": "Giardino: siepi e conifere con più luce, bordure di lavanda, graminacee, bosso e ghiaia nel catalogo, erba che sfuma sul bordo della pietra, alberi illuminati dalle vetrate di sera; render finale: luce giusta dietro i vetri, meno rumore, globi delle lampade in vetro vero",
+ "data": "2026-12-15",
+ "note": "Resa da macchina fotografica (bagliore solo dalle luci forti, neri e contrasto da foto, chiarezza); interni di sera esposti come un fotografo, sospensioni ad altezza vera, ombre giuste delle abat-jour; tappeti in lana, parquet a listoni diversi, pareti con materia, ombre di contatto",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.11.pacchetto",
-  "sha256": "e5f55c086f78032787ed825a760e5a9dfb4aaf0ffe4934ed5662427c09e440aa",
-  "dimensione": 4747175
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.12.pacchetto",
+  "sha256": "0ab819c89343a7e0b5803fa21d9b3b2151108a8c42099dfbf9751a74bb8f680b",
+  "dimensione": 4753103
  },
  "file": {
-  "app.js": "342a022b1464a0991ea6675e298aa17513cbb43bd230b325e1570784203e6788",
+  "app.js": "55b0a75ec18b534dfda70564462ab9b6c964cb4bd426d1a445e33c0f2491120a",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "342a022b1464a0991ea6675e298aa17513cbb43bd230b325e1570784203e6788",
-   "dimensione": 12065784
+   "sha256": "55b0a75ec18b534dfda70564462ab9b6c964cb4bd426d1a445e33c0f2491120a",
+   "dimensione": 12081944
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

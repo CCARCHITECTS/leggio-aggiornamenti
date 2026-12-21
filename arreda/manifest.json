@@ -1,15 +1,15 @@
 {
- "versione": "1.4.13",
+ "versione": "1.4.14",
  "motore": 1,
  "data": "2026-12-21",
- "note": "Bagno: specchi che riflettono la stanza, gres 60x120 con fughe, sanitari sospesi, doccia filo pavimento in vetro, mobile lavabo, specchio LED, cromo e ceramica che riflettono il bagno; 30 complementi nuovi (plaid, cuscini, libri, fiori, frutta, candele, lanterne, piante grandi, quadri, tende di lino) e pulsante Complementi automatici",
+ "note": "Render rapido molto più veloce (da un terzo a metà del tempo), immagini identiche",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.13.pacchetto",
-  "sha256": "e35fd34c66c6fb3b4baba7b3969498e7dc9e95dbbafdf57f23d5cf4cbe78c87f",
-  "dimensione": 4772377
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.14.pacchetto",
+  "sha256": "03fbecf1b246968b07ee30c66723ffb2d2fff23f3e7b23daa67bb40d200c7fdc",
+  "dimensione": 4774280
  },
  "file": {
-  "app.js": "dc4307496ccb0811fc4d71802c79fa989a4f4ebff4df0eb750b2998e40c9fb65",
+  "app.js": "b9933a9013b4710d05a30d6c0e2b3160108c1cbf3956e0167d894338ca047a22",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "dc4307496ccb0811fc4d71802c79fa989a4f4ebff4df0eb750b2998e40c9fb65",
-   "dimensione": 12139393
+   "sha256": "b9933a9013b4710d05a30d6c0e2b3160108c1cbf3956e0167d894338ca047a22",
+   "dimensione": 12144977
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

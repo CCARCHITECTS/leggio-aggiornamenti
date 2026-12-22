@@ -1,22 +1,22 @@
 {
- "versione": "4.7.4",
+ "versione": "4.8.0",
  "motore": 1,
  "data": "2026-12-22",
- "note": "Selezione del testo: con lo strumento Seleziona trascini il mouse sul testo e lo copi con Ctrl+C, con il tasto destro o con il pulsante Copia.",
+ "note": "Più PDF aperti come schede in alto, nella stessa finestra. Trascina una scheda fuori per separarla.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/pacchetti/leggio-4.7.4.pacchetto",
-  "sha256": "bbc7a9b4ec315af6a375addf64a1a3de4c6019fed9856a314c61719cff4bb541",
-  "dimensione": 9087665
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/pacchetti/leggio-4.8.0.pacchetto",
+  "sha256": "dbba899433ea3bac512dd49c1d1e33076d703494640fa67ecfcd30b9b00d647f",
+  "dimensione": 9092504
  },
  "file": {
-  "main.js": "a06c8fda6e75fc5d0be2142f064be6dbc65e7d554239b1c7eaadf64a980aaeb1",
-  "preload.js": "0adff2737a5e561f0bb8c10abe98192c11e870c3c67c27450897bba0482cce72",
+  "main.js": "5b064d1d5058602b20de7343d49ba36666d310364356f721879e2c29bdaa5d2e",
+  "preload.js": "8aa1433fb9903de4001f3953b4f60f7d22cc055e7ba1c1462e57b23f8ed16ee4",
   "build/icon.png": "d42d79dde2eb5b3835b9fbc57a9a9ffe913ce60c5da1bcf8231b08ff069a6837",
   "app/fonts/barlow-latin-400-normal.woff2": "7c9c80a6c32c0619d61c28f28723e68c5f8f75163e77ee5cf64c39e640e0d71e",
   "app/fonts/barlow-latin-500-normal.woff2": "7c0597b1b0c771139c958982210f05b275993037f0f3ba20d7a9300a0741dc80",
   "app/fonts/barlow-latin-600-normal.woff2": "2b14e8397d552f351a4396dec25ec5da1348865683100e94c4ab0faea4a9a254",
   "app/fonts/barlow-latin-700-normal.woff2": "65a47caa5183b035bf78d0f93adbe5cea500333410259c54abf2de356740df7e",
-  "app/index.html": "85026666c323b74dc2b713f254854c5b98ba8216e7139356420b507f3086e824",
+  "app/index.html": "2eff6b80c939413c5ec81f5bea5d130cfd58b56ff6dbe21cd5643dd446f88d33",
   "app/vendor/LICENSE-anthropic.txt": "7fc343be7ec189b803c1872267cbaf0381b12ffdb22d972b8ea7b21b262ba563",
   "app/vendor/LICENSE-forge.txt": "f63ff0e4e239244aa79280da2dd4811a0469e5e201caf5cbc0d97c3a1dff8e82",
   "app/vendor/anthropic.min.js": "8044c8681b521ff7ff43acc4bf61039d2da9373add11176d6ac68ab042011978",

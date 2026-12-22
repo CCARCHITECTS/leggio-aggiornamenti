@@ -1,12 +1,12 @@
 {
- "versione": "4.7.3",
+ "versione": "4.7.4",
  "motore": 1,
- "data": "2026-12-01",
- "note": "Esportazione in Word fedele al PDF: stesse pagine, testo modificabile nella stessa posizione, caratteri, colori, riquadri, linee, immagini e caselle cliccabili.",
+ "data": "2026-12-22",
+ "note": "Selezione del testo: con lo strumento Seleziona trascini il mouse sul testo e lo copi con Ctrl+C, con il tasto destro o con il pulsante Copia.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/pacchetti/leggio-4.7.3.pacchetto",
-  "sha256": "45863d4fda8ba2f0417a7be8eda52d97c9081b6d02118ae3ff2b0dba47a52532",
-  "dimensione": 9075351
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/pacchetti/leggio-4.7.4.pacchetto",
+  "sha256": "bbc7a9b4ec315af6a375addf64a1a3de4c6019fed9856a314c61719cff4bb541",
+  "dimensione": 9087665
  },
  "file": {
   "main.js": "a06c8fda6e75fc5d0be2142f064be6dbc65e7d554239b1c7eaadf64a980aaeb1",
@@ -16,7 +16,7 @@
   "app/fonts/barlow-latin-500-normal.woff2": "7c0597b1b0c771139c958982210f05b275993037f0f3ba20d7a9300a0741dc80",
   "app/fonts/barlow-latin-600-normal.woff2": "2b14e8397d552f351a4396dec25ec5da1348865683100e94c4ab0faea4a9a254",
   "app/fonts/barlow-latin-700-normal.woff2": "65a47caa5183b035bf78d0f93adbe5cea500333410259c54abf2de356740df7e",
-  "app/index.html": "d88b584af13735833eb50c203861ea8df6f86a1b7cf284b43e87ca810f55c470",
+  "app/index.html": "85026666c323b74dc2b713f254854c5b98ba8216e7139356420b507f3086e824",
   "app/vendor/LICENSE-anthropic.txt": "7fc343be7ec189b803c1872267cbaf0381b12ffdb22d972b8ea7b21b262ba563",
   "app/vendor/LICENSE-forge.txt": "f63ff0e4e239244aa79280da2dd4811a0469e5e201caf5cbc0d97c3a1dff8e82",
   "app/vendor/anthropic.min.js": "8044c8681b521ff7ff43acc4bf61039d2da9373add11176d6ac68ab042011978",

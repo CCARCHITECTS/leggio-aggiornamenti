@@ -1,15 +1,15 @@
 {
- "versione": "1.4.16",
+ "versione": "1.4.17",
  "motore": 1,
  "data": "2026-12-22",
- "note": "Render finale più pulito negli interni: niente più chiazze bianche sui pavimenti illuminati dai faretti (bagno), niente riquadri neri sulle vetrate al sole (salotto), bianco degli interni misurato sulle pareti (il bagno non è più azzurro-verde), lampade accese di giorno più giuste.",
+ "note": "Render finale degli interni: le finestre viste da dentro non sono più un buco bianco (alte luci compresse come nei programmi professionali).",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.16.pacchetto",
-  "sha256": "0dc670d41c779d3c39794a748c6e2fa04812697ed54af7c1f990fd17af74b260",
-  "dimensione": 4780826
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.17.pacchetto",
+  "sha256": "728f7309ffdb900051b5dfb642c3dcc0653d234878695feca2765263a5949e47",
+  "dimensione": 4780703
  },
  "file": {
-  "app.js": "6dcf2e68fde8203e5b7f78f284d674d5a9850df0737fd792a1e3fa5ed04e059a",
+  "app.js": "d6244bfb54edcb88e26f2ae529fbc0238cd94070b8ddbd5864a3d1a68710de9b",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6dcf2e68fde8203e5b7f78f284d674d5a9850df0737fd792a1e3fa5ed04e059a",
-   "dimensione": 12164598
+   "sha256": "d6244bfb54edcb88e26f2ae529fbc0238cd94070b8ddbd5864a3d1a68710de9b",
+   "dimensione": 12166023
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

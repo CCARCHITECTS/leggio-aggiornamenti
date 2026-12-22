@@ -1,15 +1,15 @@
 {
- "versione": "1.4.15",
+ "versione": "1.4.16",
  "motore": 1,
- "data": "2026-12-21",
- "note": "Sera: pulsante «Luci del giardino» (faretti sotto gli alberi, nella gronda, segnapasso), vetrate di sera come specchio scuro, abat-jour con la parabola di luce sul muro, globi della cucina, gres del bagno più opaco. Render finale: specchi veri, fiamme di candele e lanterne accese, vetro senza tinta rossa",
+ "data": "2026-12-22",
+ "note": "Render finale più pulito negli interni: niente più chiazze bianche sui pavimenti illuminati dai faretti (bagno), niente riquadri neri sulle vetrate al sole (salotto), bianco degli interni misurato sulle pareti (il bagno non è più azzurro-verde), lampade accese di giorno più giuste.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.15.pacchetto",
-  "sha256": "931850b0a85aa1578864ba1d7160f1bc1b6a2ed8eb42b9f3b1e0de90d2d5d60f",
-  "dimensione": 4779109
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.16.pacchetto",
+  "sha256": "0dc670d41c779d3c39794a748c6e2fa04812697ed54af7c1f990fd17af74b260",
+  "dimensione": 4780826
  },
  "file": {
-  "app.js": "9575281dac023173ab8a03d4539c095a06d98267e76f83814e328e5454617429",
+  "app.js": "6dcf2e68fde8203e5b7f78f284d674d5a9850df0737fd792a1e3fa5ed04e059a",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "9575281dac023173ab8a03d4539c095a06d98267e76f83814e328e5454617429",
-   "dimensione": 12158385
+   "sha256": "6dcf2e68fde8203e5b7f78f284d674d5a9850df0737fd792a1e3fa5ed04e059a",
+   "dimensione": 12164598
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

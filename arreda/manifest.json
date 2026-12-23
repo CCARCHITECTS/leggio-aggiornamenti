@@ -1,15 +1,15 @@
 {
- "versione": "1.4.22",
+ "versione": "1.4.23",
  "motore": 1,
  "data": "2026-12-23",
- "note": "Tramonto con luce dorata: nuvole arancio illuminate dal sole basso, sole a 8 gradi, bianco più caldo",
+ "note": "Render rapido più veloce con la piscina in vista: il riflesso dell'acqua si rifà ogni 4 passaggi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.22.pacchetto",
-  "sha256": "0cf37bb1735d5f2c911e9558d738d0c9aa8b8a367110c15bf02875a4b315518c",
-  "dimensione": 4784445
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.23.pacchetto",
+  "sha256": "8f72597965358943faeb04a22245db5185a2359660b89aa51b255e8598db0f58",
+  "dimensione": 4784672
  },
  "file": {
-  "app.js": "066467ca12c6b5f6eea7fa6927747c0314530b2925ded15ac5695dbe2977cc9e",
+  "app.js": "99c5d874acba2982064e2467197bbcc7584859c476ddbdc0db23bda2b1f9caae",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "066467ca12c6b5f6eea7fa6927747c0314530b2925ded15ac5695dbe2977cc9e",
-   "dimensione": 12177299
+   "sha256": "99c5d874acba2982064e2467197bbcc7584859c476ddbdc0db23bda2b1f9caae",
+   "dimensione": 12177354
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

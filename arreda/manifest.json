@@ -1,15 +1,15 @@
 {
- "versione": "1.4.18",
+ "versione": "1.4.19",
  "motore": 1,
  "data": "2026-12-23",
- "note": "Render finale degli interni più pulito: luce attraverso i paralumi senza puntini, sole e lampade da esterno che non rubano più i calcoli dentro casa",
+ "note": "La pulizia professionale del rumore (Intel) si installa da sola al primo render finale: dal render dopo le pareti sono pulite, senza macchie",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.18.pacchetto",
-  "sha256": "728ebc916c41f5b4d970468658e0c2ca6762d9bb1257774025c670423b99f734",
-  "dimensione": 4783236
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.19.pacchetto",
+  "sha256": "0942414ec334808a3c5c429d3840b1559dc8c5af523a67f1f558f6bb83578b76",
+  "dimensione": 4782627
  },
  "file": {
-  "app.js": "4bb1b54fcc2c0475a4ff1bef37320817c3ce34dbfbad969852cc4a8f8427b0b8",
+  "app.js": "fe43be59e3c67568d4fd360540552f6df50227941242c5165b81b8b02dbd191e",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4bb1b54fcc2c0475a4ff1bef37320817c3ce34dbfbad969852cc4a8f8427b0b8",
-   "dimensione": 12172649
+   "sha256": "fe43be59e3c67568d4fd360540552f6df50227941242c5165b81b8b02dbd191e",
+   "dimensione": 12173553
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

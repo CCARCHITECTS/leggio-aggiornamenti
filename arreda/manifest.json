@@ -1,15 +1,15 @@
 {
- "versione": "1.4.23",
+ "versione": "1.4.24",
  "motore": 1,
  "data": "2026-12-23",
- "note": "Render rapido più veloce con la piscina in vista: il riflesso dell'acqua si rifà ogni 4 passaggi",
+ "note": "Alla fine di ogni render Arreda scrive quanti secondi ci ha messo",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.23.pacchetto",
-  "sha256": "8f72597965358943faeb04a22245db5185a2359660b89aa51b255e8598db0f58",
-  "dimensione": 4784672
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.24.pacchetto",
+  "sha256": "8466ed133be5f50b5467bf678e215417f8594ecbe6c6f8629cdb247005ce27af",
+  "dimensione": 4784855
  },
  "file": {
-  "app.js": "99c5d874acba2982064e2467197bbcc7584859c476ddbdc0db23bda2b1f9caae",
+  "app.js": "7ced061559aac6008b91d400d772cc9c7c00a77e121846f14dffb63fb90d4a35",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "99c5d874acba2982064e2467197bbcc7584859c476ddbdc0db23bda2b1f9caae",
-   "dimensione": 12177354
+   "sha256": "7ced061559aac6008b91d400d772cc9c7c00a77e121846f14dffb63fb90d4a35",
+   "dimensione": 12177678
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

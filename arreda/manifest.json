@@ -1,15 +1,15 @@
 {
- "versione": "1.4.38",
+ "versione": "1.4.39",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Render finale: l'acqua delle piscine con le luci subacquee torna turchese (prima era grigia)",
+ "note": "Render finale: il tramonto visto da fuori non è più sbiadito (più vicino al rapido)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.38.pacchetto",
-  "sha256": "eb92b5c0ca4e2f46bfd1be1f0d76a0f95257d1c501e575e347fd2f213c9ee0b1",
-  "dimensione": 4787710
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.39.pacchetto",
+  "sha256": "2af36f7e6b0967fc423e93c140247865ce7c18df76fff283ce0da46b914a566b",
+  "dimensione": 4787756
  },
  "file": {
-  "app.js": "04a1c7ab0230e22c041afd709b5d04775c844f1fcaba9b4f14aae77bd5085542",
+  "app.js": "23f5b8e5bb169a8fff1ef456fb0f21f29ba85e8af6f06a6aa47b58b149c31583",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "04a1c7ab0230e22c041afd709b5d04775c844f1fcaba9b4f14aae77bd5085542",
-   "dimensione": 12187813
+   "sha256": "23f5b8e5bb169a8fff1ef456fb0f21f29ba85e8af6f06a6aa47b58b149c31583",
+   "dimensione": 12187909
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

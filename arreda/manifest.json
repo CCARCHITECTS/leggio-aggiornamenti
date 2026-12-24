@@ -1,15 +1,15 @@
 {
- "versione": "1.4.31",
+ "versione": "1.4.32",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Render finale di sera e di notte da fuori scuro come il rapido (ora blu)",
+ "note": "Render finale di sera dentro casa: luce calda ma non più arancione, come il rapido",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.31.pacchetto",
-  "sha256": "7de5288ce4963d5c556b480a37dea603e95823e463ca6d41b3893e65bb0d0261",
-  "dimensione": 4784930
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.32.pacchetto",
+  "sha256": "aeab4c604253d4bd46a205eebc9088d38f9099c5a35cede6c7472b305f10f39c",
+  "dimensione": 4784969
  },
  "file": {
-  "app.js": "48ba783aac2de20fb7b005ac0d92016d501c055b38ca9d46efec1840ba767daa",
+  "app.js": "d76fc8c8556ba1bcf60e4644bcd82d02a6eca0c875f6d9f8012d90abf8d39ea0",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "48ba783aac2de20fb7b005ac0d92016d501c055b38ca9d46efec1840ba767daa",
-   "dimensione": 12178033
+   "sha256": "d76fc8c8556ba1bcf60e4644bcd82d02a6eca0c875f6d9f8012d90abf8d39ea0",
+   "dimensione": 12178362
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

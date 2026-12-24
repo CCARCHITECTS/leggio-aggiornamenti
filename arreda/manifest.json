@@ -1,15 +1,15 @@
 {
- "versione": "1.4.30",
+ "versione": "1.4.31",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Graminacee e lavande tutte diverse tra loro (prima copie uguali in fila)",
+ "note": "Render finale di sera e di notte da fuori scuro come il rapido (ora blu)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.30.pacchetto",
-  "sha256": "b2f3f927f176d2e2314f68a47609f0db737c2ffd5e57092871056ea2df9925ac",
-  "dimensione": 4784864
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.31.pacchetto",
+  "sha256": "7de5288ce4963d5c556b480a37dea603e95823e463ca6d41b3893e65bb0d0261",
+  "dimensione": 4784930
  },
  "file": {
-  "app.js": "db840eb471752d6e7f65e38cba7be6565851d96fa9f1609f8e85f692c40bea67",
+  "app.js": "48ba783aac2de20fb7b005ac0d92016d501c055b38ca9d46efec1840ba767daa",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "db840eb471752d6e7f65e38cba7be6565851d96fa9f1609f8e85f692c40bea67",
-   "dimensione": 12177890
+   "sha256": "48ba783aac2de20fb7b005ac0d92016d501c055b38ca9d46efec1840ba767daa",
+   "dimensione": 12178033
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

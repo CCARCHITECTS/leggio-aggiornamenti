@@ -1,15 +1,15 @@
 {
- "versione": "1.4.35",
+ "versione": "1.4.36",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Render rapido: oggetti fermi uniti, metà dei disegni per la scheda video, immagine uguale",
+ "note": "Render rapido: si ferma da solo quando l'immagine non cambia più (fino al 37 % di passaggi in meno)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.35.pacchetto",
-  "sha256": "356c0000f2cd510af06a8d59b704b550fc810bda0138a4495194e75a8cabce70",
-  "dimensione": 4785799
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.36.pacchetto",
+  "sha256": "d2962e9ccf2f658bcd3e4fa043044c168b01ce2dc88a8e58fe43475647dd0cfa",
+  "dimensione": 4786081
  },
  "file": {
-  "app.js": "0ed7b1d25f5756da1da763eebb097fb4be1fe0aa4173e3e1a8e8f30912fbf1e6",
+  "app.js": "7934f89f86d58e33e0618e9c837f26dcc7f6c126da9022b0752e1c58df0f67a4",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "0ed7b1d25f5756da1da763eebb097fb4be1fe0aa4173e3e1a8e8f30912fbf1e6",
-   "dimensione": 12180991
+   "sha256": "7934f89f86d58e33e0618e9c837f26dcc7f6c126da9022b0752e1c58df0f67a4",
+   "dimensione": 12182183
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

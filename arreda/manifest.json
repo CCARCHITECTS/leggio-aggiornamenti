@@ -1,15 +1,15 @@
 {
- "versione": "1.4.40",
+ "versione": "1.4.41",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Render finale: erba vera più chiara, senza puntini bianchi vicino alla macchina",
+ "note": "Render finale: siepi e cespugli non più troppo scuri",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.40.pacchetto",
-  "sha256": "64bf7dae4bd1390d15cc34736e45d3961761a31d2a9e32d9e14caf18d77cc5ba",
-  "dimensione": 4788141
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.41.pacchetto",
+  "sha256": "2727d984c0e6d7f59fd096ddf8ea7d0a96a633acf92600634084c1ec41f9914b",
+  "dimensione": 4788286
  },
  "file": {
-  "app.js": "12c70f8f152d6af72d7e7fbfb8caa80c0748349c7939bcf060f208e21e258613",
+  "app.js": "908cd06a8fe6a90aa76dfd14ed67f925b47d94005e90aefb5976b581943f6ed9",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "12c70f8f152d6af72d7e7fbfb8caa80c0748349c7939bcf060f208e21e258613",
-   "dimensione": 12188921
+   "sha256": "908cd06a8fe6a90aa76dfd14ed67f925b47d94005e90aefb5976b581943f6ed9",
+   "dimensione": 12189297
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

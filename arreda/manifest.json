@@ -1,15 +1,15 @@
 {
- "versione": "1.4.25",
+ "versione": "1.4.26",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Prato lontano pieno e continuo, senza chiazze in file",
+ "note": "Ulivo grigio-verde come nelle foto (prima al sole sembrava coperto di neve)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.25.pacchetto",
-  "sha256": "60753c5fad8b81ced175b4b62674c5b159a2ed833df0cb93d84a54e9b8ce465c",
-  "dimensione": 4784888
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.26.pacchetto",
+  "sha256": "98af62b50ac1f271d91443516762cc108db3c4d088ac648eb80b667ec688214c",
+  "dimensione": 4784881
  },
  "file": {
-  "app.js": "047d6705d788cfc797b9083a50083f9bc47442f0b2204b113d1de71b89cd569d",
+  "app.js": "af63f0dd05ea47b8018e1c28aa8742dc1b38bf18b4f677cf26f3c17398ef3578",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "047d6705d788cfc797b9083a50083f9bc47442f0b2204b113d1de71b89cd569d",
-   "dimensione": 12177751
+   "sha256": "af63f0dd05ea47b8018e1c28aa8742dc1b38bf18b4f677cf26f3c17398ef3578",
+   "dimensione": 12177752
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

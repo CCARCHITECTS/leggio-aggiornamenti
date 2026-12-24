@@ -1,15 +1,15 @@
 {
- "versione": "1.4.26",
+ "versione": "1.4.27",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Ulivo grigio-verde come nelle foto (prima al sole sembrava coperto di neve)",
+ "note": "Interni al sole più nitidi: aria della stanza più pulita, lame di sole più leggere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.26.pacchetto",
-  "sha256": "98af62b50ac1f271d91443516762cc108db3c4d088ac648eb80b667ec688214c",
-  "dimensione": 4784881
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.27.pacchetto",
+  "sha256": "0716994aa178dc8c8d73f25637812009e29bfce8ae7f8f0e93a2beb3db39437c",
+  "dimensione": 4784863
  },
  "file": {
-  "app.js": "af63f0dd05ea47b8018e1c28aa8742dc1b38bf18b4f677cf26f3c17398ef3578",
+  "app.js": "d23b3603f9249f204ff2fe040a263eeb8c481d16e21ef08ce3b509bf017d9bd7",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "af63f0dd05ea47b8018e1c28aa8742dc1b38bf18b4f677cf26f3c17398ef3578",
-   "dimensione": 12177752
+   "sha256": "d23b3603f9249f204ff2fe040a263eeb8c481d16e21ef08ce3b509bf017d9bd7",
+   "dimensione": 12177711
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

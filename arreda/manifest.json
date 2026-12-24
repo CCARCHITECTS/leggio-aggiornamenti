@@ -1,15 +1,15 @@
 {
- "versione": "1.4.27",
+ "versione": "1.4.28",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Interni al sole più nitidi: aria della stanza più pulita, lame di sole più leggere",
+ "note": "Quercia con foglie più piccole e fitte, come quelle vere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.27.pacchetto",
-  "sha256": "0716994aa178dc8c8d73f25637812009e29bfce8ae7f8f0e93a2beb3db39437c",
-  "dimensione": 4784863
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.28.pacchetto",
+  "sha256": "bbcc97b26189ec7f2908b99a1b535711fb17900b2cdeefed1e50512e3a263e39",
+  "dimensione": 4784868
  },
  "file": {
-  "app.js": "d23b3603f9249f204ff2fe040a263eeb8c481d16e21ef08ce3b509bf017d9bd7",
+  "app.js": "40b33e536ae2943d050938fa44d2edafc9b6a94212367b662efe873cbba592f3",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "d23b3603f9249f204ff2fe040a263eeb8c481d16e21ef08ce3b509bf017d9bd7",
-   "dimensione": 12177711
+   "sha256": "40b33e536ae2943d050938fa44d2edafc9b6a94212367b662efe873cbba592f3",
+   "dimensione": 12177732
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.32",
+ "versione": "1.4.33",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Render finale di sera dentro casa: luce calda ma non più arancione, come il rapido",
+ "note": "Lavanda più vera: cuscino di foglioline grigio-argento; cespugli a palla più chiari al sole",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.32.pacchetto",
-  "sha256": "aeab4c604253d4bd46a205eebc9088d38f9099c5a35cede6c7472b305f10f39c",
-  "dimensione": 4784969
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.33.pacchetto",
+  "sha256": "f4b7a3af4a4bd38e185375ff7b69fbc1e580e5719b1dd8ba153d0ff173f007f3",
+  "dimensione": 4784992
  },
  "file": {
-  "app.js": "d76fc8c8556ba1bcf60e4644bcd82d02a6eca0c875f6d9f8012d90abf8d39ea0",
+  "app.js": "10c9ec7e548df6c38a8b38017467b2fcd79db673bcf88c415a9e4dcb354c0198",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "d76fc8c8556ba1bcf60e4644bcd82d02a6eca0c875f6d9f8012d90abf8d39ea0",
-   "dimensione": 12178362
+   "sha256": "10c9ec7e548df6c38a8b38017467b2fcd79db673bcf88c415a9e4dcb354c0198",
+   "dimensione": 12178419
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

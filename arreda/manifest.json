@@ -1,15 +1,15 @@
 {
- "versione": "1.4.33",
+ "versione": "1.4.34",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Lavanda più vera: cuscino di foglioline grigio-argento; cespugli a palla più chiari al sole",
+ "note": "Bosso e cespugli a palla più fitti e meno scuri al sole",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.33.pacchetto",
-  "sha256": "f4b7a3af4a4bd38e185375ff7b69fbc1e580e5719b1dd8ba153d0ff173f007f3",
-  "dimensione": 4784992
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.34.pacchetto",
+  "sha256": "ba445912959114dd0f82cca77778ace32b7ba35eefe064627a1f8eae7548ac49",
+  "dimensione": 4785011
  },
  "file": {
-  "app.js": "10c9ec7e548df6c38a8b38017467b2fcd79db673bcf88c415a9e4dcb354c0198",
+  "app.js": "ac0e9a7ba899d8bd7a0cd103573949aebf7a59f0cd3a572be4fadae94c72cf46",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,7 +18,7 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "10c9ec7e548df6c38a8b38017467b2fcd79db673bcf88c415a9e4dcb354c0198",
+   "sha256": "ac0e9a7ba899d8bd7a0cd103573949aebf7a59f0cd3a572be4fadae94c72cf46",
    "dimensione": 12178419
   },
   "app.css": {

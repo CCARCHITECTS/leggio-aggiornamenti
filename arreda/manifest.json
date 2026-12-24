@@ -1,15 +1,15 @@
 {
- "versione": "1.4.29",
+ "versione": "1.4.30",
  "motore": 1,
  "data": "2026-12-24",
- "note": "Vetrate al sole viste da dentro nitide: si vede il giardino (lame di sole più leggere)",
+ "note": "Graminacee e lavande tutte diverse tra loro (prima copie uguali in fila)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.29.pacchetto",
-  "sha256": "00df34419d15af6f0fceb17900ec627518d75ee26fa7a24e0c08a42bc10d951a",
-  "dimensione": 4784869
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.30.pacchetto",
+  "sha256": "b2f3f927f176d2e2314f68a47609f0db737c2ffd5e57092871056ea2df9925ac",
+  "dimensione": 4784864
  },
  "file": {
-  "app.js": "cedc3b833873bc12024b63e597311fafa937805b2186fee8f227c1aeed3848a4",
+  "app.js": "db840eb471752d6e7f65e38cba7be6565851d96fa9f1609f8e85f692c40bea67",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "cedc3b833873bc12024b63e597311fafa937805b2186fee8f227c1aeed3848a4",
-   "dimensione": 12177732
+   "sha256": "db840eb471752d6e7f65e38cba7be6565851d96fa9f1609f8e85f692c40bea67",
+   "dimensione": 12177890
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

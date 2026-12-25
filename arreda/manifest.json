@@ -1,15 +1,15 @@
 {
- "versione": "1.4.46",
+ "versione": "1.4.47",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render rapido: di giorno i fari della piscina sono spenti (niente tondi azzurri nell'acqua)",
+ "note": "Render finale: pavimenti interni nitidi (prima la pulizia li confondeva col prato), lastre di gres con fughe e tono per lastra",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.46.pacchetto",
-  "sha256": "a380424c255dacc6d37915ff2677aab7cc3185c62889aba56f5e966066e50450",
-  "dimensione": 4788217
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.47.pacchetto",
+  "sha256": "fda9536b0761d15be76d53c4aaf6a33d7677d33420cdb9071ea17db2a5a1e396",
+  "dimensione": 4789741
  },
  "file": {
-  "app.js": "23794c8578f7a35ca77e34399850b9d2a2de37c36e43e2000006c6bce2d4b57e",
+  "app.js": "1ad92374819135d8393af8da4e5347993c8beb23dd1bfb91c14a19f401c7c40e",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "23794c8578f7a35ca77e34399850b9d2a2de37c36e43e2000006c6bce2d4b57e",
-   "dimensione": 12190811
+   "sha256": "1ad92374819135d8393af8da4e5347993c8beb23dd1bfb91c14a19f401c7c40e",
+   "dimensione": 12194515
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

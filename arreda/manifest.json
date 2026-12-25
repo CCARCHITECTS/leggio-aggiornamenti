@@ -1,15 +1,15 @@
 {
- "versione": "1.4.44",
+ "versione": "1.4.45",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: si ferma da solo quando l'immagine è pronta (le scene facili finiscono prima)",
+ "note": "Render finale: chiome degli alberi non più quasi nere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.44.pacchetto",
-  "sha256": "c3c448d85f4c46af9825018467de55501d3e4498f523472d642515738b9a81b9",
-  "dimensione": 4788087
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.45.pacchetto",
+  "sha256": "fc06e1895cb8c2eba4d4a2d02f5271e812b4abe87c3b018eeee75452aaa8398a",
+  "dimensione": 4788230
  },
  "file": {
-  "app.js": "a00cef27fcac74adc78a6933aaab241ecbebc0578e68214ab3fb920c2dcd274a",
+  "app.js": "8d3e2eaa9f11f43329ee0eb89336dd9911d294042f5268d215e894cac310b344",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a00cef27fcac74adc78a6933aaab241ecbebc0578e68214ab3fb920c2dcd274a",
-   "dimensione": 12190016
+   "sha256": "8d3e2eaa9f11f43329ee0eb89336dd9911d294042f5268d215e894cac310b344",
+   "dimensione": 12190048
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

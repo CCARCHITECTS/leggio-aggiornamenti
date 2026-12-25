@@ -1,15 +1,15 @@
 {
- "versione": "1.4.49",
+ "versione": "1.4.50",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: prato più chiaro come nel rapido; al tramonto da fuori le lampade di casa restano accese",
+ "note": "Render finale: niente puntini rossi e blu nelle zone scure verso gli angoli",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.49.pacchetto",
-  "sha256": "25b0609b87a19e1965088cef96d9b1638df9cc669288a3ede30ab9a3f4c0deff",
-  "dimensione": 4790342
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.50.pacchetto",
+  "sha256": "05b7a21e8ade9d7ad724ff6a3eb2e109b231ae8fa5cf5705f02f5959a4b6cc42",
+  "dimensione": 4790902
  },
  "file": {
-  "app.js": "f61758a50d9085ad51b0fa4ce0f4d8415f9faf3504b233662e9688f20b334a80",
+  "app.js": "6b89fed499a51bf35712723b8b37e20623b8bc42f592866b5dfff4cb3abd7625",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "f61758a50d9085ad51b0fa4ce0f4d8415f9faf3504b233662e9688f20b334a80",
-   "dimensione": 12194795
+   "sha256": "6b89fed499a51bf35712723b8b37e20623b8bc42f592866b5dfff4cb3abd7625",
+   "dimensione": 12195692
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

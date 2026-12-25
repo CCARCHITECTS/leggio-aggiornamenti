@@ -1,15 +1,15 @@
 {
- "versione": "1.4.48",
+ "versione": "1.4.49",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: di giorno dentro casa il bianco si misura sulle pareti anche con la luce calda (niente pareti color oliva)",
+ "note": "Render finale: prato più chiaro come nel rapido; al tramonto da fuori le lampade di casa restano accese",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.48.pacchetto",
-  "sha256": "bd333c8328cd3a10d8393df158d32e30a3b1843b5733c361787217b8df9ce03a",
-  "dimensione": 4789787
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.49.pacchetto",
+  "sha256": "25b0609b87a19e1965088cef96d9b1638df9cc669288a3ede30ab9a3f4c0deff",
+  "dimensione": 4790342
  },
  "file": {
-  "app.js": "32b1981e7ebefe6d2decb7148b8f482c919450de0ed7087da26890a362b0c4e4",
+  "app.js": "f61758a50d9085ad51b0fa4ce0f4d8415f9faf3504b233662e9688f20b334a80",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "32b1981e7ebefe6d2decb7148b8f482c919450de0ed7087da26890a362b0c4e4",
-   "dimensione": 12194621
+   "sha256": "f61758a50d9085ad51b0fa4ce0f4d8415f9faf3504b233662e9688f20b334a80",
+   "dimensione": 12194795
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.43",
+ "versione": "1.4.44",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: interni di giorno senza velo bianco intorno alle finestre (il bagno)",
+ "note": "Render finale: si ferma da solo quando l'immagine è pronta (le scene facili finiscono prima)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.43.pacchetto",
-  "sha256": "196ca8272bfd41297dcb60881d6d83bd94bb76213051932a5cdd6397a9b2e003",
-  "dimensione": 4787637
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.44.pacchetto",
+  "sha256": "c3c448d85f4c46af9825018467de55501d3e4498f523472d642515738b9a81b9",
+  "dimensione": 4788087
  },
  "file": {
-  "app.js": "5efb7fa765bd974bf576d2356b77c8be5bca6c41951da69d48b765aa6a683c01",
+  "app.js": "a00cef27fcac74adc78a6933aaab241ecbebc0578e68214ab3fb920c2dcd274a",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "5efb7fa765bd974bf576d2356b77c8be5bca6c41951da69d48b765aa6a683c01",
-   "dimensione": 12189484
+   "sha256": "a00cef27fcac74adc78a6933aaab241ecbebc0578e68214ab3fb920c2dcd274a",
+   "dimensione": 12190016
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

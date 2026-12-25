@@ -1,15 +1,15 @@
 {
- "versione": "1.4.51",
+ "versione": "1.4.52",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale più veloce: con la pulizia Intel bastano un quarto dei passaggi, stessa immagine.",
+ "note": "Render rapido: di giorno dentro casa si vedono le luci LED (alone dietro lo specchio, nicchia della doccia).",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.51.pacchetto",
-  "sha256": "588c4b94749678cbda7aca3f8b42faa67234e03adfd4ed74e04d0d9a3706ccbd",
-  "dimensione": 4790940
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.52.pacchetto",
+  "sha256": "af8328bab314db63859005b8af59007c1e50410c2e5669d7ae652f428eee4c8b",
+  "dimensione": 4790923
  },
  "file": {
-  "app.js": "50b24545b43f64f9286cdff590c6a2b2880d5ccbea4c11be6885e539a2d711dc",
+  "app.js": "45ade4bf83653b82ce3e4fec5f2205a5f6ddebbf278a7fea100cefaae1d87e61",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "50b24545b43f64f9286cdff590c6a2b2880d5ccbea4c11be6885e539a2d711dc",
-   "dimensione": 12195756
+   "sha256": "45ade4bf83653b82ce3e4fec5f2205a5f6ddebbf278a7fea100cefaae1d87e61",
+   "dimensione": 12195776
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

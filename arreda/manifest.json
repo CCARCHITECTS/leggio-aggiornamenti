@@ -1,15 +1,15 @@
 {
- "versione": "1.4.50",
+ "versione": "1.4.51",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: niente puntini rossi e blu nelle zone scure verso gli angoli",
+ "note": "Render finale più veloce: con la pulizia Intel bastano un quarto dei passaggi, stessa immagine.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.50.pacchetto",
-  "sha256": "05b7a21e8ade9d7ad724ff6a3eb2e109b231ae8fa5cf5705f02f5959a4b6cc42",
-  "dimensione": 4790902
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.51.pacchetto",
+  "sha256": "588c4b94749678cbda7aca3f8b42faa67234e03adfd4ed74e04d0d9a3706ccbd",
+  "dimensione": 4790940
  },
  "file": {
-  "app.js": "6b89fed499a51bf35712723b8b37e20623b8bc42f592866b5dfff4cb3abd7625",
+  "app.js": "50b24545b43f64f9286cdff590c6a2b2880d5ccbea4c11be6885e539a2d711dc",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6b89fed499a51bf35712723b8b37e20623b8bc42f592866b5dfff4cb3abd7625",
-   "dimensione": 12195692
+   "sha256": "50b24545b43f64f9286cdff590c6a2b2880d5ccbea4c11be6885e539a2d711dc",
+   "dimensione": 12195756
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

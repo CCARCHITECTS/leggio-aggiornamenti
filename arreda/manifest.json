@@ -1,15 +1,15 @@
 {
- "versione": "1.4.47",
+ "versione": "1.4.48",
  "motore": 1,
  "data": "2026-12-25",
- "note": "Render finale: pavimenti interni nitidi (prima la pulizia li confondeva col prato), lastre di gres con fughe e tono per lastra",
+ "note": "Render finale: di giorno dentro casa il bianco si misura sulle pareti anche con la luce calda (niente pareti color oliva)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.47.pacchetto",
-  "sha256": "fda9536b0761d15be76d53c4aaf6a33d7677d33420cdb9071ea17db2a5a1e396",
-  "dimensione": 4789741
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.48.pacchetto",
+  "sha256": "bd333c8328cd3a10d8393df158d32e30a3b1843b5733c361787217b8df9ce03a",
+  "dimensione": 4789787
  },
  "file": {
-  "app.js": "1ad92374819135d8393af8da4e5347993c8beb23dd1bfb91c14a19f401c7c40e",
+  "app.js": "32b1981e7ebefe6d2decb7148b8f482c919450de0ed7087da26890a362b0c4e4",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "1ad92374819135d8393af8da4e5347993c8beb23dd1bfb91c14a19f401c7c40e",
-   "dimensione": 12194515
+   "sha256": "32b1981e7ebefe6d2decb7148b8f482c919450de0ed7087da26890a362b0c4e4",
+   "dimensione": 12194621
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

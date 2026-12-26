@@ -1,15 +1,15 @@
 {
- "versione": "1.4.57",
+ "versione": "1.4.58",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Render rapido: di giorno i fari spenti della piscina hanno la lente chiara, non sembrano più buchi.",
+ "note": "Render finale al tramonto visto da fuori: applique della facciata e lampioncini accesi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.57.pacchetto",
-  "sha256": "3dd05ce39594907268f63e6db328ee8087ed53ac9bdc293298e9d1090c202481",
-  "dimensione": 4791013
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.58.pacchetto",
+  "sha256": "7956736d6b1d9b081b3bdb884ea3bbc46ee74baca8289acbc2ae105c9f8fe01e",
+  "dimensione": 4790602
  },
  "file": {
-  "app.js": "b7cabce55f5296995ea6c9978d6f24b8c04c8df76d01610d0e5e6241a7ae20ee",
+  "app.js": "b7b7d92c8399e2106ec196f207ad554b4efbb8a97eb1a99c4b69b4fe7a1dcb89",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "b7cabce55f5296995ea6c9978d6f24b8c04c8df76d01610d0e5e6241a7ae20ee",
-   "dimensione": 12196015
+   "sha256": "b7b7d92c8399e2106ec196f207ad554b4efbb8a97eb1a99c4b69b4fe7a1dcb89",
+   "dimensione": 12196144
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

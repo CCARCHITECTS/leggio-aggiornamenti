@@ -1,15 +1,15 @@
 {
- "versione": "1.4.58",
+ "versione": "1.4.59",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Render finale al tramonto visto da fuori: applique della facciata e lampioncini accesi.",
+ "note": "Panorama 360°: prato pieno, niente più ciuffi scuri sparsi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.58.pacchetto",
-  "sha256": "7956736d6b1d9b081b3bdb884ea3bbc46ee74baca8289acbc2ae105c9f8fe01e",
-  "dimensione": 4790602
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.59.pacchetto",
+  "sha256": "272df5a36a6e2454c7e42b59fbbde29a35b1926fc572af20738c3478eed08dfa",
+  "dimensione": 4790613
  },
  "file": {
-  "app.js": "b7b7d92c8399e2106ec196f207ad554b4efbb8a97eb1a99c4b69b4fe7a1dcb89",
+  "app.js": "ac3cfb1625ae2371932a1bba86ccd56e07dccbcce36fcb6f54e352dd92b3e181",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "b7b7d92c8399e2106ec196f207ad554b4efbb8a97eb1a99c4b69b4fe7a1dcb89",
-   "dimensione": 12196144
+   "sha256": "ac3cfb1625ae2371932a1bba86ccd56e07dccbcce36fcb6f54e352dd92b3e181",
+   "dimensione": 12196155
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

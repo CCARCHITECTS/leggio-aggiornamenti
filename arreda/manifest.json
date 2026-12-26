@@ -1,15 +1,15 @@
 {
- "versione": "1.4.64",
+ "versione": "1.4.65",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Bosco lontano più verde: al sole le chiome non vengono più color crema.",
+ "note": "Foto · Travertino: lastre più grandi e toni più vicini, la foto non si vede più ripetersi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.64.pacchetto",
-  "sha256": "b49ba08186892b08864542d09e535a956d0379cbb88166732bb17dc2a9f1527e",
-  "dimensione": 4791020
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.65.pacchetto",
+  "sha256": "93ecfa5c37057ea8bbbc4d8666d0d7c9f4eb7c73f2b16cebd92e863e09aac605",
+  "dimensione": 4791011
  },
  "file": {
-  "app.js": "f8c41db2b9bc0c2c1d07c48c4cecc96a3efcaec74b06aaa1dfc9c5eaf7681bb6",
+  "app.js": "9cd8e1ef161ab10d51ccb73230c3caf2fd0a4d06dda6f8709d341edde929c8e7",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "f8c41db2b9bc0c2c1d07c48c4cecc96a3efcaec74b06aaa1dfc9c5eaf7681bb6",
-   "dimensione": 12197033
+   "sha256": "9cd8e1ef161ab10d51ccb73230c3caf2fd0a4d06dda6f8709d341edde929c8e7",
+   "dimensione": 12197054
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

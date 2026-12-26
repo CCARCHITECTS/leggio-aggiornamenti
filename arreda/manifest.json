@@ -1,15 +1,15 @@
 {
- "versione": "1.4.60",
+ "versione": "1.4.61",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Parquet rovere, sbiancato e noce: listoni lunghi e toni più uniformi, non più a scacchiera.",
+ "note": "Foto · Cemento: pavimento pulito da interni, non più a macchie da piazzale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.60.pacchetto",
-  "sha256": "66d5b3f2f601be139e29af1747b374b2d9ab2f93c5e651f018b21be94935746c",
-  "dimensione": 4790611
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.61.pacchetto",
+  "sha256": "6e10df715065b591d050311b59830bce35e6d295c5c3e08495ce32386acfccbc",
+  "dimensione": 4790955
  },
  "file": {
-  "app.js": "86323e47e8dd7e10ce269c65bfd3c084c0ba5f611de2126932c8f6efa56c67b0",
+  "app.js": "a4905bcd1a3c0135ca5b984514deb5598e90bd52b1d964faa85e63c643ca3be1",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "86323e47e8dd7e10ce269c65bfd3c084c0ba5f611de2126932c8f6efa56c67b0",
-   "dimensione": 12196155
+   "sha256": "a4905bcd1a3c0135ca5b984514deb5598e90bd52b1d964faa85e63c643ca3be1",
+   "dimensione": 12196926
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

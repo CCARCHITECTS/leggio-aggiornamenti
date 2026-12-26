@@ -1,15 +1,15 @@
 {
- "versione": "1.4.69",
+ "versione": "1.4.70",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Lavanda con spighe più corte e di un viola più naturale",
+ "note": "Agave marginata con il bordo giallo stretto come quella vera",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.69.pacchetto",
-  "sha256": "d709adfd803d121891bee7fdf5096675abd5cda565ad25bbfdfa05ccc65636f3",
-  "dimensione": 4791057
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.70.pacchetto",
+  "sha256": "996a10ef7279fb3a853ace7326d39b10470b22448fef901559a812f456b7e5bd",
+  "dimensione": 4791056
  },
  "file": {
-  "app.js": "6d2b7afd3b5c70b1856a569652d899fcb12a04b520888bc506ebf7b1236c6989",
+  "app.js": "9d72d11a5ed27a6634f0544d4ca9393c624650fa28ad43d9ffc94303a6c362ee",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,7 +18,7 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6d2b7afd3b5c70b1856a569652d899fcb12a04b520888bc506ebf7b1236c6989",
+   "sha256": "9d72d11a5ed27a6634f0544d4ca9393c624650fa28ad43d9ffc94303a6c362ee",
    "dimensione": 12197524
   },
   "app.css": {

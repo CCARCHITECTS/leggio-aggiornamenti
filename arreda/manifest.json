@@ -1,15 +1,15 @@
 {
- "versione": "1.4.53",
+ "versione": "1.4.54",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Render rapido di giorno più luminoso e contrastato, come il render finale.",
+ "note": "Render rapido: dentro casa di giorno colori più naturali, niente soffitto arancione.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.53.pacchetto",
-  "sha256": "208b3c747566b63d12749aa1094026d99f619f2929410ab9a0071890cf5e8141",
-  "dimensione": 4790958
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.54.pacchetto",
+  "sha256": "6f865377a26247c94612dd476632a70c0e3bcf163d1ebf7141d424d9d37a4205",
+  "dimensione": 4790965
  },
  "file": {
-  "app.js": "11ce76e6f737a5bc0ec17570bc4089ffd9a5b4f5be7e4204b0f9a59452db5969",
+  "app.js": "ecd1ef447050993b9cf229937109550e5273a42b7dc7ac73bb9a5827e0eb334b",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "11ce76e6f737a5bc0ec17570bc4089ffd9a5b4f5be7e4204b0f9a59452db5969",
-   "dimensione": 12195851
+   "sha256": "ecd1ef447050993b9cf229937109550e5273a42b7dc7ac73bb9a5827e0eb334b",
+   "dimensione": 12195939
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

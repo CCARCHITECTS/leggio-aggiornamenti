@@ -1,15 +1,15 @@
 {
- "versione": "1.4.62",
+ "versione": "1.4.63",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Foto · Intonaco e Intonaco grezzo: bianchi veri, non più grigi a chiazze.",
+ "note": "Ulivo: rami che salgono e chioma più leggera, non più pendente come un salice.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.62.pacchetto",
-  "sha256": "bc6de44516adfa78320b09f163822164e6eb13e361328235e3ea85e9ff8fbd74",
-  "dimensione": 4790989
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.63.pacchetto",
+  "sha256": "c33a9b1fba4031e294da2f7a4067b30377e22af9a46c4e5add671a3a3bf52811",
+  "dimensione": 4791023
  },
  "file": {
-  "app.js": "42f49cb4817ce62e1b738e101418dc135eead335cb907f263383b595ffd5313b",
+  "app.js": "85f2821643a103b17f44b86e5cbb2042be506e51f5181b5633628b9b54a4a27d",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "42f49cb4817ce62e1b738e101418dc135eead335cb907f263383b595ffd5313b",
-   "dimensione": 12196973
+   "sha256": "85f2821643a103b17f44b86e5cbb2042be506e51f5181b5633628b9b54a4a27d",
+   "dimensione": 12197032
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.56",
+ "versione": "1.4.57",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Render rapido: di sera gli alberi lontani restano sagome scure, non più color lilla.",
+ "note": "Render rapido: di giorno i fari spenti della piscina hanno la lente chiara, non sembrano più buchi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.56.pacchetto",
-  "sha256": "61f7ca731bca91bd67150c7e2154e6f9b15b04b81fd3b5fd86da7882a5356870",
-  "dimensione": 4790885
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.57.pacchetto",
+  "sha256": "3dd05ce39594907268f63e6db328ee8087ed53ac9bdc293298e9d1090c202481",
+  "dimensione": 4791013
  },
  "file": {
-  "app.js": "0b55cb1a7d43702f9e6b3cc9abac75cf37a1396d0773da8d4135a566fd6fdaa3",
+  "app.js": "b7cabce55f5296995ea6c9978d6f24b8c04c8df76d01610d0e5e6241a7ae20ee",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "0b55cb1a7d43702f9e6b3cc9abac75cf37a1396d0773da8d4135a566fd6fdaa3",
-   "dimensione": 12195996
+   "sha256": "b7cabce55f5296995ea6c9978d6f24b8c04c8df76d01610d0e5e6241a7ae20ee",
+   "dimensione": 12196015
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

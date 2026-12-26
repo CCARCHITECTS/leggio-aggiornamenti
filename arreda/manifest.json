@@ -1,15 +1,15 @@
 {
- "versione": "1.4.68",
+ "versione": "1.4.69",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Riflessi di luce sul fondo delle piscine più fini e naturali",
+ "note": "Lavanda con spighe più corte e di un viola più naturale",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.68.pacchetto",
-  "sha256": "57a48c27c7890cde8b296a57705227b824a40343aba6f4a42d4ce8f3f11c6812",
-  "dimensione": 4791052
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.69.pacchetto",
+  "sha256": "d709adfd803d121891bee7fdf5096675abd5cda565ad25bbfdfa05ccc65636f3",
+  "dimensione": 4791057
  },
  "file": {
-  "app.js": "88ba0359d8a0610fada77fa3fe4d99373c13c51274bea8dcf14772ae7433f3c3",
+  "app.js": "6d2b7afd3b5c70b1856a569652d899fcb12a04b520888bc506ebf7b1236c6989",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,7 +18,7 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "88ba0359d8a0610fada77fa3fe4d99373c13c51274bea8dcf14772ae7433f3c3",
+   "sha256": "6d2b7afd3b5c70b1856a569652d899fcb12a04b520888bc506ebf7b1236c6989",
    "dimensione": 12197524
   },
   "app.css": {

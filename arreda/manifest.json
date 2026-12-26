@@ -1,15 +1,15 @@
 {
- "versione": "1.4.70",
+ "versione": "1.4.71",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Agave marginata con il bordo giallo stretto come quella vera",
+ "note": "Ulivo di un verde oliva più vero, meno azzurro",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.70.pacchetto",
-  "sha256": "996a10ef7279fb3a853ace7326d39b10470b22448fef901559a812f456b7e5bd",
-  "dimensione": 4791056
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.71.pacchetto",
+  "sha256": "03e78336179018d4534373d47333b6afcb4078cbfaee84aaf012c7abadc7e2ab",
+  "dimensione": 4791058
  },
  "file": {
-  "app.js": "9d72d11a5ed27a6634f0544d4ca9393c624650fa28ad43d9ffc94303a6c362ee",
+  "app.js": "4b4aabf07e2a696d82cac8d0f4b49407063c791af6af8270643d9519ed18e9d5",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,7 +18,7 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "9d72d11a5ed27a6634f0544d4ca9393c624650fa28ad43d9ffc94303a6c362ee",
+   "sha256": "4b4aabf07e2a696d82cac8d0f4b49407063c791af6af8270643d9519ed18e9d5",
    "dimensione": 12197524
   },
   "app.css": {

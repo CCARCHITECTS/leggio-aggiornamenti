@@ -1,15 +1,15 @@
 {
- "versione": "1.4.61",
+ "versione": "1.4.62",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Foto · Cemento: pavimento pulito da interni, non più a macchie da piazzale.",
+ "note": "Foto · Intonaco e Intonaco grezzo: bianchi veri, non più grigi a chiazze.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.61.pacchetto",
-  "sha256": "6e10df715065b591d050311b59830bce35e6d295c5c3e08495ce32386acfccbc",
-  "dimensione": 4790955
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.62.pacchetto",
+  "sha256": "bc6de44516adfa78320b09f163822164e6eb13e361328235e3ea85e9ff8fbd74",
+  "dimensione": 4790989
  },
  "file": {
-  "app.js": "a4905bcd1a3c0135ca5b984514deb5598e90bd52b1d964faa85e63c643ca3be1",
+  "app.js": "42f49cb4817ce62e1b738e101418dc135eead335cb907f263383b595ffd5313b",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a4905bcd1a3c0135ca5b984514deb5598e90bd52b1d964faa85e63c643ca3be1",
-   "dimensione": 12196926
+   "sha256": "42f49cb4817ce62e1b738e101418dc135eead335cb907f263383b595ffd5313b",
+   "dimensione": 12196973
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.55",
+ "versione": "1.4.56",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Render rapido: di giorno gli alberi lontani restano verdi, non più bianchi come innevati.",
+ "note": "Render rapido: di sera gli alberi lontani restano sagome scure, non più color lilla.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.55.pacchetto",
-  "sha256": "a72fa7b590af0ee32658890b0ef7b3448df75b4d1bc0cfaf6c936e1278ae93e1",
-  "dimensione": 4791009
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.56.pacchetto",
+  "sha256": "61f7ca731bca91bd67150c7e2154e6f9b15b04b81fd3b5fd86da7882a5356870",
+  "dimensione": 4790885
  },
  "file": {
-  "app.js": "1566278b57d2857f9059d6f8b3d7f94dd4686bdd6e02f3e325c2a26ebab26a98",
+  "app.js": "0b55cb1a7d43702f9e6b3cc9abac75cf37a1396d0773da8d4135a566fd6fdaa3",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "1566278b57d2857f9059d6f8b3d7f94dd4686bdd6e02f3e325c2a26ebab26a98",
-   "dimensione": 12195997
+   "sha256": "0b55cb1a7d43702f9e6b3cc9abac75cf37a1396d0773da8d4135a566fd6fdaa3",
+   "dimensione": 12195996
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.71",
+ "versione": "1.4.72",
  "motore": 1,
  "data": "2026-12-26",
- "note": "Ulivo di un verde oliva più vero, meno azzurro",
+ "note": "Riflessi nelle vetrate senza scalini",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.71.pacchetto",
-  "sha256": "03e78336179018d4534373d47333b6afcb4078cbfaee84aaf012c7abadc7e2ab",
-  "dimensione": 4791058
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.72.pacchetto",
+  "sha256": "100177a8b5c224fa938475895e15c1647cc00a19664f61ad0363a100023457ea",
+  "dimensione": 4791314
  },
  "file": {
-  "app.js": "4b4aabf07e2a696d82cac8d0f4b49407063c791af6af8270643d9519ed18e9d5",
+  "app.js": "5226d7f74b5cc3823c794894493438c970a18b3a91f2d8356e5789905d13c842",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4b4aabf07e2a696d82cac8d0f4b49407063c791af6af8270643d9519ed18e9d5",
-   "dimensione": 12197524
+   "sha256": "5226d7f74b5cc3823c794894493438c970a18b3a91f2d8356e5789905d13c842",
+   "dimensione": 12198193
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

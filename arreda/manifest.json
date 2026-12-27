@@ -1,15 +1,15 @@
 {
- "versione": "1.4.74",
+ "versione": "1.4.75",
  "motore": 1,
- "data": "2026-12-26",
- "note": "Fuoco di sera con il passaggio dal giallo all'arancio",
+ "data": "2026-12-27",
+ "note": "Alberi in controluce più verdi, non più pallidi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.74.pacchetto",
-  "sha256": "8bdf3b52a5b60dfc28f833d131da53b67781bb4602c06cf6c47d68b9ff334ca8",
-  "dimensione": 4791300
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.75.pacchetto",
+  "sha256": "b8f7182cac841b4850a6775e8ec818f34c600c89a5b827828e2b65719addb79c",
+  "dimensione": 4791447
  },
  "file": {
-  "app.js": "a8cddc9ae2db7d7345978276aa11e20873b309fd722dd37e6967efe2c677990c",
+  "app.js": "dbf6bbd803d43ed161a6502f44ab0149e8599af59d4ee56a2ffc2c3600729899",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a8cddc9ae2db7d7345978276aa11e20873b309fd722dd37e6967efe2c677990c",
-   "dimensione": 12198293
+   "sha256": "dbf6bbd803d43ed161a6502f44ab0149e8599af59d4ee56a2ffc2c3600729899",
+   "dimensione": 12198587
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

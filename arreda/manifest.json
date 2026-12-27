@@ -1,15 +1,15 @@
 {
- "versione": "1.4.86",
+ "versione": "1.4.87",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Render rapido fino al 30-60 % più veloce; alberi, siepi, cespugli e bosco sullo sfondo molto più veri; nuovi tessuti, tappeti, gres, marmi, parquet, tende e arredi; faretti più morbidi e luci d'interni; render finale senza chiome nere e senza puntini; Foto IA con il modello nuovo FLUX.2 klein",
+ "note": "Render rapido ancora più veloce dentro casa; ombre degli alberi più rapide; pareti a calce e microcemento; piumone con l'angolo tondo; Foto IA più veloce, con la scelta della qualità e la misura 1920×1088",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.86.pacchetto",
-  "sha256": "0529220030c58b0b959a4fd77ea11ead6acd74741323b1423c4caab9c986ce1a",
-  "dimensione": 4853916
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.87.pacchetto",
+  "sha256": "81989b716479083fc2765180a9e8b5ef1f9f482c3b725397020be60fbbec2af3",
+  "dimensione": 4857600
  },
  "file": {
-  "app.js": "bbe6ca575fd43583d1d22c3d513f3a7e23edc62006b15587dca551147d7aa522",
+  "app.js": "eebd7c11eaa878824d526d5f5decb4a54524c2fcef48b23f90fbab529fb88586",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "bbe6ca575fd43583d1d22c3d513f3a7e23edc62006b15587dca551147d7aa522",
-   "dimensione": 12354857
+   "sha256": "eebd7c11eaa878824d526d5f5decb4a54524c2fcef48b23f90fbab529fb88586",
+   "dimensione": 12363728
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

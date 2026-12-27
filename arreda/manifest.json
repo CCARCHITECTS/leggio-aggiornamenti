@@ -1,15 +1,15 @@
 {
- "versione": "1.4.81",
+ "versione": "1.4.82",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Render finale: stanze piene di sole con le pareti più chiare",
+ "note": "Giardino di sera: resta sera anche senza la casa nell'inquadratura",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.81.pacchetto",
-  "sha256": "64f5b66a19b8d038ec06268a0b38cfc7cf6adb58ecc1f76adfbcb2cf048a8201",
-  "dimensione": 4792643
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.82.pacchetto",
+  "sha256": "1e0de6be41da9490f7ebd4aa51e05c17bbc5e71c7aaa130586d404117943fcce",
+  "dimensione": 4792765
  },
  "file": {
-  "app.js": "7501fd80d8a643fadd699ea06beae7c3b65ef5d07684e8e75148539b8270445d",
+  "app.js": "93511a86c3b59ba4b1089568e86e23a272e12ac9d7edb548744297c0aff7bab4",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "7501fd80d8a643fadd699ea06beae7c3b65ef5d07684e8e75148539b8270445d",
-   "dimensione": 12201114
+   "sha256": "93511a86c3b59ba4b1089568e86e23a272e12ac9d7edb548744297c0aff7bab4",
+   "dimensione": 12201296
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.80",
+ "versione": "1.4.81",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Al mattino gli alberi lontani più nitidi",
+ "note": "Render finale: stanze piene di sole con le pareti più chiare",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.80.pacchetto",
-  "sha256": "9ae870d1772d12750ba2e6fdd0854ba2969f59822c8b4c3a26a739276917bb47",
-  "dimensione": 4792331
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.81.pacchetto",
+  "sha256": "64f5b66a19b8d038ec06268a0b38cfc7cf6adb58ecc1f76adfbcb2cf048a8201",
+  "dimensione": 4792643
  },
  "file": {
-  "app.js": "375068f85571090f575885cc147e86eee1c6d9829e1267d71e10aebebd32ccb8",
+  "app.js": "7501fd80d8a643fadd699ea06beae7c3b65ef5d07684e8e75148539b8270445d",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "375068f85571090f575885cc147e86eee1c6d9829e1267d71e10aebebd32ccb8",
-   "dimensione": 12200628
+   "sha256": "7501fd80d8a643fadd699ea06beae7c3b65ef5d07684e8e75148539b8270445d",
+   "dimensione": 12201114
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.84",
+ "versione": "1.4.85",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Lavanda più vera: cespuglio largo e fitto con più spighe",
+ "note": "Render rapido: prato più verde e meno slavato, di notte la facciata non è più azzurra per i fari della piscina; nuovo pulsante «Prova velocità del computer» nella Guida",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.84.pacchetto",
-  "sha256": "7e18a17ee03f2b577641ec056f7f69b0dfeae4eb7cd95309a7ba912eea487982",
-  "dimensione": 4792777
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.85.pacchetto",
+  "sha256": "463d9dcd6e010ef3aad5548645c7de69c50d9abbb6b64e4704d3397ab144fb3e",
+  "dimensione": 4794686
  },
  "file": {
-  "app.js": "59c8b2e97fec7ca6c2ed33b09050c75e0509a7f25e60023359dd2bfdb50dd784",
+  "app.js": "ba4be8a94e2e9566d18a9e45be12516ff7bf71af22cf438858227fcf20b2440f",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "59c8b2e97fec7ca6c2ed33b09050c75e0509a7f25e60023359dd2bfdb50dd784",
-   "dimensione": 12201373
+   "sha256": "ba4be8a94e2e9566d18a9e45be12516ff7bf71af22cf438858227fcf20b2440f",
+   "dimensione": 12206091
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.78",
+ "versione": "1.4.79",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Siepi lontane verde scuro, non più nere",
+ "note": "Al tramonto gli alberi lontani restano verdi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.78.pacchetto",
-  "sha256": "f0daef351b178c318525bf988b10c2d3e53652cfda2e6e8c8e949892dda5f916",
-  "dimensione": 4792325
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.79.pacchetto",
+  "sha256": "2cca9583b0268305164b7430954fc1bc825d65cb0b8be2d41582bf6fcef206ee",
+  "dimensione": 4792339
  },
  "file": {
-  "app.js": "17c40a60e952fa87ca580789d9fb55584a966870df16a5b5ca08e8436b4580fa",
+  "app.js": "15d0e58e7618a93b78d8e1fd227360429406a049a3881861cd3c6498577e8a6a",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "17c40a60e952fa87ca580789d9fb55584a966870df16a5b5ca08e8436b4580fa",
-   "dimensione": 12200577
+   "sha256": "15d0e58e7618a93b78d8e1fd227360429406a049a3881861cd3c6498577e8a6a",
+   "dimensione": 12200598
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

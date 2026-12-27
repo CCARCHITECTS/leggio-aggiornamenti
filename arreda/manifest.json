@@ -1,15 +1,15 @@
 {
- "versione": "1.4.76",
+ "versione": "1.4.77",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Interni di giorno: pareti bianche e non grigie",
+ "note": "Vista dall'alto al tramonto nitida, non più lattiginosa",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.76.pacchetto",
-  "sha256": "1a5e605590b800733cd762c3054bbfa9d75cf2c46351c6d725ecffe3a528bf82",
-  "dimensione": 4791737
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.77.pacchetto",
+  "sha256": "67866049306a27ac4a3cad469aa9fe2fbff7684ab7131217c4a40ab2f2eee774",
+  "dimensione": 4792009
  },
  "file": {
-  "app.js": "f974d0f38630587e959428f9dd2d5d0e927e96499fef2666a3b8d8ff9939225b",
+  "app.js": "924e56a0cb79ea99e450be4de4a7d1da2c74affd04bf81bcd1db4fe0c31b7b10",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "f974d0f38630587e959428f9dd2d5d0e927e96499fef2666a3b8d8ff9939225b",
-   "dimensione": 12199019
+   "sha256": "924e56a0cb79ea99e450be4de4a7d1da2c74affd04bf81bcd1db4fe0c31b7b10",
+   "dimensione": 12199985
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.77",
+ "versione": "1.4.78",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Vista dall'alto al tramonto nitida, non più lattiginosa",
+ "note": "Siepi lontane verde scuro, non più nere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.77.pacchetto",
-  "sha256": "67866049306a27ac4a3cad469aa9fe2fbff7684ab7131217c4a40ab2f2eee774",
-  "dimensione": 4792009
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.78.pacchetto",
+  "sha256": "f0daef351b178c318525bf988b10c2d3e53652cfda2e6e8c8e949892dda5f916",
+  "dimensione": 4792325
  },
  "file": {
-  "app.js": "924e56a0cb79ea99e450be4de4a7d1da2c74affd04bf81bcd1db4fe0c31b7b10",
+  "app.js": "17c40a60e952fa87ca580789d9fb55584a966870df16a5b5ca08e8436b4580fa",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "924e56a0cb79ea99e450be4de4a7d1da2c74affd04bf81bcd1db4fe0c31b7b10",
-   "dimensione": 12199985
+   "sha256": "17c40a60e952fa87ca580789d9fb55584a966870df16a5b5ca08e8436b4580fa",
+   "dimensione": 12200577
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

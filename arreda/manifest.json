@@ -1,15 +1,15 @@
 {
- "versione": "1.4.75",
+ "versione": "1.4.76",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Alberi in controluce più verdi, non più pallidi",
+ "note": "Interni di giorno: pareti bianche e non grigie",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.75.pacchetto",
-  "sha256": "b8f7182cac841b4850a6775e8ec818f34c600c89a5b827828e2b65719addb79c",
-  "dimensione": 4791447
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.76.pacchetto",
+  "sha256": "1a5e605590b800733cd762c3054bbfa9d75cf2c46351c6d725ecffe3a528bf82",
+  "dimensione": 4791737
  },
  "file": {
-  "app.js": "dbf6bbd803d43ed161a6502f44ab0149e8599af59d4ee56a2ffc2c3600729899",
+  "app.js": "f974d0f38630587e959428f9dd2d5d0e927e96499fef2666a3b8d8ff9939225b",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "dbf6bbd803d43ed161a6502f44ab0149e8599af59d4ee56a2ffc2c3600729899",
-   "dimensione": 12198587
+   "sha256": "f974d0f38630587e959428f9dd2d5d0e927e96499fef2666a3b8d8ff9939225b",
+   "dimensione": 12199019
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

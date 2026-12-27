@@ -1,25 +1,25 @@
 {
- "versione": "1.4.85",
+ "versione": "1.4.86",
  "motore": 1,
  "data": "2026-12-27",
- "note": "Render rapido: prato più verde e meno slavato, di notte la facciata non è più azzurra per i fari della piscina; nuovo pulsante «Prova velocità del computer» nella Guida",
+ "note": "Render rapido fino al 30-60 % più veloce; alberi, siepi, cespugli e bosco sullo sfondo molto più veri; nuovi tessuti, tappeti, gres, marmi, parquet, tende e arredi; faretti più morbidi e luci d'interni; render finale senza chiome nere e senza puntini; Foto IA con il modello nuovo FLUX.2 klein",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.85.pacchetto",
-  "sha256": "463d9dcd6e010ef3aad5548645c7de69c50d9abbb6b64e4704d3397ab144fb3e",
-  "dimensione": 4794686
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.86.pacchetto",
+  "sha256": "0529220030c58b0b959a4fd77ea11ead6acd74741323b1423c4caab9c986ce1a",
+  "dimensione": 4853916
  },
  "file": {
-  "app.js": "ba4be8a94e2e9566d18a9e45be12516ff7bf71af22cf438858227fcf20b2440f",
+  "app.js": "bbe6ca575fd43583d1d22c3d513f3a7e23edc62006b15587dca551147d7aa522",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
-  "LICENZE-TERZE-PARTI.txt": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
+  "LICENZE-TERZE-PARTI.txt": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  },
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "ba4be8a94e2e9566d18a9e45be12516ff7bf71af22cf438858227fcf20b2440f",
-   "dimensione": 12206091
+   "sha256": "bbe6ca575fd43583d1d22c3d513f3a7e23edc62006b15587dca551147d7aa522",
+   "dimensione": 12354857
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
@@ -40,8 +40,8 @@
    "risorsa": "risorse/401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569.wasm"
   },
   "LICENZE-TERZE-PARTI.txt": {
-   "sha256": "9e09f340e94a085c675e934a16530b51768c8ffd3093625eda59c1f0f5d02594",
-   "dimensione": 20970
+   "sha256": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
+   "dimensione": 21106
   },
   "app.js.LEGAL.txt": {
    "sha256": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd",

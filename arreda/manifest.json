@@ -1,15 +1,15 @@
 {
- "versione": "1.4.103",
+ "versione": "1.4.104",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Complementi automatici anche in cucina, bagno, ingresso e sulle mensole; riflessi completi nella vista dal vivo; render finale più rapido da preparare; Foto IA più robusta quando la scheda video ha poca memoria",
+ "note": "Alberi di sfondo senza rami nudi e abete non più a piani; render finale che si prepara in anticipo; bagno non più giallo di giorno; acciaio e lavello più veri; niente fessura di luce sotto le porte e pavimento continuo tra le stanze; palazzi di fronte non più bruciati di giorno",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.103.pacchetto",
-  "sha256": "27162fc05dee6ee540986de401622f8374773daafd78486af999eb5c832b8fa5",
-  "dimensione": 4930386
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.104.pacchetto",
+  "sha256": "5b08d27b1044178e8212a02a733e0adfbbef301d00d630daea99dd9359c40cd0",
+  "dimensione": 4930934
  },
  "file": {
-  "app.js": "cb1ca5fb843bea48287670249dd43ae884dbea3ce135b7573aadfffe0530f891",
+  "app.js": "aa5e195c31c86dd6991549f7495c1c16497dfbc43f02939a7747154b112f3e09",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "cb1ca5fb843bea48287670249dd43ae884dbea3ce135b7573aadfffe0530f891",
-   "dimensione": 12584964
+   "sha256": "aa5e195c31c86dd6991549f7495c1c16497dfbc43f02939a7747154b112f3e09",
+   "dimensione": 12589237
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

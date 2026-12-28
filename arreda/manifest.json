@@ -1,16 +1,16 @@
 {
- "versione": "1.4.96",
+ "versione": "1.4.97",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render finale più veloce da preparare: il calcolo dei raggi usa tutti i processori e il programma non resta bloccato",
+ "note": "Apertura più rapida: il catalogo disegna solo le miniature in vista; catalogo degli arredi non più tagliato a destra sugli schermi da 1280",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.96.pacchetto",
-  "sha256": "d1fe6087f7a557166ff87f3b2e1bb152cc107af674185baa1628030cd36f3f41",
-  "dimensione": 4920292
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.97.pacchetto",
+  "sha256": "9b431fce6695daaf746c4816609932931034fe716f89c94774e38355bf2b2c8f",
+  "dimensione": 4920305
  },
  "file": {
-  "app.js": "258912d6ff66041daf06f72a01951b2fa3b67fd68f62d996582d391e7a3f0c0d",
-  "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
+  "app.js": "a2c9968ee7c4984717acdf38b7454066fc6dbabecd7f3e29068b5ae60b501799",
+  "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
@@ -18,12 +18,12 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "258912d6ff66041daf06f72a01951b2fa3b67fd68f62d996582d391e7a3f0c0d",
-   "dimensione": 12562904
+   "sha256": "a2c9968ee7c4984717acdf38b7454066fc6dbabecd7f3e29068b5ae60b501799",
+   "dimensione": 12562917
   },
   "app.css": {
-   "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
-   "dimensione": 13984
+   "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
+   "dimensione": 14004
   },
   "rhino3dm.js": {
    "sha256": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",

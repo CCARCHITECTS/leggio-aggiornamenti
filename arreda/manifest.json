@@ -1,15 +1,15 @@
 {
- "versione": "1.4.97",
+ "versione": "1.4.98",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Apertura più rapida: il catalogo disegna solo le miniature in vista; catalogo degli arredi non più tagliato a destra sugli schermi da 1280",
+ "note": "Siepi e cespugli: nei vuoti si vedono foglie in ombra invece di una superficie liscia",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.97.pacchetto",
-  "sha256": "9b431fce6695daaf746c4816609932931034fe716f89c94774e38355bf2b2c8f",
-  "dimensione": 4920305
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.98.pacchetto",
+  "sha256": "0040da838547e67f30a6dc433193c94fffc15f74899ad3e398180a09999c7964",
+  "dimensione": 4920355
  },
  "file": {
-  "app.js": "a2c9968ee7c4984717acdf38b7454066fc6dbabecd7f3e29068b5ae60b501799",
+  "app.js": "af93080a9c5b518c67f7d91b3ed539b3dffce52bbef7ec47589ed0aa192cfe79",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a2c9968ee7c4984717acdf38b7454066fc6dbabecd7f3e29068b5ae60b501799",
-   "dimensione": 12562917
+   "sha256": "af93080a9c5b518c67f7d91b3ed539b3dffce52bbef7ec47589ed0aa192cfe79",
+   "dimensione": 12563154
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

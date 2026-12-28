@@ -1,15 +1,15 @@
 {
- "versione": "1.4.118",
+ "versione": "1.4.119",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Di giorno dentro casa colori più neutri: divani beige e sale da pranzo non più salmone o arancioni; eucalipto color salvia; bordi negli specchi senza scalini",
+ "note": "Finestre e portefinestre rifatte: profili, guarnizione sul vetro, cerniere e maniglia vera anche a un'anta; oltre 240 cm diventano scorrevoli con maniglione",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.118.pacchetto",
-  "sha256": "4c1e316f185d599eb0e5066d291dfa2ae23bf182420af7627a031d8666d0c7f0",
-  "dimensione": 5040670
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.119.pacchetto",
+  "sha256": "51f2f2982130f918d52c56b7c016dc77e8fe493897279b720774f7d8625bb6be",
+  "dimensione": 5041129
  },
  "file": {
-  "app.js": "863dc022d167d5c3bc795455d9a3a5fc52530359fe668ac18cf133d811f0daba",
+  "app.js": "0e9cbbdabbc48cbdcd943b0608d7c9003ecc59bdd10adcf98c7c005cb4150afe",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "863dc022d167d5c3bc795455d9a3a5fc52530359fe668ac18cf133d811f0daba",
-   "dimensione": 12980234
+   "sha256": "0e9cbbdabbc48cbdcd943b0608d7c9003ecc59bdd10adcf98c7c005cb4150afe",
+   "dimensione": 12981459
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,0 +1,178 @@
+'use strict';
+// Finestra di Archivio Email. Tutto ciò che viene dalle email si scrive con textContent; il corpo sta in un riquadro senza codice né internet.
+const VERSIONE = '1.0.0', $ = s => document.querySelector(s), ALT = 78, PAG = 100;
+const T = window.__TAURI__;
+const cmd = async (c, a = {}) => {
+  if (T) return T.core.invoke('comando', { nome: c, dati: a });
+  const r = await fetch('/cmd/' + c, { method: 'POST', body: JSON.stringify(a) }), t = await r.text(); if (!r.ok) throw t; return JSON.parse(t);
+};
+const el = (t, p = {}, ...f) => { const x = document.createElement(t); for (const k in p) k in x ? x[k] = p[k] : x.setAttribute(k, p[k]); x.append(...f.filter(y => y != null)); return x; };
+const graf = d => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS(s.namespaceURI, 'path'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', 'g'); p.setAttribute('d', d); s.append(p); return s; };
+const num = n => n.toLocaleString('it-IT', { useGrouping: 'always' }), peso = b => b < 1024 ? b + ' byte' : b < 1048576 ? Math.round(b / 1024) + ' KB' : b < 1073741824 ? (b / 1048576).toFixed(1).replace('.', ',') + ' MB' : (b / 1073741824).toFixed(2).replace('.', ',') + ' GB';
+let S = { account: [] }, id = null, cartelle = [], cart = null, filtro = {}, tot = 0, pagine = {}, giro = 0, scelta = -1, aperta = null, pila = [], letta = 0, lavVisto = 0, scelto = false, tAvv;
+
+const avviso = (t, ms = 4500) => { const a = $('#avviso'); a.textContent = t; a.hidden = false; clearTimeout(tAvv); tAvv = setTimeout(() => a.hidden = true, ms); };
+const prova = f => async (...a) => { try { return await f(...a); } catch (x) { avviso(String(x?.message || x), 7000); } };
+const COL = ['#1f5f8b', '#7a4b8c', '#2f7a55', '#a2542b', '#5a6472', '#9a3b56'];
+const tondo = a => { const i = Math.max(0, S.account.findIndex(x => x.id === a.id)), t = el('span', { className: 'tondo', textContent: a.nome.split(/\s+/).map(x => x[0]).slice(0, 2).join('').toUpperCase() }); t.style.background = COL[i % COL.length]; return t; };
+const etichetta = a => el('span', { className: 't' }, el('b', { textContent: a.nome }), el('small', { textContent: a.indirizzo || a.percorso }));
+
+// ---- account
+function testata() {
+  const b = $('#account'), a = S.account.find(x => x.id === id); b.replaceChildren(...(a ? [tondo(a), etichetta(a)] : [el('span', { className: 't' }, el('b', { textContent: 'Nessun account' }))]), el('span', { className: 'freccia' }));
+  $('#copia').hidden = $('#nuovo').hidden = !S.account.length;
+}
+function chiudiMenu() { $('#menu').hidden = true; $('#account').setAttribute('aria-expanded', 'false'); }
+function apriMenu() {
+  $('#menu').replaceChildren(...S.account.map(a => el('div', { className: 'v' + (a.id === id ? ' qui' : '') }, el('button', { role: 'menuitem', onclick: () => { chiudiMenu(); cambia(a.id); } }, tondo(a), etichetta(a)), el('button', { className: 'mod', textContent: 'Modifica', onclick: () => { chiudiMenu(); modifica(a); } }))),
+    el('button', { className: 'piu', textContent: '+ Aggiungi account', onclick: () => { chiudiMenu(); aggiungi(); } }));
+  $('#menu').hidden = false; $('#account').setAttribute('aria-expanded', 'true');
+}
+$('#account').onclick = e => { e.stopPropagation(); S.account.length ? ($('#menu').hidden ? apriMenu() : chiudiMenu()) : aggiungi(); };
+document.addEventListener('click', e => { if (!$('#menu').contains(e.target)) chiudiMenu(); });
+
+const cambia = prova(async n => {
+  id = n; cart = null; filtro = {}; $('#cerca').value = ''; $('#dove').value = ''; $('#conall').checked = false; $('#ordine').value = ''; testata(); svuota(); await cmd('scegli', { id }); await caricaCartelle(true);
+});
+const NOMI = { inbox: ['Posta in arrivo', 0], sent: ['Posta inviata', 1], 'sent items': ['Posta inviata', 1], 'sent messages': ['Posta inviata', 1], 'posta inviata': ['Posta inviata', 1], drafts: ['Bozze', 2], archives: ['Archivio', 3], archive: ['Archivio', 3], archivio: ['Archivio', 3], templates: ['Modelli', 5], spam: ['Spam', 6], junk: ['Spam', 6], trash: ['Cestino', 7], 'deleted items': ['Cestino', 7], cestino: ['Cestino', 7] };
+function nomeCartella(c) {
+  if (!c) return ['Email', 0]; const p = c.split('/'); if (p.length === 1) return NOMI[p[0].toLowerCase()] || [p[0], 4];
+  if (p[0].toLowerCase() === 'inbox') p.shift(); const n = NOMI[p[0].toLowerCase()] || [p[0], 4]; return [[n[0], ...p.slice(1)].join(' / '), n[1]];
+}
+async function caricaCartelle(prima) {
+  const mio = id; let r; try { r = await cmd('cartelle', { id }); } catch { r = { cartelle: [], anni: [] }; } if (mio !== id) return;
+  cartelle = r.cartelle.map(c => ({ ...c, nome: nomeCartella(c.cartella)[0], ord: nomeCartella(c.cartella)[1] })).sort((a, b) => a.ord - b.ord || a.nome.localeCompare(b.nome, 'it', { numeric: true }));
+  if (prima) scelto = false; if (!scelto && cartelle.length) cart = cartelle[0].cartella;
+  const v = $('#anno').value; $('#anno').replaceChildren(el('option', { value: '', textContent: 'Tutti gli anni' }), ...r.anni.map(a => el('option', { value: a, textContent: a }))); $('#anno').value = prima ? '' : v; if ($('#anno').selectedIndex < 0) $('#anno').value = '';
+  disegnaCartelle(); await carica();
+}
+function disegnaCartelle() {
+  const c = !!$('#cerca').value.trim(), t = cartelle.reduce((s, x) => s + x.messaggi, 0);
+  $('#cartelle').replaceChildren(...cartelle.map(x => el('button', { className: !c && x.cartella === cart ? 'qui' : '', title: x.nome, onclick: () => { scelto = true; cart = x.cartella; $('#cerca').value = ''; disegnaCartelle(); carica(); } }, el('span', { textContent: x.nome }), el('span', { textContent: num(x.messaggi) }))),
+    ...(cartelle.length > 1 ? [el('button', { className: !c && cart === '*' ? 'qui' : '', onclick: () => { scelto = true; cart = '*'; $('#cerca').value = ''; disegnaCartelle(); carica(); } }, el('span', { textContent: 'Tutte le email' }), el('span', { textContent: num(t) }))] : []));
+}
+
+// ---- elenco
+function svuota() { aperta = null; pila = []; scelta = -1; letta++; $('#email').replaceChildren(el('div', { className: 'vuoto', textContent: S.account.length ? 'Scegli un’email per leggerla.' : '' })); }
+const carica = prova(async () => {
+  const g = ++giro, t = $('#cerca').value.trim(); filtro = { id, cerca: t, dove: $('#dove').value || null, anno: +$('#anno').value || null, ordine: $('#ordine').value || null, con_allegati: $('#conall').checked, cartella: t || cart === '*' ? null : cart };
+  if (!id) return; const r = await cmd('elenco', { ...filtro, da: 0, quanti: PAG }); if (g !== giro) return;
+  tot = r.totale; pagine = { 0: r.righe }; scelta = -1; const n = cartelle.find(x => x.cartella === cart);
+  $('#titolo').textContent = t ? 'Risultati' : cart === '*' ? 'Tutte le email' : n?.nome || ''; $('#quante').textContent = cartelle.length ? num(tot) + (tot === 1 ? ' email' : ' email') : '';
+  $('#righe').scrollTop = 0; disegna();
+});
+const riga = i => pagine[Math.floor(i / PAG)]?.[i % PAG];
+const chiedi = prova(async p => { const g = giro; pagine[p] = []; try { const r = await cmd('elenco', { ...filtro, da: p * PAG, quanti: PAG }); if (g === giro) { pagine[p] = r.righe; disegna(); } } catch (x) { if (g === giro) delete pagine[p]; throw x; } });
+const OGGI = new Date().toDateString();
+const quando = s => { const d = new Date(s * 1000); return d.toDateString() === OGGI ? d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric' }); };
+function disegna() {
+  const c = $('#righe'), da = Math.max(0, Math.floor(c.scrollTop / ALT) - 5), a = Math.min(tot, Math.ceil((c.scrollTop + c.clientHeight) / ALT) + 5), alto = el('div'); alto.style.height = tot * ALT + 'px'; const f = [alto];
+  for (let i = da; i < a; i++) {
+    const p = Math.floor(i / PAG); if (!pagine[p]) chiedi(p); const m = riga(i); if (!m) continue; const inv = nomeCartella(m.cartella)[1] === 1 || nomeCartella(m.cartella)[1] === 2;
+    const r = el('div', { className: 'r' + (m.letto ? '' : ' nuova') + (i === scelta ? ' qui' : ''), role: 'option', onclick: () => apri(i) },
+      el('div', {}, el('span', { className: 'chi', textContent: inv ? 'A: ' + (m.a || '(nessuno)') : m.da || '(mittente sconosciuto)' }), el('span', { className: 'q', textContent: quando(m.data) })),
+      el('div', {}, el('span', { className: 'ogg', textContent: (m.stella ? '★ ' : '') + (m.oggetto || (m.errore ? '(email non leggibile)' : '(senza oggetto)')) }), m.allegati ? graf('M20 11.5 12 19.5a5 5 0 0 1-7-7l9-9a3.3 3.3 0 0 1 4.7 4.7l-9 9a1.7 1.7 0 0 1-2.4-2.4l8-8') : null),
+      el('span', { className: 'ant', textContent: filtro.cerca || cart === '*' ? nomeCartella(m.cartella)[0] + ' · ' + m.anteprima : m.anteprima }));
+    r.setAttribute('aria-selected', i === scelta); r.style.top = i * ALT + 'px'; f.push(r);
+  }
+  if (!tot && cartelle.length) f.push(el('div', { className: 'vuoto', textContent: filtro.cerca ? 'Nessuna email trovata con queste parole.' : 'Nessuna email qui.' }));
+  c.replaceChildren(...f);
+}
+let att = 0; $('#righe').onscroll = () => { if (!att) att = requestAnimationFrame(() => { att = 0; disegna(); }); };
+new ResizeObserver(() => disegna()).observe($('#righe'));
+const sposta = d => { const n = Math.min(tot - 1, Math.max(0, scelta + d)); if (n === scelta || !riga(n)) return; const c = $('#righe'), y = n * ALT; if (y < c.scrollTop) c.scrollTop = y; else if (y + ALT > c.scrollTop + c.clientHeight) c.scrollTop = y + ALT - c.clientHeight; apri(n); };
+const tasti = e => { if (e.key === 'ArrowDown') { e.preventDefault(); sposta(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); sposta(-1); } };
+$('#righe').onkeydown = tasti;
+const apri = i => { scelta = i; disegna(); pila = []; const m = riga(i); return leggi({ id, n: m.n, dentro: [] }); };
+
+// ---- email
+const CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:";
+const BASE = 'body{font:14px/1.5 "Segoe UI",Arial,sans-serif;color:#1d2733;margin:18px 22px;overflow-wrap:break-word}img{max-width:100%}.cc-testo{white-space:pre-wrap}.cc-citato{color:#5b6876}a{color:#1f5f8b}@media print{body{margin:0}}';
+const leggi = prova(async q => { const g = ++letta, m = await cmd('leggi', q); if (g !== letta) return; aperta = q; mostra(m, q); });
+const gente = (t, v) => v.length ? el('div', { className: 'dest', textContent: t + ' ' + v.map(p => p.nome && p.nome !== p.indirizzo ? `${p.nome} <${p.indirizzo}>` : p.indirizzo).join(', ') }) : null;
+const dataLunga = s => s ? new Date(s * 1000).toLocaleString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+function mostra(m, q) {
+  const da = m.da[0] || { nome: '', indirizzo: '' }, salvato = r => r?.salvato && avviso((r.quanti ? r.quanti + ' allegati salvati in: ' : 'Salvato in: ') + r.salvato);
+  const f = el('iframe', { title: 'Testo dell’email' }); f.setAttribute('sandbox', 'allow-same-origin allow-modals');
+  const lnk = (t, g) => el('button', { className: 'link', textContent: t, onclick: prova(g) });
+  const testa = el('div', { className: 'testa' }, el('h2', { textContent: m.oggetto || '(senza oggetto)' }),
+    el('div', { className: 'chi2' }, el('div', {}, el('div', {}, el('b', { textContent: da.nome || da.indirizzo || '(mittente sconosciuto)' }), el('span', { className: 'ind', textContent: da.nome && da.indirizzo ? ' <' + da.indirizzo + '>' : '' })), gente('A:', m.a), gente('Cc:', m.cc), gente('Ccn:', m.ccn)), el('time', { textContent: dataLunga(m.data) })),
+    el('div', { className: 'azioni' }, pila.length ? lnk('← Torna all’email di prima', () => leggi(pila.pop())) : null, lnk('Stampa', () => stampa(f, m)), lnk('Salva email', async () => salvato(await cmd('salva_email', q))), m.allegati.length > 1 ? lnk(`Salva i ${m.allegati.length} allegati`, async () => salvato(await cmd('salva_tutti', q))) : null));
+  const all = m.allegati.map(a => { const ap = prova(async () => {
+      if (a.email) { pila.push(q); return leggi({ ...q, dentro: [...q.dentro, a.parte] }); }
+      if (a.pericoloso) return avviso('Questo tipo di file può eseguire programmi: per sicurezza da qui non si apre. Puoi salvarlo.', 7000); avviso('Apro ' + a.nome, 2000); await cmd('apri_allegato', { ...q, parte: a.parte }); });
+    const sal = prova(async () => { if (a.pericoloso && !await conferma('Salvare questo file?', `«${a.nome}» può eseguire programmi. Salvalo solo se sai con certezza cos’è.`, 'Salva lo stesso')) return; salvato(await cmd('salva_allegato', { ...q, parte: a.parte })); });
+    return el('div', { className: 'al' }, el('button', { className: 'n', title: 'Apri ' + a.nome, onclick: ap }, a.nome, el('small', { textContent: peso(a.byte) })), el('button', { className: 's', textContent: 'Salva', onclick: sal })); });
+  f.onload = () => { const d = f.contentDocument; if (!d) return;
+    d.addEventListener('click', e => { const a = e.target.closest?.('a[href],area[href]'); if (e.target.closest?.('a,area')) e.preventDefault(); if (a) link(a.getAttribute('href')); }); d.addEventListener('auxclick', e => e.preventDefault());
+    d.addEventListener('mouseover', e => { const a = e.target.closest?.('a[href],area[href]'); $('#stato').textContent = a ? a.getAttribute('href') : ''; $('#stato').style.display = a ? 'block' : 'none'; });
+    d.addEventListener('keydown', scorciatoie); };
+  f.srcdoc = `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${CSP}"><style>${BASE}</style></head><body>${m.html || '<p style="color:#5b6876">Questa email non ha testo.</p>'}</body></html>`;
+  $('#stato').style.display = 'none';
+  $('#email').replaceChildren(...[testa, all.length ? el('div', { className: 'all' }, ...all) : null, m.immagini_bloccate ? el('div', { className: 'nota', textContent: 'Le immagini che stanno su internet non vengono caricate, così il mittente non sa che hai aperto l’email.' }) : null, f].filter(Boolean));
+}
+function stampa(f, m) {
+  const d = f.contentDocument, v = d.querySelector('.cc-stampa'); if (v) v.remove(); const p = x => x.map(y => y.nome ? `${y.nome} <${y.indirizzo}>` : y.indirizzo).join(', '), t = d.createElement('div'); t.className = 'cc-stampa'; t.style.cssText = 'border-bottom:1px solid #999;margin-bottom:14px;padding-bottom:10px;font:13px Arial';
+  for (const [k, x] of [['Oggetto', m.oggetto], ['Da', p(m.da)], ['A', p(m.a)], ['Cc', p(m.cc)], ['Data', dataLunga(m.data)], ['Allegati', m.allegati.map(a => a.nome).join(', ')]]) if (x) { const r = d.createElement('div'), b = d.createElement('b'); b.textContent = k + ': '; r.append(b, x); t.append(r); }
+  d.body.prepend(t); f.contentWindow.print(); t.remove();
+}
+const link = prova(async u => {
+  if (/^mailto:/i.test(u)) return avviso('Indirizzo email: ' + decodeURIComponent(u.slice(7).split('?')[0])); let h; try { h = new URL(u); } catch { return avviso('Indirizzo non valido.'); }
+  if (await conferma('Aprire questo sito nel browser?', 'Il collegamento porta al sito «' + h.hostname + '». Aprilo solo se lo riconosci.', 'Apri il sito', h.href)) await cmd('apri_link', { url: h.href });
+});
+
+// ---- finestre
+function finestra(titolo, corpo, piede) { const d = $('#dlg'); d.replaceChildren(el('h3', { textContent: titolo }), ...corpo, el('div', { className: 'piede' }, ...piede)); d.oncancel = null; if (!d.open) d.showModal(); return d; }
+const bot = (t, g, c = '') => el('button', { className: 'bot ' + c, textContent: t, onclick: g }), chiudi = () => $('#dlg').close();
+const conferma = (t, x, si, perc) => new Promise(ok => { const fine = v => { chiudi(); ok(v); }; finestra(t, [el('p', { textContent: x }), perc ? el('div', { className: 'perc', textContent: perc }) : null].filter(Boolean), [bot('Annulla', () => fine(false)), bot(si, () => fine(true), 'pri')]).oncancel = () => ok(false); });
+const campo = (t, v, ph = '') => { const i = el('input', { value: v, placeholder: ph, spellcheck: false }); return [el('label', {}, t, i), i]; };
+const aggiungi = prova(async trovato => {
+  const x = trovato || await cmd('scegli_cartella'); if (!x) return; const [l1, nome] = campo('Nome della persona', x.nome), [l2, ind] = campo('Indirizzo email', x.indirizzo), er = el('div', { className: 'err' });
+  finestra('Aggiungi account', [el('p', { textContent: `Ho trovato ${num(x.messaggi)} email (${peso(x.byte)}).` }), el('div', { className: 'perc', textContent: x.percorso }), l1, l2, el('p', { textContent: 'Le email restano dove sono e non vengono modificate.' }), er],
+    [bot('Annulla', chiudi), bot('Aggiungi', async () => { try { const r = await cmd('aggiungi', { percorso: x.percorso, nome: nome.value, indirizzo: ind.value }); chiudi(); S = await cmd('stato'); await cambia(r.id); segui(); } catch (e) { er.textContent = e; } }, 'pri')]); nome.select();
+});
+function modifica(a) {
+  const [l1, nome] = campo('Nome della persona', a.nome), [l2, ind] = campo('Indirizzo email', a.indirizzo), er = el('div', { className: 'err' });
+  finestra('Modifica account', [l1, l2, el('div', { className: 'perc', textContent: a.percorso }), er], [
+    bot('Togli dall’elenco', async () => { if (await conferma(`Togliere ${a.nome} dall’elenco?`, 'Le email restano sul disco: puoi aggiungere di nuovo l’account quando vuoi.', 'Togli dall’elenco')) await prova(async () => { await cmd('togli', { id: a.id }); if (id === a.id) { id = null; cartelle = []; tot = 0; } await avvio(); })(); }, 'sx'),
+    bot('Cerca email nuove', prova(async () => { await cmd('aggiorna_indice', { id: a.id }); chiudi(); segui(); })),
+    bot('Salva', async () => { try { await cmd('rinomina', { id: a.id, nome: nome.value, indirizzo: ind.value }); chiudi(); S = await cmd('stato'); testata(); } catch (e) { er.textContent = e; } }, 'pri')]);
+}
+$('#nuovo').onclick = () => aggiungi();
+T?.event.listen('tauri://drag-enter', () => { if (!$('#dlg').open) $('#trascina').hidden = false; }); T?.event.listen('tauri://drag-leave', () => { $('#trascina').hidden = true; });
+const lasciata = prova(async p => { $('#trascina').hidden = true; if ($('#dlg').open) return; if (p.length !== 1) throw 'Trascina una cartella alla volta.'; await aggiungi(await cmd('esamina', { percorso: p[0] })); }); T?.event.listen('tauri://drag-drop', e => lasciata(e.payload.paths));
+$('#copia').onclick = prova(async () => {
+  S = await cmd('stato'); let dest = S.copia_dest; const p = el('div', { className: 'perc' }), er = el('div', { className: 'err' }), ok = bot('Avvia la copia', async () => { try { await cmd('copia', { percorso: dest }); chiudi(); segui(); } catch (e) { er.textContent = e; } }, 'pri'); const agg = () => { p.textContent = dest || 'Nessuna cartella scelta'; ok.disabled = !dest; }; agg();
+  finestra('Copia di sicurezza', [el('p', { textContent: S.account.length === 1 ? 'Copia tutte le email dell’account archiviato e poi controlla ogni file.' : `Copia tutte le email dei ${S.account.length} account archiviati e poi controlla ogni file.` }), p, el('p', { textContent: 'Scegli una cartella che possano aprire solo le persone autorizzate: le email contengono dati personali.' }), S.copia_quando ? el('p', { textContent: `Ultima copia: ${S.copia_quando}, ${S.copia_esito}.` }) : null, er].filter(Boolean),
+    [bot('Scegli la cartella…', prova(async () => { const r = await cmd('scegli_copia'); if (r) { dest = r.percorso; er.textContent = ''; agg(); } })), bot('Annulla', chiudi), ok]);
+});
+
+// ---- lavori lunghi
+let segue = false;
+async function segui() {
+  if (segue) return; segue = true; let ult = 0;
+  for (;;) {
+    let l; try { l = await cmd('lavoro'); } catch { break; } const b = $('#barra');
+    if (!l.attivo) { b.hidden = true; if (l.numero > lavVisto) { lavVisto = l.numero; const nostro = l.account === id; S = await cmd('stato'); testata(); if (l.tipo === 'indice' && nostro && !aperta && $('#righe').scrollTop < 10) await caricaCartelle(false); else if (l.tipo === 'indice' && nostro) { const r = await cmd('cartelle', { id }).catch(() => null); if (r) { cartelle = cartelle.map(c => ({ ...c, messaggi: r.cartelle.find(x => x.cartella === c.cartella)?.messaggi ?? c.messaggi })); disegnaCartelle(); } } if (l.esito || l.errore) { const a = l.tipo === 'indice' && S.account.find(x => x.id === l.account); avviso((a ? a.nome + ': ' : '') + (l.esito || l.errore), 9000); } } break; }
+    b.hidden = false; b.querySelector('.riempi').style.width = (l.totale ? Math.min(100, l.fatti / l.totale * 100) : 0) + '%'; b.querySelector('span').textContent = (l.tipo === 'copia' ? 'Copia di sicurezza: ' : 'Preparo l’elenco e la ricerca: ') + l.testo + (l.totale ? ` (${Math.floor(l.fatti / l.totale * 100)}%)` : '');
+    if (l.tipo === 'indice' && l.account === id && Date.now() - ult > 4000) { ult = Date.now(); if (!aperta && $('#righe').scrollTop < 10 && !$('#cerca').value) await caricaCartelle(false); }
+    await new Promise(r => setTimeout(r, 500));
+  }
+  segue = false;
+}
+$('#barra button').onclick = prova(() => cmd('ferma'));
+
+// ---- filtri e scorciatoie
+let tC; $('#cerca').oninput = () => { clearTimeout(tC); tC = setTimeout(() => { disegnaCartelle(); carica(); }, 250); }; $('#dove').onchange = () => $('#cerca').value.trim() && carica();
+for (const x of ['#anno', '#ordine', '#conall']) $(x).onchange = () => carica();
+const scorciatoie = e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); $('#cerca').focus(); $('#cerca').select(); } else if (e.ctrlKey && 'rpou'.includes(e.key.toLowerCase()) || e.key === 'F5') e.preventDefault(); };
+document.addEventListener('keydown', e => { scorciatoie(e); if (e.key === 'Escape') chiudiMenu(); }); document.addEventListener('dragover', e => e.preventDefault()); document.addEventListener('drop', e => e.preventDefault());
+document.addEventListener('contextmenu', e => { if (!e.target.closest('input')) e.preventDefault(); });
+
+async function avvio() {
+  S = await cmd('stato'); lavVisto = S.lavoro.attivo ? S.lavoro.numero - 1 : S.lavoro.numero; const c = S.account.find(a => a.id === S.ultimo) || S.account[0]; testata(); svuota(); disegnaCartelle();
+  if (c) { await cambia(c.id); if (!S.lavoro.attivo && c.presente) await cmd('aggiorna_indice', { id: c.id }).catch(() => 0); if (!c.presente) avviso('La cartella di questo archivio non si trova: controlla che il disco sia collegato.', 9000); return segui(); }
+  $('#righe').replaceChildren(); $('#titolo').textContent = $('#quante').textContent = ''; const t = await cmd('cerca_archivi').catch(() => []);
+  $('#email').replaceChildren(el('div', { className: 'vuoto' }, el('h1', { textContent: 'Archivio Email' }), el('p', { textContent: 'Qui leggi le email delle caselle archiviate. Il programma le legge soltanto: non può cancellarle, modificarle o spedirle.' }), el('p', { textContent: 'Per caricarne una premi «Aggiungi account» e scegli la cartella salvata, oppure trascinala in questa finestra.' }), ...t.map(x => el('p', {}, el('button', { className: 'bot pri', textContent: `Aggiungi ${x.nome} (${num(x.messaggi)} email)`, onclick: () => aggiungi(x) }))), el('p', {}, el('button', { className: 'bot' + (t.length ? '' : ' pri'), textContent: 'Aggiungi account', onclick: () => aggiungi() }))));
+}
+prova(avvio)().then(() => T?.core.invoke('pronto', { versione: VERSIONE })); T?.event.listen('aggiornato', e => avviso(`Programma aggiornato alla versione ${e.payload}: parte alla prossima apertura.`, 8000));

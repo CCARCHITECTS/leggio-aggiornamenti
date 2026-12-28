@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Archivio Email</title><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header>
+  <button id="account" class="account" aria-haspopup="menu" aria-expanded="false"></button>
+  <div class="cerca"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+    <input id="cerca" type="search" placeholder="Cerca in tutte le email" autocomplete="off" spellcheck="false" aria-label="Cerca">
+    <select id="dove" aria-label="Dove cercare"><option value="">Ovunque</option><option value="persone">Persone</option><option value="oggetto">Oggetto</option><option value="allegati">Nome allegato</option></select></div>
+  <button id="nuovo" class="bot">Aggiungi account</button>
+  <button id="copia" class="bot">Copia di sicurezza</button>
+</header>
+<div id="barra" hidden><div class="riempi"></div><span></span><button class="link">Ferma</button></div>
+<main>
+  <nav id="cartelle" aria-label="Cartelle"></nav>
+  <section id="lista">
+    <div class="filtri"><strong id="titolo"></strong><span id="quante"></span>
+      <div class="riga"><select id="anno" aria-label="Anno"></select><select id="ordine" aria-label="Ordine"><option value="">Più recenti</option><option value="vecchie">Più vecchie</option><option value="persona">Mittente</option><option value="oggetto">Oggetto</option><option value="grandi">Più pesanti</option></select>
+      <label><input type="checkbox" id="conall"> Con allegati</label></div></div>
+    <div id="righe" tabindex="0" role="listbox" aria-label="Email"></div>
+  </section>
+  <article id="email"></article>
+</main>
+<div id="menu" class="menu" role="menu" hidden></div><dialog id="dlg"></dialog><div id="avviso" role="status" hidden></div><div id="stato"></div><div id="trascina" hidden>Lascia qui la cartella con le email salvate</div>
+<script src="app.js"></script></body></html>

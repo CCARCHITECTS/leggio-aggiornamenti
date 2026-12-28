@@ -1,0 +1,10 @@
+{
+ "app": "archivio-email",
+ "versione": "1.0.0",
+ "motore": 1,
+ "file": {
+  "app.js": "1e788ea61fa1cd2bd37db876dad252307d9c265efe08196ed0d593c070177757",
+  "index.html": "94b81674fac621b41ac9148c2e4383fdc0797946a027e7db7348a11612da9efe",
+  "stile.css": "6577772a7a88cb260ec0633e30be7eaf53504eba09e7c290905536d26e8e0cf2"
+ }
+}

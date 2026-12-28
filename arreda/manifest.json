@@ -1,15 +1,15 @@
 {
- "versione": "1.4.110",
+ "versione": "1.4.111",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Angoli tra pareti chiare non più neri di giorno; di nuovo niente alone scuro intorno a lampade e testiere; salvataggio e copia di sicurezza senza fermare il programma; materiali e arredi che non si ricostruiscono a ogni modifica; scheda Materiali che si apre subito",
+ "note": "Negli appartamenti le portefinestre si aprono su un balcone di fantasia con ringhiera, solo nel render (si toglie con opz. balconi); niente fessure di luce nelle pareti dei rilievi; fioriere con la terra e cespugli piccoli più pieni; apertura dei progetti e clic sugli oggetti più rapidi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.110.pacchetto",
-  "sha256": "3ed6da3f30fb010eba4a8404ecc1ce6ffcfe6b01192529c9889a96dda924d75e",
-  "dimensione": 5016674
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.111.pacchetto",
+  "sha256": "cfffc861e9c84eeb1daafb6f639ebf02012ca0f9c310f56ef1ef3a6bf0e3aaff",
+  "dimensione": 5028589
  },
  "file": {
-  "app.js": "6b67f3900e4b2f5f3a45486ddf7c25b31e7f2305305728f586bbf9f6d57199b2",
+  "app.js": "bbf64d6fbf066d87e785a9f5ddb934a635bf30d6c61d0e9ee6dc9781034274e4",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6b67f3900e4b2f5f3a45486ddf7c25b31e7f2305305728f586bbf9f6d57199b2",
-   "dimensione": 12911040
+   "sha256": "bbf64d6fbf066d87e785a9f5ddb934a635bf30d6c61d0e9ee6dc9781034274e4",
+   "dimensione": 12947385
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

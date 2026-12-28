@@ -1,15 +1,15 @@
 {
- "versione": "1.4.114",
+ "versione": "1.4.115",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Porte interne rifatte con coprifili, maniglia e cerniere; la porta scorrevole esterna ora segue la pianta (nei progetti già fatti cambia lato: controllala); frutta con buccia vera e piantina a LED; chiome senza fiocchi da lontano; render finale con meno grana negli appartamenti; sala da pranzo senza finestre non più arancione; rilievi con pezzi di muro mancanti chiusi",
+ "note": "Vista 3D di lavoro più veloce con vetri e tende (una sola passata invece di due); prima apertura dei progetti arredati più rapida; render rapido da dentro casa più svelto con tante luci",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.114.pacchetto",
-  "sha256": "f0fbf3d1315f48b7517475ee55220667bf7fa838658dcb8117a54848d769ce15",
-  "dimensione": 5038906
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.115.pacchetto",
+  "sha256": "7e418912e455676c15b5f2a3770826937c358e7970a784b0421ae44d261d4be6",
+  "dimensione": 5038947
  },
  "file": {
-  "app.js": "70cd50e750fd06f974ea82c38f23273ec07c1eb85904c5801cc0eae847b2fe9f",
+  "app.js": "5b32047f308f9239154c6534c0e564dc522926b3c763f91f32661c38261a3ee8",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "70cd50e750fd06f974ea82c38f23273ec07c1eb85904c5801cc0eae847b2fe9f",
-   "dimensione": 12970969
+   "sha256": "5b32047f308f9239154c6534c0e564dc522926b3c763f91f32661c38261a3ee8",
+   "dimensione": 12975989
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.120",
+ "versione": "1.4.121",
  "motore": 1,
  "data": "2026-12-28",
- "note": "La barra del render finale avanza davvero e Annulla lo ferma; pareti pulite anche senza la pulizia Intel; niente contorno nero attorno alle piante davanti agli specchi; prato in controluce nel render finale non più scuro; asciugamani di spugna; riflessi sulle piastrelle senza bordi a pezzi",
+ "note": "Lampade da scrivania e ad arco illuminano il piano; luci automatiche con faretto sul lavabo, sulla scrivania e sui quadri vicino agli angoli, lampada sopra il tavolo più forte se lunga (nei progetti già fatti: rifai le luci automatiche); davanzali sempre verso la stanza",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.120.pacchetto",
-  "sha256": "ea45719a43bcd7500f78574058b305172748c05e7948bc188f43ca5cd90db0c0",
-  "dimensione": 5045049
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.121.pacchetto",
+  "sha256": "46834918a9277cb377172e68ba041e6adb45ac0e0d6848cbb6acfc001a8e2cf2",
+  "dimensione": 5045156
  },
  "file": {
-  "app.js": "4ee8d56b465fb6c4b132f858c69d16ffc6865b79b5696ceb3877ba480023bb5a",
+  "app.js": "64ebeb5636abeaabb46497ea4319354c5ce4ed2ad910ebcd838bd9059b353777",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4ee8d56b465fb6c4b132f858c69d16ffc6865b79b5696ceb3877ba480023bb5a",
-   "dimensione": 12987019
+   "sha256": "64ebeb5636abeaabb46497ea4319354c5ce4ed2ad910ebcd838bd9059b353777",
+   "dimensione": 12987956
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

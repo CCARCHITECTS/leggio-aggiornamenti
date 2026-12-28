@@ -1,15 +1,15 @@
 {
- "versione": "1.4.109",
+ "versione": "1.4.110",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Appartamenti con più di quattro stanze: ogni stanza prende la sua luce e i suoi riflessi; bordo del prato a fili veri e prato meno cupo; pavimento e bordo piscina a filo; Foto IA a 1280×720 con una scheda video dedicata e formato verticale grande",
+ "note": "Angoli tra pareti chiare non più neri di giorno; di nuovo niente alone scuro intorno a lampade e testiere; salvataggio e copia di sicurezza senza fermare il programma; materiali e arredi che non si ricostruiscono a ogni modifica; scheda Materiali che si apre subito",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.109.pacchetto",
-  "sha256": "9b8d82de02959466a117c92395caef5b39524f0f5c83322e3e8b2df891ffe3c4",
-  "dimensione": 4938527
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.110.pacchetto",
+  "sha256": "3ed6da3f30fb010eba4a8404ecc1ce6ffcfe6b01192529c9889a96dda924d75e",
+  "dimensione": 5016674
  },
  "file": {
-  "app.js": "162284c772898abaf668bf663b7cd700ff6ab0d7369d598bf19f23e3016489f0",
+  "app.js": "6b67f3900e4b2f5f3a45486ddf7c25b31e7f2305305728f586bbf9f6d57199b2",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "162284c772898abaf668bf663b7cd700ff6ab0d7369d598bf19f23e3016489f0",
-   "dimensione": 12611860
+   "sha256": "6b67f3900e4b2f5f3a45486ddf7c25b31e7f2305305728f586bbf9f6d57199b2",
+   "dimensione": 12911040
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

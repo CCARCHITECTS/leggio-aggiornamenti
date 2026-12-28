@@ -1,15 +1,15 @@
 {
- "versione": "1.4.95",
+ "versione": "1.4.96",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Niente più fili d'erba che spuntano nel pavimento lungo i muri; alberi di sfondo con foglie più fini e cime al sole non più pallide",
+ "note": "Render finale più veloce da preparare: il calcolo dei raggi usa tutti i processori e il programma non resta bloccato",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.95.pacchetto",
-  "sha256": "6a7daa7b17dfc1c6919b3fcb24a71c480f1920a9a5379bfd4ea050cd97582483",
-  "dimensione": 4917686
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.96.pacchetto",
+  "sha256": "d1fe6087f7a557166ff87f3b2e1bb152cc107af674185baa1628030cd36f3f41",
+  "dimensione": 4920292
  },
  "file": {
-  "app.js": "bd53db1540c4045aeaaa13df6d6d1404fe892f11aac3144e024a3f8b88495faf",
+  "app.js": "258912d6ff66041daf06f72a01951b2fa3b67fd68f62d996582d391e7a3f0c0d",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "bd53db1540c4045aeaaa13df6d6d1404fe892f11aac3144e024a3f8b88495faf",
-   "dimensione": 12553770
+   "sha256": "258912d6ff66041daf06f72a01951b2fa3b67fd68f62d996582d391e7a3f0c0d",
+   "dimensione": 12562904
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

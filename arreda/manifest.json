@@ -1,15 +1,15 @@
 {
- "versione": "1.4.105",
+ "versione": "1.4.106",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render finale molto più pulito negli interni (bagno senza onde e macchie, faretti di giorno, specchi puliti); letto a castello, asciugamani e cabina armadio rifatti; lini nuovi; complementi automatici anche sulla scrivania; faretti dei quadri in coppie simmetriche",
+ "note": "Rilievi veri: porte e finestre non più murate dai 90 cm in su e più stanze riconosciute; sera dentro casa più luminosa e beige; faretti al centro di corridoi, ingressi e bagni; passando da una vista all'altra il render rapido non ripara gli shader; lino terracotta meno acceso",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.105.pacchetto",
-  "sha256": "89138f6f0bda0588971610132f0abaaba4cf62bf7716064f0bfcbc4934c4727e",
-  "dimensione": 4935498
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.106.pacchetto",
+  "sha256": "97c03450b7721e9ffa449cc39f0d1b9416c6ba1515418e2feb867e65cc1119a7",
+  "dimensione": 4936674
  },
  "file": {
-  "app.js": "116a5ce203be20b3f0f8dedef392fc3e420d2511e74f03cb480c5a8f5cd05865",
+  "app.js": "dd1668aa639d62c808bce6da15860d0481d1e5f7d4bbc8e4758d8364971b5373",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "116a5ce203be20b3f0f8dedef392fc3e420d2511e74f03cb480c5a8f5cd05865",
-   "dimensione": 12599681
+   "sha256": "dd1668aa639d62c808bce6da15860d0481d1e5f7d4bbc8e4758d8364971b5373",
+   "dimensione": 12604429
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

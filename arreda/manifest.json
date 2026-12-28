@@ -1,15 +1,15 @@
 {
- "versione": "1.4.93",
+ "versione": "1.4.94",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Libri veri con titoli nella libreria; fiamme trasparenti nel render finale; chiome al sole non più giallo pallido; prato senza chiazze chiare, anche nel panorama",
+ "note": "Luce accanto alle vetrate che sfuma senza tagli netti; pareti bianche non più bruciate da vicino; video dentro casa circa tre volte più veloci; tour più rapido dal secondo panorama",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.93.pacchetto",
-  "sha256": "4ece59cc44556aefc4a3c3c2598ab362bc7cb71bf6962b621d5a46f4a4b249b2",
-  "dimensione": 4916745
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.94.pacchetto",
+  "sha256": "3afddf55e31c63eb4a5ae70038cc144ae6f18c51f0139f0c6d0bc2a1d600ed50",
+  "dimensione": 4917377
  },
  "file": {
-  "app.js": "1485d4c3206b5625acb9f6bffe7dbcee0e5f14b0a27f568400a4dcfb057d31a7",
+  "app.js": "73fb6d0fd024e1cd9657f5e54996ffbc04eec955ca1f872a9b250280cb70515b",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "1485d4c3206b5625acb9f6bffe7dbcee0e5f14b0a27f568400a4dcfb057d31a7",
-   "dimensione": 12551786
+   "sha256": "73fb6d0fd024e1cd9657f5e54996ffbc04eec955ca1f872a9b250280cb70515b",
+   "dimensione": 12553245
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

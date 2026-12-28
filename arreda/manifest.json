@@ -1,15 +1,15 @@
 {
- "versione": "1.4.106",
+ "versione": "1.4.107",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Rilievi veri: porte e finestre non più murate dai 90 cm in su e più stanze riconosciute; sera dentro casa più luminosa e beige; faretti al centro di corridoi, ingressi e bagni; passando da una vista all'altra il render rapido non ripara gli shader; lino terracotta meno acceso",
+ "note": "Betulla rifatta e tiglio più fine; niente più alone scuro sul muro intorno a lampade, testiere e sanitari; riflessi di forno e acciaio senza puntini; palazzi di fronte di sera con finestre color ambra; Foto IA senza pozzanghere inventate con la pioggia e con le lampade non bruciate di notte",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.106.pacchetto",
-  "sha256": "97c03450b7721e9ffa449cc39f0d1b9416c6ba1515418e2feb867e65cc1119a7",
-  "dimensione": 4936674
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.107.pacchetto",
+  "sha256": "a8684d6b59216d138eae2ba52d2e4e6f9c29de10beac258f2e47af046fdf1f00",
+  "dimensione": 4937227
  },
  "file": {
-  "app.js": "dd1668aa639d62c808bce6da15860d0481d1e5f7d4bbc8e4758d8364971b5373",
+  "app.js": "1a33ff6671ca3ca65a8e303893438a3d5c41bf7cecbc92312d0670f00f9c450d",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "dd1668aa639d62c808bce6da15860d0481d1e5f7d4bbc8e4758d8364971b5373",
-   "dimensione": 12604429
+   "sha256": "1a33ff6671ca3ca65a8e303893438a3d5c41bf7cecbc92312d0670f00f9c450d",
+   "dimensione": 12605933
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

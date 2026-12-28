@@ -1,15 +1,15 @@
 {
- "versione": "1.4.112",
+ "versione": "1.4.113",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Abat-jour e piantane rifatti che di sera si accendono davvero; vasi di eucalipto, ulivo e rami fioriti con foglie e petali veri; tende senza filetti bianchi; globo di vetro della sospensione e gola della cucina più veri",
+ "note": "Monstera e ficus con foglie vere e terra nei vasi; erbe alte con spighe morbide, festuca più fitta, ulivo verde argentato; il render aspetta davvero foto e modelli lenti a caricarsi; alberi lontani più leggeri nel render rapido",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.112.pacchetto",
-  "sha256": "78db11b2bd62cb6173da0b2e17d97c929d12443f346289a63d96f38c20c5bcc5",
-  "dimensione": 5033145
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.113.pacchetto",
+  "sha256": "7c007f195173f5dd14246cdb7686c1e86f2a8d9f4f9a59d441bcef5274da8e42",
+  "dimensione": 5035352
  },
  "file": {
-  "app.js": "beec107789a7bdb8147fa4831c411387b63a4093ec7bde5e561a094c9ab83628",
+  "app.js": "fc61513dc61825f054839ba9a6da1a1da7d6c86cdfe38fa054dd452e1bed105c",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "beec107789a7bdb8147fa4831c411387b63a4093ec7bde5e561a094c9ab83628",
-   "dimensione": 12956347
+   "sha256": "fc61513dc61825f054839ba9a6da1a1da7d6c86cdfe38fa054dd452e1bed105c",
+   "dimensione": 12963327
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

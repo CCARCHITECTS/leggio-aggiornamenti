@@ -1,15 +1,15 @@
 {
- "versione": "1.4.102",
+ "versione": "1.4.103",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Il fuoco del camino di giorno nel render rapido torna acceso come prima",
+ "note": "Complementi automatici anche in cucina, bagno, ingresso e sulle mensole; riflessi completi nella vista dal vivo; render finale più rapido da preparare; Foto IA più robusta quando la scheda video ha poca memoria",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.102.pacchetto",
-  "sha256": "2beaaceb7c1686440e079cb4dfab8d46ffffc331ca0d1959894a4ac7021f8451",
-  "dimensione": 4925565
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.103.pacchetto",
+  "sha256": "27162fc05dee6ee540986de401622f8374773daafd78486af999eb5c832b8fa5",
+  "dimensione": 4930386
  },
  "file": {
-  "app.js": "86bbcf6515436d86fea1332c3fc69f487b826c63dad803a5c6aea02112ea1053",
+  "app.js": "cb1ca5fb843bea48287670249dd43ae884dbea3ce135b7573aadfffe0530f891",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "86bbcf6515436d86fea1332c3fc69f487b826c63dad803a5c6aea02112ea1053",
-   "dimensione": 12574762
+   "sha256": "cb1ca5fb843bea48287670249dd43ae884dbea3ce135b7573aadfffe0530f891",
+   "dimensione": 12584964
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

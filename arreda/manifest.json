@@ -1,15 +1,15 @@
 {
- "versione": "1.4.122",
+ "versione": "1.4.123",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render finale molto più veloce: ogni passaggio dura dal 35 al 53 % in meno, con la stessa immagine",
+ "note": "Di sera le vetrate viste da dentro riflettono davvero la stanza; stanza non più arancione guardando verso le vetrate; porte bianche non più celesti di giorno; vestiti, scatole e stampe nella libreria e nella cabina armadio; nel render finale alberi di sfondo verdi, abeti e cipressi non più neri",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.122.pacchetto",
-  "sha256": "226770f238d51d88ffd4828b46fd7e00a24052c05fee28846f9414204b49dc6f",
-  "dimensione": 5046229
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.123.pacchetto",
+  "sha256": "9cfe99aafc91eb81b0d118a4f764d65c27aca3a673fd8799033febdf329a1759",
+  "dimensione": 5048581
  },
  "file": {
-  "app.js": "5b8a4009639a5087c29547c7503b5dcb995c213e6f1a51e72005e37d2ff2412c",
+  "app.js": "2c8d9e9d3130a2df96299d36a74ca672e9cc1f9b24ffdc884aa1ad5f8b256707",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "5b8a4009639a5087c29547c7503b5dcb995c213e6f1a51e72005e37d2ff2412c",
-   "dimensione": 12993657
+   "sha256": "2c8d9e9d3130a2df96299d36a74ca672e9cc1f9b24ffdc884aa1ad5f8b256707",
+   "dimensione": 12999782
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

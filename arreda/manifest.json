@@ -1,15 +1,15 @@
 {
- "versione": "1.4.91",
+ "versione": "1.4.92",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Travertino a vena continua, fuoco del camino e del braciere rifatti, cuciture sulle sedute; ortensie con i fiori veri, aiuole con la corteccia; render finale: il giardino visto da dentro casa non è più bruciato; preparazione degli shader su Windows circa due volte più rapida; Foto IA circa 30 % più veloce e senza la terrazza trasformata in acqua",
+ "note": "Verdi più naturali in prato, alberi, siepi e bosco; chiome più ariose; agave e piante in vaso rifatte; fili d'erba veri nelle immagini; interni di giorno con la luce che entra dalle finestre; render finale molto più rapido da preparare su Windows; vetri senza macchie nere; Foto IA più fedele negli interni e più luminosa di sera",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.91.pacchetto",
-  "sha256": "3432a7fc6901ef761e28e5bd616c39e4ae8f35fb1bfe5e279e287d5b38604105",
-  "dimensione": 4876920
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.92.pacchetto",
+  "sha256": "1c77fef206b26de3dc016040c64a9864794a63096fc00dadf9c6cab5c6615106",
+  "dimensione": 4915588
  },
  "file": {
-  "app.js": "9454cad12d51dff0b39f48c552b0c3f26064bc5d6a7ecaa6639e4ea54c359eda",
+  "app.js": "d47d9c0e5f589c9767b6f8ec21e77154cdbfc6d57e9c6746a6db470eda33f829",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "9454cad12d51dff0b39f48c552b0c3f26064bc5d6a7ecaa6639e4ea54c359eda",
-   "dimensione": 12414714
+   "sha256": "d47d9c0e5f589c9767b6f8ec21e77154cdbfc6d57e9c6746a6db470eda33f829",
+   "dimensione": 12550882
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

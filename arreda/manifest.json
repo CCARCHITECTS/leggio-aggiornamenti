@@ -1,15 +1,15 @@
 {
- "versione": "1.4.111",
+ "versione": "1.4.112",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Negli appartamenti le portefinestre si aprono su un balcone di fantasia con ringhiera, solo nel render (si toglie con opz. balconi); niente fessure di luce nelle pareti dei rilievi; fioriere con la terra e cespugli piccoli più pieni; apertura dei progetti e clic sugli oggetti più rapidi",
+ "note": "Abat-jour e piantane rifatti che di sera si accendono davvero; vasi di eucalipto, ulivo e rami fioriti con foglie e petali veri; tende senza filetti bianchi; globo di vetro della sospensione e gola della cucina più veri",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.111.pacchetto",
-  "sha256": "cfffc861e9c84eeb1daafb6f639ebf02012ca0f9c310f56ef1ef3a6bf0e3aaff",
-  "dimensione": 5028589
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.112.pacchetto",
+  "sha256": "78db11b2bd62cb6173da0b2e17d97c929d12443f346289a63d96f38c20c5bcc5",
+  "dimensione": 5033145
  },
  "file": {
-  "app.js": "bbf64d6fbf066d87e785a9f5ddb934a635bf30d6c61d0e9ee6dc9781034274e4",
+  "app.js": "beec107789a7bdb8147fa4831c411387b63a4093ec7bde5e561a094c9ab83628",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "bbf64d6fbf066d87e785a9f5ddb934a635bf30d6c61d0e9ee6dc9781034274e4",
-   "dimensione": 12947385
+   "sha256": "beec107789a7bdb8147fa4831c411387b63a4093ec7bde5e561a094c9ab83628",
+   "dimensione": 12956347
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

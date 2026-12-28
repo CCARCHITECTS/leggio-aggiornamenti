@@ -1,25 +1,25 @@
 {
- "versione": "1.4.90",
+ "versione": "1.4.91",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Correzione importante per Windows: oggetti che sparivano o uscivano neri nel render rapido (troppe trame per materiale), e preparazione degli shader molto più rapida; rimesse tutte le novità della 1.4.88 che la 1.4.89 aveva perso; stanze di sera con la luce di rimbalzo; abete, cipresso, betulla e tiglio più veri; cucina con schienali e oggetti; render rapido da fuori più veloce",
+ "note": "Travertino a vena continua, fuoco del camino e del braciere rifatti, cuciture sulle sedute; ortensie con i fiori veri, aiuole con la corteccia; render finale: il giardino visto da dentro casa non è più bruciato; preparazione degli shader su Windows circa due volte più rapida; Foto IA circa 30 % più veloce e senza la terrazza trasformata in acqua",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.90.pacchetto",
-  "sha256": "6eb6e87d89c51f29b4ff251ad874402f35ac7ac07a468eccd386daff00ed8bce",
-  "dimensione": 4873806
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.91.pacchetto",
+  "sha256": "3432a7fc6901ef761e28e5bd616c39e4ae8f35fb1bfe5e279e287d5b38604105",
+  "dimensione": 4876920
  },
  "file": {
-  "app.js": "f08d09864229fa773bf57c6a8be6cbada5ac38b3df9e4e9aad2330ceedb4b476",
+  "app.js": "9454cad12d51dff0b39f48c552b0c3f26064bc5d6a7ecaa6639e4ea54c359eda",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
-  "LICENZE-TERZE-PARTI.txt": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
+  "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
   "app.js.LEGAL.txt": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd"
  },
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "f08d09864229fa773bf57c6a8be6cbada5ac38b3df9e4e9aad2330ceedb4b476",
-   "dimensione": 12405316
+   "sha256": "9454cad12d51dff0b39f48c552b0c3f26064bc5d6a7ecaa6639e4ea54c359eda",
+   "dimensione": 12414714
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
@@ -40,8 +40,8 @@
    "risorsa": "risorse/401f95450d584a8ccacfa7f59572c520e92c87cac3c5842479a7af2a9ecb7569.wasm"
   },
   "LICENZE-TERZE-PARTI.txt": {
-   "sha256": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
-   "dimensione": 21106
+   "sha256": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
+   "dimensione": 22385
   },
   "app.js.LEGAL.txt": {
    "sha256": "e769ffdbb1fa70d8a3d7b88c0393b59fdcf43b226fca29c727c04bcd858b7dcd",
@@ -1446,6 +1446,11 @@
    "sha256": "0e72ed46b5316cb5fb67fc81ff85b024a09146fd89ef3811a8d2299647ada118",
    "dimensione": 1397783,
    "risorsa": "risorse/0e72ed46b5316cb5fb67fc81ff85b024a09146fd89ef3811a8d2299647ada118.hdr"
+  },
+  "ia/taef2.bin": {
+   "sha256": "8e476d0ff02fc3f8147bc713c410295b346760e1f8febf3e9f459a40d78c6ad2",
+   "dimensione": 5370926,
+   "risorsa": "risorse/8e476d0ff02fc3f8147bc713c410295b346760e1f8febf3e9f459a40d78c6ad2.bin"
   }
  }
 }

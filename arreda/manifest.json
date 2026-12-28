@@ -1,15 +1,15 @@
 {
- "versione": "1.4.124",
+ "versione": "1.4.125",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render finale di giorno dentro casa senza dominante azzurra: pavimenti e mobili con il loro colore vero; rami degli alberi non più schiacciati",
+ "note": "Panca ai piedi del letto, pianta alta in camera e quadri più grandi nei complementi automatici; pareti bianche non più verdine di giorno; parete a doghe con fondo opaco e senza puntini; vasche con riflessi netti; ombre all'aperto meno azzurre; tiglio, pioppo, betulla e abeti di sfondo più veri, rami curvi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.124.pacchetto",
-  "sha256": "737644be38be9a273c73a49ae16c2d0fec0e99ee05736491707f7dbf6a6c8223",
-  "dimensione": 5049555
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.125.pacchetto",
+  "sha256": "c842f434f6357d2e5a097c55d04f69ac60e08199d005cce6a7dacc036334706e",
+  "dimensione": 5052613
  },
  "file": {
-  "app.js": "70cf81157508a358cdb01ec834e3c0dc81bb457c82e160f61f0ec8b400fdacdc",
+  "app.js": "0cfcc2c15facbc291270635f5ec00e3e862bc7f18d8ea13da23ebeb57171e22e",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "70cf81157508a358cdb01ec834e3c0dc81bb457c82e160f61f0ec8b400fdacdc",
-   "dimensione": 13001408
+   "sha256": "0cfcc2c15facbc291270635f5ec00e3e862bc7f18d8ea13da23ebeb57171e22e",
+   "dimensione": 13007022
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

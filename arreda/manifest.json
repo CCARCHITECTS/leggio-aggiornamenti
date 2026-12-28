@@ -1,15 +1,15 @@
 {
- "versione": "1.4.99",
+ "versione": "1.4.100",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Tende che sfiorano terra con una caduta morbida; fiamme di camino e braciere senza contorno bianco nel render finale",
+ "note": "Accanto a un bagno o corridoio ribassato la stanza tiene la sua altezza e non compare più una finta trave; paralumi accesi con volume; pareti dipinte meno ruvide da vicino",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.99.pacchetto",
-  "sha256": "5a165f830096fed5e1a21e015d5edf57e37953d96c2849383cab02c53743448b",
-  "dimensione": 4920372
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.100.pacchetto",
+  "sha256": "57a960b471ff86fccd9162a4487aa615fd0495b6d941db3843df1f9feb2f7c03",
+  "dimensione": 4922079
  },
  "file": {
-  "app.js": "94b69f6468a8523e15a44af62987e03fe30d31fa84e91a84d629d1fe8a2178d4",
+  "app.js": "628a8df77ddafe3afaf188b64dc51ed53458da76c1cec4a5db1a9e2db79a0c09",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "94b69f6468a8523e15a44af62987e03fe30d31fa84e91a84d629d1fe8a2178d4",
-   "dimensione": 12563678
+   "sha256": "628a8df77ddafe3afaf188b64dc51ed53458da76c1cec4a5db1a9e2db79a0c09",
+   "dimensione": 12566219
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

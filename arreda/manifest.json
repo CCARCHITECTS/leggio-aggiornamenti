@@ -1,15 +1,15 @@
 {
- "versione": "1.4.100",
+ "versione": "1.4.101",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Accanto a un bagno o corridoio ribassato la stanza tiene la sua altezza e non compare più una finta trave; paralumi accesi con volume; pareti dipinte meno ruvide da vicino",
+ "note": "Negli appartamenti dalle finestre si vedono i palazzi di fronte, di sera con le finestre accese (si toglie con In lontananza, Niente); tende anche davanti alle finestre in nicchia; abeti e cipressi con rametti più fini; tronco delle palme rifatto",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.100.pacchetto",
-  "sha256": "57a960b471ff86fccd9162a4487aa615fd0495b6d941db3843df1f9feb2f7c03",
-  "dimensione": 4922079
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.101.pacchetto",
+  "sha256": "7210acf681eac987e07b7738c7a1ec4835fc934c8dee7028d306b6fffd548bd7",
+  "dimensione": 4925543
  },
  "file": {
-  "app.js": "628a8df77ddafe3afaf188b64dc51ed53458da76c1cec4a5db1a9e2db79a0c09",
+  "app.js": "e43ef4c9c7bc5f19ab5afb05a4bb78db985852c4f91b2dd1c172e669033c8d5f",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "628a8df77ddafe3afaf188b64dc51ed53458da76c1cec4a5db1a9e2db79a0c09",
-   "dimensione": 12566219
+   "sha256": "e43ef4c9c7bc5f19ab5afb05a4bb78db985852c4f91b2dd1c172e669033c8d5f",
+   "dimensione": 12574730
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.115",
+ "versione": "1.4.116",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Vista 3D di lavoro più veloce con vetri e tende (una sola passata invece di due); prima apertura dei progetti arredati più rapida; render rapido da dentro casa più svelto con tante luci",
+ "note": "Prato di un verde più naturale e ombre sull'erba non più turchesi; petali veri, coperte arrotolate e velluto con il pelo; niente righe bianche al piede dei muri nei rilievi; niente alone arancione attorno agli oggetti sui tavoli; vista di lavoro più veloce anche con la piscina",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.115.pacchetto",
-  "sha256": "7e418912e455676c15b5f2a3770826937c358e7970a784b0421ae44d261d4be6",
-  "dimensione": 5038947
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.116.pacchetto",
+  "sha256": "754e67b7ac873736bd8545a13b230ff953fc02b5fc820afaaf758d28c6c1ed00",
+  "dimensione": 5041002
  },
  "file": {
-  "app.js": "5b32047f308f9239154c6534c0e564dc522926b3c763f91f32661c38261a3ee8",
+  "app.js": "11f884c3e6a32a0a184bace8299cf9bcaea19191f61d551e6ab603ca27859f63",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "5b32047f308f9239154c6534c0e564dc522926b3c763f91f32661c38261a3ee8",
-   "dimensione": 12975989
+   "sha256": "11f884c3e6a32a0a184bace8299cf9bcaea19191f61d551e6ab603ca27859f63",
+   "dimensione": 12979747
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

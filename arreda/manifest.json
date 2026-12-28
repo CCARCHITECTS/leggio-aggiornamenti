@@ -1,15 +1,15 @@
 {
- "versione": "1.4.87",
+ "versione": "1.4.88",
  "motore": 1,
- "data": "2026-12-27",
- "note": "Render rapido ancora più veloce dentro casa; ombre degli alberi più rapide; pareti a calce e microcemento; piumone con l'angolo tondo; Foto IA più veloce, con la scelta della qualità e la misura 1920×1088",
+ "data": "2026-12-28",
+ "note": "Ulivo rifatto; pioppo e cipresso più veri; lavanda viola anche da lontano; erba vera fino a 60 m; nuovi arredi da giardino (letto con baldacchino, teak, corda); rubinetti e sanitari più veri; luci di sera dentro casa più pulite; render finale con gli alberi dietro i vetri e metà dei passaggi con la pulizia Intel; Foto IA senza finestre inventate e con le foto di tutte le viste",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.87.pacchetto",
-  "sha256": "81989b716479083fc2765180a9e8b5ef1f9f482c3b725397020be60fbbec2af3",
-  "dimensione": 4857600
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.88.pacchetto",
+  "sha256": "5c40c440c08966c15eee011b73b7615c332500165266edfee010ad1675b91e9a",
+  "dimensione": 4864912
  },
  "file": {
-  "app.js": "eebd7c11eaa878824d526d5f5decb4a54524c2fcef48b23f90fbab529fb88586",
+  "app.js": "f09d31341c5161f237c286587428c7ca96d8995a58a2bbf15260313cdce223ce",
   "app.css": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "2b5965e15823f84be5dc45666b43411a9ba935cda66ca30b1ad00d0523900f56",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "eebd7c11eaa878824d526d5f5decb4a54524c2fcef48b23f90fbab529fb88586",
-   "dimensione": 12363728
+   "sha256": "f09d31341c5161f237c286587428c7ca96d8995a58a2bbf15260313cdce223ce",
+   "dimensione": 12381216
   },
   "app.css": {
    "sha256": "57c13ad4d8b7d23874e587e16ea9388ff7a4be3a013e7ffe33f896cbe7ba4134",

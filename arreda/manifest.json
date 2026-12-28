@@ -1,15 +1,15 @@
 {
- "versione": "1.4.108",
+ "versione": "1.4.109",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render rapido che si prepara mentre scegli le impostazioni dell'immagine; vista realistica più svelta dopo aver spostato un mobile; legni e tessuti dentro casa non riflettono più il cielo; finestre dei rilievi senza misure ora messe e segnalate da controllare; alberi e siepi in ombra non più quasi neri; Foto IA con mobili e muri lisci",
+ "note": "Appartamenti con più di quattro stanze: ogni stanza prende la sua luce e i suoi riflessi; bordo del prato a fili veri e prato meno cupo; pavimento e bordo piscina a filo; Foto IA a 1280×720 con una scheda video dedicata e formato verticale grande",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.108.pacchetto",
-  "sha256": "bd1544a852f3f20c2503f214438b07156382950cc2887f11233241b3457257c0",
-  "dimensione": 4938322
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.109.pacchetto",
+  "sha256": "9b8d82de02959466a117c92395caef5b39524f0f5c83322e3e8b2df891ffe3c4",
+  "dimensione": 4938527
  },
  "file": {
-  "app.js": "4fad52c0575c1b8695fffd14a04b5be23364b72a4f2680691d4d6b50f6e8a3e7",
+  "app.js": "162284c772898abaf668bf663b7cd700ff6ab0d7369d598bf19f23e3016489f0",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4fad52c0575c1b8695fffd14a04b5be23364b72a4f2680691d4d6b50f6e8a3e7",
-   "dimensione": 12611471
+   "sha256": "162284c772898abaf668bf663b7cd700ff6ab0d7369d598bf19f23e3016489f0",
+   "dimensione": 12611860
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

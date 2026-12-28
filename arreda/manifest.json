@@ -1,15 +1,15 @@
 {
- "versione": "1.4.127",
+ "versione": "1.4.128",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Render rapido protetto dalle foto nere con riflessi molto forti; camera di sera nel render finale con luce delle abat-jour morbida, senza righe nere e senza blu elettrico; portatile rifatto, coperte di lana anche sulla panca; tavoli in marmo e stufa in maiolica con il colore giusto",
+ "note": "Di sera nel render finale le ombre profonde si aprono un po' (si vede il legno dell'isola); siepi in ombra verdi nel render finale; vestiti nella cabina armadio con pieghe vere; monstera con foglie tutte diverse; paletti luminosi intorno alla piscina con «Luci del giardino»; niente faretti sopra il soffione della doccia",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.127.pacchetto",
-  "sha256": "47135cf217f5586da89a14494e7af7dc0a64bce03112f8126faed08c4403fd73",
-  "dimensione": 5058157
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.128.pacchetto",
+  "sha256": "a4599b48374b450023a14174153672adbcc6a796590de8b00fc7995caac27c29",
+  "dimensione": 5058709
  },
  "file": {
-  "app.js": "549785aa40cddc24fb74c21c9353bcbd8f3a1c2314ea6c55367d3036b6a04323",
+  "app.js": "e966378bd351cfb3e5441a8b0f774ef4b2ac33d7920ecebfc4b4c6146deaf7c9",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "549785aa40cddc24fb74c21c9353bcbd8f3a1c2314ea6c55367d3036b6a04323",
-   "dimensione": 13022414
+   "sha256": "e966378bd351cfb3e5441a8b0f774ef4b2ac33d7920ecebfc4b4c6146deaf7c9",
+   "dimensione": 13024293
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

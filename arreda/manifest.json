@@ -1,15 +1,15 @@
 {
- "versione": "1.4.119",
+ "versione": "1.4.120",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Finestre e portefinestre rifatte: profili, guarnizione sul vetro, cerniere e maniglia vera anche a un'anta; oltre 240 cm diventano scorrevoli con maniglione",
+ "note": "La barra del render finale avanza davvero e Annulla lo ferma; pareti pulite anche senza la pulizia Intel; niente contorno nero attorno alle piante davanti agli specchi; prato in controluce nel render finale non più scuro; asciugamani di spugna; riflessi sulle piastrelle senza bordi a pezzi",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.119.pacchetto",
-  "sha256": "51f2f2982130f918d52c56b7c016dc77e8fe493897279b720774f7d8625bb6be",
-  "dimensione": 5041129
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.120.pacchetto",
+  "sha256": "ea45719a43bcd7500f78574058b305172748c05e7948bc188f43ca5cd90db0c0",
+  "dimensione": 5045049
  },
  "file": {
-  "app.js": "0e9cbbdabbc48cbdcd943b0608d7c9003ecc59bdd10adcf98c7c005cb4150afe",
+  "app.js": "4ee8d56b465fb6c4b132f858c69d16ffc6865b79b5696ceb3877ba480023bb5a",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "0e9cbbdabbc48cbdcd943b0608d7c9003ecc59bdd10adcf98c7c005cb4150afe",
-   "dimensione": 12981459
+   "sha256": "4ee8d56b465fb6c4b132f858c69d16ffc6865b79b5696ceb3877ba480023bb5a",
+   "dimensione": 12987019
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

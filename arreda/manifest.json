@@ -1,15 +1,15 @@
 {
- "versione": "1.4.121",
+ "versione": "1.4.122",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Lampade da scrivania e ad arco illuminano il piano; luci automatiche con faretto sul lavabo, sulla scrivania e sui quadri vicino agli angoli, lampada sopra il tavolo più forte se lunga (nei progetti già fatti: rifai le luci automatiche); davanzali sempre verso la stanza",
+ "note": "Render finale molto più veloce: ogni passaggio dura dal 35 al 53 % in meno, con la stessa immagine",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.121.pacchetto",
-  "sha256": "46834918a9277cb377172e68ba041e6adb45ac0e0d6848cbb6acfc001a8e2cf2",
-  "dimensione": 5045156
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.122.pacchetto",
+  "sha256": "226770f238d51d88ffd4828b46fd7e00a24052c05fee28846f9414204b49dc6f",
+  "dimensione": 5046229
  },
  "file": {
-  "app.js": "64ebeb5636abeaabb46497ea4319354c5ce4ed2ad910ebcd838bd9059b353777",
+  "app.js": "5b8a4009639a5087c29547c7503b5dcb995c213e6f1a51e72005e37d2ff2412c",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "64ebeb5636abeaabb46497ea4319354c5ce4ed2ad910ebcd838bd9059b353777",
-   "dimensione": 12987956
+   "sha256": "5b8a4009639a5087c29547c7503b5dcb995c213e6f1a51e72005e37d2ff2412c",
+   "dimensione": 12993657
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

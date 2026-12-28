@@ -1,15 +1,15 @@
 {
- "versione": "1.4.101",
+ "versione": "1.4.102",
  "motore": 1,
  "data": "2026-12-28",
- "note": "Negli appartamenti dalle finestre si vedono i palazzi di fronte, di sera con le finestre accese (si toglie con In lontananza, Niente); tende anche davanti alle finestre in nicchia; abeti e cipressi con rametti più fini; tronco delle palme rifatto",
+ "note": "Il fuoco del camino di giorno nel render rapido torna acceso come prima",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.101.pacchetto",
-  "sha256": "7210acf681eac987e07b7738c7a1ec4835fc934c8dee7028d306b6fffd548bd7",
-  "dimensione": 4925543
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.102.pacchetto",
+  "sha256": "2beaaceb7c1686440e079cb4dfab8d46ffffc331ca0d1959894a4ac7021f8451",
+  "dimensione": 4925565
  },
  "file": {
-  "app.js": "e43ef4c9c7bc5f19ab5afb05a4bb78db985852c4f91b2dd1c172e669033c8d5f",
+  "app.js": "86bbcf6515436d86fea1332c3fc69f487b826c63dad803a5c6aea02112ea1053",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "e43ef4c9c7bc5f19ab5afb05a4bb78db985852c4f91b2dd1c172e669033c8d5f",
-   "dimensione": 12574730
+   "sha256": "86bbcf6515436d86fea1332c3fc69f487b826c63dad803a5c6aea02112ea1053",
+   "dimensione": 12574762
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

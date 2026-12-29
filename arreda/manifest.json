@@ -1,15 +1,15 @@
 {
- "versione": "1.4.150",
+ "versione": "1.4.151",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Lanterne con luce vera accanto ai lettini, candele di giorno, divani e piumoni con pieghe, culla, prato più pulito, foschia del finale più giusta",
+ "note": "Divani e cuscini con pieghe vere, prato all'orizzonte più pulito, palme dal verde naturale, piante in casa di notte, tramonto dorato dalle vetrate",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.150.pacchetto",
-  "sha256": "f89215ab0901b1018d89a04bfcfc624b75304ba914c2e0834e1f729f16b3c965",
-  "dimensione": 5089275
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.151.pacchetto",
+  "sha256": "f73e9d6dd548499ca0716e9e9473cbc4a57f835e784f60f3e6806f3dd218b7f0",
+  "dimensione": 5090826
  },
  "file": {
-  "app.js": "864b2b04fdb649bbca99a22e3b99e3906d895e69a8e4bd325ca1f2ccba755b31",
+  "app.js": "4128f111e8dbb73374fa33ea625fc8b172c74139053affbaf4ebba86b70575dd",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "864b2b04fdb649bbca99a22e3b99e3906d895e69a8e4bd325ca1f2ccba755b31",
-   "dimensione": 13107969
+   "sha256": "4128f111e8dbb73374fa33ea625fc8b172c74139053affbaf4ebba86b70575dd",
+   "dimensione": 13112142
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

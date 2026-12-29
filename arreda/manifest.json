@@ -1,15 +1,15 @@
 {
- "versione": "1.4.144",
+ "versione": "1.4.145",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Di giorno dentro casa le foto rapide sono più luminose e meno gialle, e il sole in primo piano non rende più grigia la stanza; render finale: cespugli non più quasi neri, lavanda ed erbe in ombra non più azzurre; tappeti di lana con il pelo vero (non più ghiaia), ottone senza graffi in tondo, cordoncino dei cuscini continuo; video di interni partiti da fuori con le finestre giuste",
+ "note": "Rovere dei mobili meno arancione di sera, coperta che aderisce al bracciolo, tappetino da bagno senza frange; macchina dentro lo spessore di un muro: la foto non è più tutta azzurra; render finale di giorno: niente chiazze salmone vicino alle lampade, di sera soffitto non più malva",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.144.pacchetto",
-  "sha256": "93ad3da20cf805e96323cae9e62d14dfdaee902b929f6794fe857c43bfff33ea",
-  "dimensione": 5079802
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.145.pacchetto",
+  "sha256": "8d99325c587e345d7da84813e74a1c3294a6ef360c9faea776a6b3e1cf991c07",
+  "dimensione": 5079812
  },
  "file": {
-  "app.js": "be546b745b6cffd2b8ab03083d5f79caf1a86214c15af9bf7b3c99d68604df61",
+  "app.js": "efafdbcc5e21b0c2550d1b861f65745c63a784a46eae3f4754e2533ea6320b10",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "be546b745b6cffd2b8ab03083d5f79caf1a86214c15af9bf7b3c99d68604df61",
-   "dimensione": 13078015
+   "sha256": "efafdbcc5e21b0c2550d1b861f65745c63a784a46eae3f4754e2533ea6320b10",
+   "dimensione": 13078808
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

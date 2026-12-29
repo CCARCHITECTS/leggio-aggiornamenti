@@ -1,15 +1,15 @@
 {
- "versione": "1.4.149",
+ "versione": "1.4.150",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Olivo in vaso con rametti e foglie vere, piantine della libreria che non attraversano il montante; la «Pianta» del catalogo è un ficus con foglie ovali lucide; chiome a media distanza più fini, abeti e cipressi lontani più pieni; render finale degli esterni al sole: muri, divani e nuvole bianchi davvero",
+ "note": "Lanterne con luce vera accanto ai lettini, candele di giorno, divani e piumoni con pieghe, culla, prato più pulito, foschia del finale più giusta",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.149.pacchetto",
-  "sha256": "7727f2ae7678ceab2799c0519416ae3ae76a392a80e5a8e1744db5dc4a164033",
-  "dimensione": 5087602
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.150.pacchetto",
+  "sha256": "f89215ab0901b1018d89a04bfcfc624b75304ba914c2e0834e1f729f16b3c965",
+  "dimensione": 5089275
  },
  "file": {
-  "app.js": "6d8f17f4284bfc8fd6fcecc9cb35de47d49048192306679b28131d8241e17e9f",
+  "app.js": "864b2b04fdb649bbca99a22e3b99e3906d895e69a8e4bd325ca1f2ccba755b31",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6d8f17f4284bfc8fd6fcecc9cb35de47d49048192306679b28131d8241e17e9f",
-   "dimensione": 13101516
+   "sha256": "864b2b04fdb649bbca99a22e3b99e3906d895e69a8e4bd325ca1f2ccba755b31",
+   "dimensione": 13107969
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

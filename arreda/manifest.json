@@ -1,15 +1,15 @@
 {
- "versione": "1.4.132",
+ "versione": "1.4.133",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Alberi, siepi e cespugli fanno un'ombra morbida sul prato (non sembrano più sospesi); di sera nel render finale quello che si vede fuori dalle vetrate è nitido, non più come dietro un vetro smerigliato",
+ "note": "Lampade ad arco e a cupola rifatte: di sera la luce scende e fa il cerchio sul muro; bagliore più leggero di sera dentro casa nel render finale; guardando un balcone da dentro le pareti non escono più bruciate",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.132.pacchetto",
-  "sha256": "e5cda74f8c85226409b9651e3df38e775d60d016499fb2c326603349844780c6",
-  "dimensione": 5066501
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.133.pacchetto",
+  "sha256": "c3f6332916c82a88673de4df05354b9f542c2d607b0a02112c60099467f19dab",
+  "dimensione": 5067152
  },
  "file": {
-  "app.js": "ac1937e141d959741b0e46336d1b379ced06497b6f03b182f20a0dfab6983dd1",
+  "app.js": "c62596a1ad1b8281bb9534740d42dfe3d2b531f751cbd189dcf25b6fd7bd5ff4",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "ac1937e141d959741b0e46336d1b379ced06497b6f03b182f20a0dfab6983dd1",
-   "dimensione": 13043989
+   "sha256": "c62596a1ad1b8281bb9534740d42dfe3d2b531f751cbd189dcf25b6fd7bd5ff4",
+   "dimensione": 13045849
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

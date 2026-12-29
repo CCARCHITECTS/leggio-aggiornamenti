@@ -1,15 +1,15 @@
 {
- "versione": "1.4.145",
+ "versione": "1.4.146",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Rovere dei mobili meno arancione di sera, coperta che aderisce al bracciolo, tappetino da bagno senza frange; macchina dentro lo spessore di un muro: la foto non è più tutta azzurra; render finale di giorno: niente chiazze salmone vicino alle lampade, di sera soffitto non più malva",
+ "note": "Render finale: la luce salta meno spostando la macchina; candele più vere (accese la sera, spente di giorno) e foglie delle piante in casa non più nere viste da dietro; stanza vista da fuori attraverso la vetrata senza tappeti e divani azzurri; ottone satinato anche di sera; di sera i faretti non fanno più ombre a gradini",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.145.pacchetto",
-  "sha256": "8d99325c587e345d7da84813e74a1c3294a6ef360c9faea776a6b3e1cf991c07",
-  "dimensione": 5079812
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.146.pacchetto",
+  "sha256": "3b16d67eb4b4bf19b697005ae8d9635d034c4e43af9b110ff0e3e53268304958",
+  "dimensione": 5080506
  },
  "file": {
-  "app.js": "efafdbcc5e21b0c2550d1b861f65745c63a784a46eae3f4754e2533ea6320b10",
+  "app.js": "13ea98b96260dcfebdf0cfcbd3d31d664044be8b6daaa5bdacba8a0a1cf3b732",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "efafdbcc5e21b0c2550d1b861f65745c63a784a46eae3f4754e2533ea6320b10",
-   "dimensione": 13078808
+   "sha256": "13ea98b96260dcfebdf0cfcbd3d31d664044be8b6daaa5bdacba8a0a1cf3b732",
+   "dimensione": 13083455
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

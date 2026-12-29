@@ -1,15 +1,15 @@
 {
- "versione": "1.4.139",
+ "versione": "1.4.140",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Render finale, sera dopo la pioggia: terrazzo e pedana con veli d'acqua e zone umide, non più uno specchio unico",
+ "note": "Render rapido di giorno in casa: la luce non cambia più quando aggiungi un mobile chiaro; letto, tappeti al sole e marmo sotto le lampade non sono più bruciati (si vedono pieghe e venature); render finale di sera: la piscina è turchese e accesa",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.139.pacchetto",
-  "sha256": "bc2d7f3f87d0df04266fdc50f0e20ff8210184ff8321b64f390e017792f34933",
-  "dimensione": 5075544
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.140.pacchetto",
+  "sha256": "0cf96dd8c73d64c5fab2b16e77eebd8be99f0689b098b4f345e2bc19650a0fdd",
+  "dimensione": 5076030
  },
  "file": {
-  "app.js": "4cd8da25f8cfadcb7b45c3e49172dfdcfc272c7cba8c537a3d6225bee43188f3",
+  "app.js": "5f65071cd4666a869e248159d624896053cb72e1ac4d92b1eca44056480ddba7",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4cd8da25f8cfadcb7b45c3e49172dfdcfc272c7cba8c537a3d6225bee43188f3",
-   "dimensione": 13070414
+   "sha256": "5f65071cd4666a869e248159d624896053cb72e1ac4d92b1eca44056480ddba7",
+   "dimensione": 13072619
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

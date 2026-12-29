@@ -1,15 +1,15 @@
 {
- "versione": "1.4.137",
+ "versione": "1.4.138",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Al tramonto dentro casa il render finale ha pareti color oro (non più oliva) e il sole non è più giallo limone; di sera il prato con l'erba vera è verde scuro (non più quasi nero o giallastro); con la pioggia niente chiazze bianche in fondo al prato",
+ "note": "Quadri alle pareti come stampe vere (rami, monti, campi di colore, inchiostro), in serie quando sono vicini, e di sera i faretti non li sbiancano; letti: il lenzuolo non buca più la sponda e il materasso non spunta sui fianchi; render finale di sera: alberi e siepi non virano più al giallo oliva",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.137.pacchetto",
-  "sha256": "c3e50cd1fe5a00615925b4df57a27704beb1f5797401608e7bc354d07a52773d",
-  "dimensione": 5072688
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.138.pacchetto",
+  "sha256": "6a0476ac26bc3a11a9ec34e1a967a08be84173d326b511d89cfd0ab008bef6ad",
+  "dimensione": 5075386
  },
  "file": {
-  "app.js": "69d2857512bce7d79657e686e87b2518e2755376b44bb11d35bfdec5fbed9e12",
+  "app.js": "e572dacb9478a14d057258382b9f0fa8c9505ac89fe671fcfef094629a69ce45",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "69d2857512bce7d79657e686e87b2518e2755376b44bb11d35bfdec5fbed9e12",
-   "dimensione": 13062716
+   "sha256": "e572dacb9478a14d057258382b9f0fa8c9505ac89fe671fcfef094629a69ce45",
+   "dimensione": 13069484
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

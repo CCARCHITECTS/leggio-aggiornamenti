@@ -1,15 +1,15 @@
 {
- "versione": "1.4.141",
+ "versione": "1.4.142",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Bagni di sera più chiari e puliti, con la luce radente sulla parete della doccia e dietro i sanitari; alberi d'autunno con tinte che sfumano da foglia a foglia, graminacea rossa non più arancione acceso",
+ "note": "Render rapido: cambiando stile di luce (giorno, sera, tramonto) la foto parte prima, perché non si rifà più la preparazione dei materiali; la vista 3D di lavoro prepara meno",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.141.pacchetto",
-  "sha256": "14133a377ad7f2e8f81cb3fb33851508e03cc76f0f9254c46758436ae220bfe3",
-  "dimensione": 5077014
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.142.pacchetto",
+  "sha256": "8b04a3189d83d52648f2f49fca5d143b3f6d026710f2d027e9d5df05efe189c4",
+  "dimensione": 5078028
  },
  "file": {
-  "app.js": "a66afd0863aee13d0c694ca82ce1b585d549d19e16f9c423e4211deea9a71874",
+  "app.js": "7a5d81a28d0c797f83bf7f521424426efdce41807192fb699518731219149898",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a66afd0863aee13d0c694ca82ce1b585d549d19e16f9c423e4211deea9a71874",
-   "dimensione": 13074262
+   "sha256": "7a5d81a28d0c797f83bf7f521424426efdce41807192fb699518731219149898",
+   "dimensione": 13075957
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

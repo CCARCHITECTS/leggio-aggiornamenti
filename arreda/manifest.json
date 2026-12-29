@@ -1,15 +1,15 @@
 {
- "versione": "1.4.154",
+ "versione": "1.4.155",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Cielo senza alone chiaro attorno agli alberi, piante in vaso all'aperto senza turchese, applique che illuminano il muro, lampade di sera più vere nel render finale",
+ "note": "Cucina senza finestre con pareti bianche invece che verde menta, tronchi degli alberi corretti, tramonto verde oro, soffitti senza strisce, foglie in vaso più vere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.154.pacchetto",
-  "sha256": "0da5a0afe780f951abe1bc1c4b0890616687e163661ce07e8af864e6d459ea14",
-  "dimensione": 5093608
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.155.pacchetto",
+  "sha256": "34d66b10675b6776447f359b669f0f00e995939a9e53bc0b97b47a94acfc8bf4",
+  "dimensione": 5094536
  },
  "file": {
-  "app.js": "4425c7161beba13eb6b54a6c70dec01c614a1596781f0c3c1b8dc27ecf371988",
+  "app.js": "1815b74b0dbec46d0b1d04b4438a3a94c75ad3135f7d941f0633fcf870fd1089",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4425c7161beba13eb6b54a6c70dec01c614a1596781f0c3c1b8dc27ecf371988",
-   "dimensione": 13122887
+   "sha256": "1815b74b0dbec46d0b1d04b4438a3a94c75ad3135f7d941f0633fcf870fd1089",
+   "dimensione": 13127441
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

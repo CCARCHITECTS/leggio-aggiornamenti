@@ -1,15 +1,15 @@
 {
- "versione": "1.4.130",
+ "versione": "1.4.131",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Nuova scelta del sole «L'ora più bella per la stanza»: trova giorno e ora in cui il sole entra dalle finestre della stanza inquadrata (di partenza nei progetti con il sole mai toccato; per tour e video un sole solo per tutte le stanze). Render finale: niente macchie bianche in fondo alle strisce LED",
+ "note": "Con il cielo nuvoloso il prato è verde e non più giallo paglia, e il bosco lontano non è più quasi nero",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.130.pacchetto",
-  "sha256": "3a80643e0be2156f48099f5764423a741ab79a0756e6c114b42b71c23feaf7a5",
-  "dimensione": 5063909
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.131.pacchetto",
+  "sha256": "c4e3b8d43a09bbf160560fd361274a7e9c8bd1c26c108f5273d36ec5a8d7a61a",
+  "dimensione": 5064102
  },
  "file": {
-  "app.js": "6658aed06da9f602bb02df66c405b947857a11ce199439ca26d79f2089d717ef",
+  "app.js": "5d9880014e196cfb7eae89526744c293325636e03cca1205e71b50363674f4d8",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6658aed06da9f602bb02df66c405b947857a11ce199439ca26d79f2089d717ef",
-   "dimensione": 13038928
+   "sha256": "5d9880014e196cfb7eae89526744c293325636e03cca1205e71b50363674f4d8",
+   "dimensione": 13039299
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

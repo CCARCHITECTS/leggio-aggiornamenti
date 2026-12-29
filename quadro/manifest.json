@@ -1,15 +1,15 @@
 {
- "versione": "1.10.0",
+ "versione": "1.10.1",
  "motore": 1,
- "data": "2026-12-22",
- "note": "Tabelle pivot complete come in Excel: Quadro apre, aggiorna e salva quelle fatte con Excel e ne crea di nuove (campi, filtri, gruppi, grafici). Le tabelle di Excel e le loro formule non si rovinano più al salvataggio. I codici fatti di sole cifre, come i CAP, restano testi.",
+ "data": "2026-12-29",
+ "note": "Correzione: un aggiornamento buono non viene più scartato per sbaglio quando si aprono due file insieme.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.10.0.pacchetto",
-  "sha256": "6f1f4b5fd451805787db18674d3e528967ff4e8e0d69735f13f9ff5c5b205b22",
-  "dimensione": 2431100
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/quadro/pacchetti/quadro-1.10.1.pacchetto",
+  "sha256": "33800abd68cd0550faaf8446713275e6db400935054232d173c9693e61b4b729",
+  "dimensione": 2432569
  },
  "file": {
-  "app.js": "98b94beaead2a7995961ab765937fed30b41328a32a8f42896778c06dbf0cc07",
+  "app.js": "59ca3e8790dcc06de46b14d4e08d459d1721ba59c80fc8f3cdbfe7063de9a9c7",
   "app.css": "e8af5af88063fd4526b50f1d774c38c873834ba74ca5c5e00d41f95dfb929e9a",
   "sql-wasm.wasm": "6918fd54c1192011b85af0365a819411285bb5579b9ae6a7308778a1750a2765",
   "app.js.LEGAL.txt": "35100c0ee4fc6cc272432dd5c6a769dedde3a0651fd679a047567a3b45a64d0c",

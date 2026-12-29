@@ -1,15 +1,15 @@
 {
- "versione": "1.4.153",
+ "versione": "1.4.154",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Video più veloci, camino più vero, alberi dello sfondo e ulivo dai colori naturali, villa di sera nel render finale",
+ "note": "Cielo senza alone chiaro attorno agli alberi, piante in vaso all'aperto senza turchese, applique che illuminano il muro, lampade di sera più vere nel render finale",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.153.pacchetto",
-  "sha256": "f81afd99079b6acb40da2481cb9587b28b58cbab757fa2cc6af1910781c9e117",
-  "dimensione": 5094153
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.154.pacchetto",
+  "sha256": "0da5a0afe780f951abe1bc1c4b0890616687e163661ce07e8af864e6d459ea14",
+  "dimensione": 5093608
  },
  "file": {
-  "app.js": "093e602e83a3d1aa6dc134d0fa2501aff12fe9666294efe8e1776b00e1c48c25",
+  "app.js": "4425c7161beba13eb6b54a6c70dec01c614a1596781f0c3c1b8dc27ecf371988",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "093e602e83a3d1aa6dc134d0fa2501aff12fe9666294efe8e1776b00e1c48c25",
-   "dimensione": 13121674
+   "sha256": "4425c7161beba13eb6b54a6c70dec01c614a1596781f0c3c1b8dc27ecf371988",
+   "dimensione": 13122887
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.147",
+ "versione": "1.4.148",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Piante in casa con le foglie lucide non più quasi nere; portatili con due schede video: render finale, panorama e video usano la scheda dedicata; alberi e siepi con verdi più naturali, ginkgo e frassino con più rami e appoggiati a terra; di sera lavanda, erbe e siepi non più sagome nere; piante vicino ai muri non attraversano più la parete; cesta in vimini intrecciata davvero; stampe botaniche tutte diverse; render finale con pareti scure senza file di puntini",
+ "note": "Bagni più vissuti (flaconi nella nicchia, sgabello con asciugamani, un ramo verde); battiscopa chiuso attorno ai pilastri e cornice del soffitto con la gola curva; ficus e monstera con nervature vere e verde meno acceso, ficus con fusto di legno",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.147.pacchetto",
-  "sha256": "efbf4db3d46676d3cd2c9f1fa03e09158e68730b3848f787860915b2fb6ded14",
-  "dimensione": 5084705
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.148.pacchetto",
+  "sha256": "7613419915cb20fd810e30f860978907ce21003e213c82ea31f48c30e258acf4",
+  "dimensione": 5087882
  },
  "file": {
-  "app.js": "127753f7f1ec6f49df63fdee35aa6c96e551ae10075b4f6c45794d76a46de552",
+  "app.js": "60267f8e84d258361071338eb61e1e2aedd7f89334650752df173ac88b287694",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "127753f7f1ec6f49df63fdee35aa6c96e551ae10075b4f6c45794d76a46de552",
-   "dimensione": 13095069
+   "sha256": "60267f8e84d258361071338eb61e1e2aedd7f89334650752df173ac88b287694",
+   "dimensione": 13103270
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

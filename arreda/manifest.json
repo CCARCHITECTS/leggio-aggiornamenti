@@ -1,15 +1,15 @@
 {
- "versione": "1.4.129",
+ "versione": "1.4.130",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Cappa a isola vera (prima sembrava un pensile: nei progetti già fatti cambia aspetto); lampada a sospensione, plafoniera, sgabello alto, lavatrice e asciugatrice rifatti; di sera da fuori nel render finale prato, siepi e alberi non più neri; quadri e vasi sui mobili d'angolo non entrano più nel muro",
+ "note": "Nuova scelta del sole «L'ora più bella per la stanza»: trova giorno e ora in cui il sole entra dalle finestre della stanza inquadrata (di partenza nei progetti con il sole mai toccato; per tour e video un sole solo per tutte le stanze). Render finale: niente macchie bianche in fondo alle strisce LED",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.129.pacchetto",
-  "sha256": "275ca5fd7b93563607bbeafa2ee00c73dd95d846f3d1b5cb9dfcbcdf5ef1cec0",
-  "dimensione": 5060006
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.130.pacchetto",
+  "sha256": "3a80643e0be2156f48099f5764423a741ab79a0756e6c114b42b71c23feaf7a5",
+  "dimensione": 5063909
  },
  "file": {
-  "app.js": "f0c3ba4f83cccca3821ce95d2bbcdf58d01550df3a4ab4d70338e3c389c1d566",
+  "app.js": "6658aed06da9f602bb02df66c405b947857a11ce199439ca26d79f2089d717ef",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "f0c3ba4f83cccca3821ce95d2bbcdf58d01550df3a4ab4d70338e3c389c1d566",
-   "dimensione": 13030189
+   "sha256": "6658aed06da9f602bb02df66c405b947857a11ce199439ca26d79f2089d717ef",
+   "dimensione": 13038928
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

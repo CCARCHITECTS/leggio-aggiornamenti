@@ -1,15 +1,15 @@
 {
- "versione": "1.4.152",
+ "versione": "1.4.153",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Quadri dipinti più veri e tutti diversi, oggetti del catalogo corretti, chiome tonde, sera negli interni senza tinta verde, video più veloci, aggiornamento automatico che non scarta più versioni buone aprendo due file insieme",
+ "note": "Video più veloci, camino più vero, alberi dello sfondo e ulivo dai colori naturali, villa di sera nel render finale",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.152.pacchetto",
-  "sha256": "773478aee39f87232e5875447b4ccde1e7f3449d368c8d64cd1d57abf92b9e05",
-  "dimensione": 5093560
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.153.pacchetto",
+  "sha256": "f81afd99079b6acb40da2481cb9587b28b58cbab757fa2cc6af1910781c9e117",
+  "dimensione": 5094153
  },
  "file": {
-  "app.js": "ee8613d0dda09c36f0a3936e4fd010fd5987838850af049ca89080ffeb279821",
+  "app.js": "093e602e83a3d1aa6dc134d0fa2501aff12fe9666294efe8e1776b00e1c48c25",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "ee8613d0dda09c36f0a3936e4fd010fd5987838850af049ca89080ffeb279821",
-   "dimensione": 13118808
+   "sha256": "093e602e83a3d1aa6dc134d0fa2501aff12fe9666294efe8e1776b00e1c48c25",
+   "dimensione": 13121674
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

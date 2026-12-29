@@ -1,15 +1,15 @@
 {
- "versione": "1.4.151",
+ "versione": "1.4.152",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Divani e cuscini con pieghe vere, prato all'orizzonte più pulito, palme dal verde naturale, piante in casa di notte, tramonto dorato dalle vetrate",
+ "note": "Quadri dipinti più veri e tutti diversi, oggetti del catalogo corretti, chiome tonde, sera negli interni senza tinta verde, video più veloci, aggiornamento automatico che non scarta più versioni buone aprendo due file insieme",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.151.pacchetto",
-  "sha256": "f73e9d6dd548499ca0716e9e9473cbc4a57f835e784f60f3e6806f3dd218b7f0",
-  "dimensione": 5090826
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.152.pacchetto",
+  "sha256": "773478aee39f87232e5875447b4ccde1e7f3449d368c8d64cd1d57abf92b9e05",
+  "dimensione": 5093560
  },
  "file": {
-  "app.js": "4128f111e8dbb73374fa33ea625fc8b172c74139053affbaf4ebba86b70575dd",
+  "app.js": "ee8613d0dda09c36f0a3936e4fd010fd5987838850af049ca89080ffeb279821",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "4128f111e8dbb73374fa33ea625fc8b172c74139053affbaf4ebba86b70575dd",
-   "dimensione": 13112142
+   "sha256": "ee8613d0dda09c36f0a3936e4fd010fd5987838850af049ca89080ffeb279821",
+   "dimensione": 13118808
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.138",
+ "versione": "1.4.139",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Quadri alle pareti come stampe vere (rami, monti, campi di colore, inchiostro), in serie quando sono vicini, e di sera i faretti non li sbiancano; letti: il lenzuolo non buca più la sponda e il materasso non spunta sui fianchi; render finale di sera: alberi e siepi non virano più al giallo oliva",
+ "note": "Render finale, sera dopo la pioggia: terrazzo e pedana con veli d'acqua e zone umide, non più uno specchio unico",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.138.pacchetto",
-  "sha256": "6a0476ac26bc3a11a9ec34e1a967a08be84173d326b511d89cfd0ab008bef6ad",
-  "dimensione": 5075386
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.139.pacchetto",
+  "sha256": "bc2d7f3f87d0df04266fdc50f0e20ff8210184ff8321b64f390e017792f34933",
+  "dimensione": 5075544
  },
  "file": {
-  "app.js": "e572dacb9478a14d057258382b9f0fa8c9505ac89fe671fcfef094629a69ce45",
+  "app.js": "4cd8da25f8cfadcb7b45c3e49172dfdcfc272c7cba8c537a3d6225bee43188f3",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "e572dacb9478a14d057258382b9f0fa8c9505ac89fe671fcfef094629a69ce45",
-   "dimensione": 13069484
+   "sha256": "4cd8da25f8cfadcb7b45c3e49172dfdcfc272c7cba8c537a3d6225bee43188f3",
+   "dimensione": 13070414
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

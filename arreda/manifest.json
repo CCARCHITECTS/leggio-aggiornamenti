@@ -1,15 +1,15 @@
 {
- "versione": "1.4.148",
+ "versione": "1.4.149",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Bagni più vissuti (flaconi nella nicchia, sgabello con asciugamani, un ramo verde); battiscopa chiuso attorno ai pilastri e cornice del soffitto con la gola curva; ficus e monstera con nervature vere e verde meno acceso, ficus con fusto di legno",
+ "note": "Olivo in vaso con rametti e foglie vere, piantine della libreria che non attraversano il montante; la «Pianta» del catalogo è un ficus con foglie ovali lucide; chiome a media distanza più fini, abeti e cipressi lontani più pieni; render finale degli esterni al sole: muri, divani e nuvole bianchi davvero",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.148.pacchetto",
-  "sha256": "7613419915cb20fd810e30f860978907ce21003e213c82ea31f48c30e258acf4",
-  "dimensione": 5087882
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.149.pacchetto",
+  "sha256": "7727f2ae7678ceab2799c0519416ae3ae76a392a80e5a8e1744db5dc4a164033",
+  "dimensione": 5087602
  },
  "file": {
-  "app.js": "60267f8e84d258361071338eb61e1e2aedd7f89334650752df173ac88b287694",
+  "app.js": "6d8f17f4284bfc8fd6fcecc9cb35de47d49048192306679b28131d8241e17e9f",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "60267f8e84d258361071338eb61e1e2aedd7f89334650752df173ac88b287694",
-   "dimensione": 13103270
+   "sha256": "6d8f17f4284bfc8fd6fcecc9cb35de47d49048192306679b28131d8241e17e9f",
+   "dimensione": 13101516
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

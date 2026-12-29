@@ -1,15 +1,15 @@
 {
- "versione": "1.4.128",
+ "versione": "1.4.129",
  "motore": 1,
- "data": "2026-12-28",
- "note": "Di sera nel render finale le ombre profonde si aprono un po' (si vede il legno dell'isola); siepi in ombra verdi nel render finale; vestiti nella cabina armadio con pieghe vere; monstera con foglie tutte diverse; paletti luminosi intorno alla piscina con «Luci del giardino»; niente faretti sopra il soffione della doccia",
+ "data": "2026-12-29",
+ "note": "Cappa a isola vera (prima sembrava un pensile: nei progetti già fatti cambia aspetto); lampada a sospensione, plafoniera, sgabello alto, lavatrice e asciugatrice rifatti; di sera da fuori nel render finale prato, siepi e alberi non più neri; quadri e vasi sui mobili d'angolo non entrano più nel muro",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.128.pacchetto",
-  "sha256": "a4599b48374b450023a14174153672adbcc6a796590de8b00fc7995caac27c29",
-  "dimensione": 5058709
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.129.pacchetto",
+  "sha256": "275ca5fd7b93563607bbeafa2ee00c73dd95d846f3d1b5cb9dfcbcdf5ef1cec0",
+  "dimensione": 5060006
  },
  "file": {
-  "app.js": "e966378bd351cfb3e5441a8b0f774ef4b2ac33d7920ecebfc4b4c6146deaf7c9",
+  "app.js": "f0c3ba4f83cccca3821ce95d2bbcdf58d01550df3a4ab4d70338e3c389c1d566",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "e966378bd351cfb3e5441a8b0f774ef4b2ac33d7920ecebfc4b4c6146deaf7c9",
-   "dimensione": 13024293
+   "sha256": "f0c3ba4f83cccca3821ce95d2bbcdf58d01550df3a4ab4d70338e3c389c1d566",
+   "dimensione": 13030189
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.140",
+ "versione": "1.4.141",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Render rapido di giorno in casa: la luce non cambia più quando aggiungi un mobile chiaro; letto, tappeti al sole e marmo sotto le lampade non sono più bruciati (si vedono pieghe e venature); render finale di sera: la piscina è turchese e accesa",
+ "note": "Bagni di sera più chiari e puliti, con la luce radente sulla parete della doccia e dietro i sanitari; alberi d'autunno con tinte che sfumano da foglia a foglia, graminacea rossa non più arancione acceso",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.140.pacchetto",
-  "sha256": "0cf96dd8c73d64c5fab2b16e77eebd8be99f0689b098b4f345e2bc19650a0fdd",
-  "dimensione": 5076030
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.141.pacchetto",
+  "sha256": "14133a377ad7f2e8f81cb3fb33851508e03cc76f0f9254c46758436ae220bfe3",
+  "dimensione": 5077014
  },
  "file": {
-  "app.js": "5f65071cd4666a869e248159d624896053cb72e1ac4d92b1eca44056480ddba7",
+  "app.js": "a66afd0863aee13d0c694ca82ce1b585d549d19e16f9c423e4211deea9a71874",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "5f65071cd4666a869e248159d624896053cb72e1ac4d92b1eca44056480ddba7",
-   "dimensione": 13072619
+   "sha256": "a66afd0863aee13d0c694ca82ce1b585d549d19e16f9c423e4211deea9a71874",
+   "dimensione": 13074262
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

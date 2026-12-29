@@ -1,15 +1,15 @@
 {
- "versione": "1.4.136",
+ "versione": "1.4.137",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Render finale: si prepara prima (sul PC circa un quarto in meno di attesa); bordi delle finestre senza alone scuro; arredi PlanScape con le stoffe e i legni veri (non più plastica, noce non più nero); con la pioggia i pavimenti di casa restano asciutti, al mattino le stanze in ombra non sono più azzurre, al tramonto il sole sulle pareti è oro e non giallo limone; viste da fuori con tante stanze accese senza errori di ombre",
+ "note": "Al tramonto dentro casa il render finale ha pareti color oro (non più oliva) e il sole non è più giallo limone; di sera il prato con l'erba vera è verde scuro (non più quasi nero o giallastro); con la pioggia niente chiazze bianche in fondo al prato",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.136.pacchetto",
-  "sha256": "13dab301cb4c011608d19fe1de89732cc063e45f1329346a859fb4b9366a0ed3",
-  "dimensione": 5072474
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.137.pacchetto",
+  "sha256": "c3e50cd1fe5a00615925b4df57a27704beb1f5797401608e7bc354d07a52773d",
+  "dimensione": 5072688
  },
  "file": {
-  "app.js": "b32aaa72431e96d4507612008d2168203d4f3523c84735802008decada1677a2",
+  "app.js": "69d2857512bce7d79657e686e87b2518e2755376b44bb11d35bfdec5fbed9e12",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "b32aaa72431e96d4507612008d2168203d4f3523c84735802008decada1677a2",
-   "dimensione": 13061762
+   "sha256": "69d2857512bce7d79657e686e87b2518e2755376b44bb11d35bfdec5fbed9e12",
+   "dimensione": 13062716
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

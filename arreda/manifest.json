@@ -1,15 +1,15 @@
 {
- "versione": "1.4.134",
+ "versione": "1.4.135",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Applique con paralume vero e fascio di luce sul muro, binario con faretti, faretti a incasso che illuminano solo in basso (niente macchie bianche sul soffitto); panca, colonna forno, microonde e piletta della doccia rifatti; aceri, ginkgo e betulle d'autunno con colori più naturali",
+ "note": "Con il cielo nuvoloso le stanze sono trattate come di giorno (prima azzurre e piatte come di sera); di sera in terrazza i divani bianchi non sembrano più di jeans",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.134.pacchetto",
-  "sha256": "81b0c45577e33a5d8aa938826518a6cf8abfac460a6ab34c4e9f7b0945c83b3b",
-  "dimensione": 5067632
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.135.pacchetto",
+  "sha256": "b44e769d789f6579cd4de75fd9006006911c90f3299ac7ef6d8ca9e522fc1baa",
+  "dimensione": 5068199
  },
  "file": {
-  "app.js": "d3d287e036d06e11586ec58e459069a39722628a59bb5b87c5c2455f5057501d",
+  "app.js": "40e4e6095e32bfaf8130e9da90a14dca76e8814ee00e907de500cc339b834329",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "d3d287e036d06e11586ec58e459069a39722628a59bb5b87c5c2455f5057501d",
-   "dimensione": 13050460
+   "sha256": "40e4e6095e32bfaf8130e9da90a14dca76e8814ee00e907de500cc339b834329",
+   "dimensione": 13050395
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

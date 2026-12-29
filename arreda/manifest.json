@@ -1,15 +1,15 @@
 {
- "versione": "1.4.142",
+ "versione": "1.4.143",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Render rapido: cambiando stile di luce (giorno, sera, tramonto) la foto parte prima, perché non si rifà più la preparazione dei materiali; la vista 3D di lavoro prepara meno",
+ "note": "Render finale di sera e di notte dentro casa: muri, soffitti e angoli in ombra non sono più giallo arancio (soprattutto nei bagni)",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.142.pacchetto",
-  "sha256": "8b04a3189d83d52648f2f49fca5d143b3f6d026710f2d027e9d5df05efe189c4",
-  "dimensione": 5078028
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.143.pacchetto",
+  "sha256": "bfdf3788b42343a8c21b882cf8284832430b92186a86ac1f10770a70371341dc",
+  "dimensione": 5078349
  },
  "file": {
-  "app.js": "7a5d81a28d0c797f83bf7f521424426efdce41807192fb699518731219149898",
+  "app.js": "ff6ebb2d125a096ac2cd36a1b76bfcd789ab6e1224c0189e82792ef1139c6b5a",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "7a5d81a28d0c797f83bf7f521424426efdce41807192fb699518731219149898",
-   "dimensione": 13075957
+   "sha256": "ff6ebb2d125a096ac2cd36a1b76bfcd789ab6e1224c0189e82792ef1139c6b5a",
+   "dimensione": 13076515
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.155",
+ "versione": "1.4.156",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Cucina senza finestre con pareti bianche invece che verde menta, tronchi degli alberi corretti, tramonto verde oro, soffitti senza strisce, foglie in vaso più vere",
+ "note": "Soffitti e pareti bianche di giorno nel render finale, prato in ombra al tramonto non più nero",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.155.pacchetto",
-  "sha256": "34d66b10675b6776447f359b669f0f00e995939a9e53bc0b97b47a94acfc8bf4",
-  "dimensione": 5094536
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.156.pacchetto",
+  "sha256": "7bcf8a961c1388cd8a005511aa4cc4b94540fed5d0eed761455f4c215f49db11",
+  "dimensione": 5094472
  },
  "file": {
-  "app.js": "1815b74b0dbec46d0b1d04b4438a3a94c75ad3135f7d941f0633fcf870fd1089",
+  "app.js": "cc413b6b91358f9432565e7e29cbe83b7cf727bf83276c33489f9e5a6a8711bd",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "1815b74b0dbec46d0b1d04b4438a3a94c75ad3135f7d941f0633fcf870fd1089",
-   "dimensione": 13127441
+   "sha256": "cc413b6b91358f9432565e7e29cbe83b7cf727bf83276c33489f9e5a6a8711bd",
+   "dimensione": 13127902
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.135",
+ "versione": "1.4.136",
  "motore": 1,
  "data": "2026-12-29",
- "note": "Con il cielo nuvoloso le stanze sono trattate come di giorno (prima azzurre e piatte come di sera); di sera in terrazza i divani bianchi non sembrano più di jeans",
+ "note": "Render finale: si prepara prima (sul PC circa un quarto in meno di attesa); bordi delle finestre senza alone scuro; arredi PlanScape con le stoffe e i legni veri (non più plastica, noce non più nero); con la pioggia i pavimenti di casa restano asciutti, al mattino le stanze in ombra non sono più azzurre, al tramonto il sole sulle pareti è oro e non giallo limone; viste da fuori con tante stanze accese senza errori di ombre",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.135.pacchetto",
-  "sha256": "b44e769d789f6579cd4de75fd9006006911c90f3299ac7ef6d8ca9e522fc1baa",
-  "dimensione": 5068199
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.136.pacchetto",
+  "sha256": "13dab301cb4c011608d19fe1de89732cc063e45f1329346a859fb4b9366a0ed3",
+  "dimensione": 5072474
  },
  "file": {
-  "app.js": "40e4e6095e32bfaf8130e9da90a14dca76e8814ee00e907de500cc339b834329",
+  "app.js": "b32aaa72431e96d4507612008d2168203d4f3523c84735802008decada1677a2",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "40e4e6095e32bfaf8130e9da90a14dca76e8814ee00e907de500cc339b834329",
-   "dimensione": 13050395
+   "sha256": "b32aaa72431e96d4507612008d2168203d4f3523c84735802008decada1677a2",
+   "dimensione": 13061762
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

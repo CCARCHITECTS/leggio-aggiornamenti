@@ -1,15 +1,15 @@
 {
- "versione": "1.4.163",
+ "versione": "1.4.164",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Ambienti con molte luci che non spariscono più su Windows, cieli con nuvole vere e tramonto azzurro e rosa, telai in legno naturali, muri scuri senza puntini, ombre degli alberi sul prato",
+ "note": "Rilievi con muri esterni non disegnati: niente più buchi verso la strada. Stanze senza finestre corrette nel render finale. Bosco lontano non più nero, sera senza lampade, doccia, cielo da dentro, telai, loft, specchi e riflessi dei mobili, cielo più veloce da preparare.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.163.pacchetto",
-  "sha256": "8abb49d70a76529a6664fad502ef40755a1cc9a9bb47b21102e3da6692d29e63",
-  "dimensione": 5107201
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.164.pacchetto",
+  "sha256": "ac7bb0e1784ac6935041bc18583dcf47f1d70c6790b7c93ce38c34558422e353",
+  "dimensione": 5111058
  },
  "file": {
-  "app.js": "767e8da71f4042a6268e2dab6f6fa9336a6649eec77e2794e930589062a91506",
+  "app.js": "7a16b25cb5a68de367e3b77c490fad710321c4cdb3de3a364d0c006158a064b0",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "767e8da71f4042a6268e2dab6f6fa9336a6649eec77e2794e930589062a91506",
-   "dimensione": 13157593
+   "sha256": "7a16b25cb5a68de367e3b77c490fad710321c4cdb3de3a364d0c006158a064b0",
+   "dimensione": 13168844
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.158",
+ "versione": "1.4.159",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Terrazza chiara vista dall'alto non più scura, tramonto dorato dentro casa, lettini trapuntati, terra nelle fioriere, bossi, ulivo e quercia più veri",
+ "note": "Venatura del legno corretta sugli spigoli, gola LED sopra la boiserie, agave di sera, prato più fine dall'alto, render finale senza puntini e filetti viola",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.158.pacchetto",
-  "sha256": "84860225a1819b1a3d3e736b913ac3010afc9bda509566fe48d40544098d53eb",
-  "dimensione": 5099394
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.159.pacchetto",
+  "sha256": "eac8270826f136563aaf816a9f317e9407e35b56b3287ba76bbc5cb69c9ab65e",
+  "dimensione": 5099864
  },
  "file": {
-  "app.js": "e65fdb8332d316f474bfd4ad7ff343d35929c0ec7cd7054aa3aa9d0721b7a87a",
+  "app.js": "2102e81c207c7a358181dea4b36176a224354ea8ce58e111f4750550fb701914",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "e65fdb8332d316f474bfd4ad7ff343d35929c0ec7cd7054aa3aa9d0721b7a87a",
-   "dimensione": 13135127
+   "sha256": "2102e81c207c7a358181dea4b36176a224354ea8ce58e111f4750550fb701914",
+   "dimensione": 13136995
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

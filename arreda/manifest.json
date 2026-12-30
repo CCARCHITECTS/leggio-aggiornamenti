@@ -1,15 +1,15 @@
 {
- "versione": "1.4.157",
+ "versione": "1.4.158",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Paralumi in stoffa che illuminano davvero, di notte i palazzi di fronte con le finestre accese, lavanda a cespo, bosco verde col cielo coperto, foglie delle piante di casa più vere",
+ "note": "Terrazza chiara vista dall'alto non più scura, tramonto dorato dentro casa, lettini trapuntati, terra nelle fioriere, bossi, ulivo e quercia più veri",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.157.pacchetto",
-  "sha256": "df16105ad2e0ca1c4f6399ac1b7f64348f58bbbb1ab8b5db454959ca7b64c689",
-  "dimensione": 5096134
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.158.pacchetto",
+  "sha256": "84860225a1819b1a3d3e736b913ac3010afc9bda509566fe48d40544098d53eb",
+  "dimensione": 5099394
  },
  "file": {
-  "app.js": "b89ff4cfb3f43a28591a912c0c71d9aaaefcfffcb49a60afac71a0ae27b62b8f",
+  "app.js": "e65fdb8332d316f474bfd4ad7ff343d35929c0ec7cd7054aa3aa9d0721b7a87a",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "b89ff4cfb3f43a28591a912c0c71d9aaaefcfffcb49a60afac71a0ae27b62b8f",
-   "dimensione": 13130675
+   "sha256": "e65fdb8332d316f474bfd4ad7ff343d35929c0ec7cd7054aa3aa9d0721b7a87a",
+   "dimensione": 13135127
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

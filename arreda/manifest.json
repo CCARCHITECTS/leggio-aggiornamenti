@@ -1,15 +1,15 @@
 {
- "versione": "1.4.156",
+ "versione": "1.4.157",
  "motore": 1,
- "data": "2026-12-29",
- "note": "Soffitti e pareti bianche di giorno nel render finale, prato in ombra al tramonto non più nero",
+ "data": "2026-12-30",
+ "note": "Paralumi in stoffa che illuminano davvero, di notte i palazzi di fronte con le finestre accese, lavanda a cespo, bosco verde col cielo coperto, foglie delle piante di casa più vere",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.156.pacchetto",
-  "sha256": "7bcf8a961c1388cd8a005511aa4cc4b94540fed5d0eed761455f4c215f49db11",
-  "dimensione": 5094472
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.157.pacchetto",
+  "sha256": "df16105ad2e0ca1c4f6399ac1b7f64348f58bbbb1ab8b5db454959ca7b64c689",
+  "dimensione": 5096134
  },
  "file": {
-  "app.js": "cc413b6b91358f9432565e7e29cbe83b7cf727bf83276c33489f9e5a6a8711bd",
+  "app.js": "b89ff4cfb3f43a28591a912c0c71d9aaaefcfffcb49a60afac71a0ae27b62b8f",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "cc413b6b91358f9432565e7e29cbe83b7cf727bf83276c33489f9e5a6a8711bd",
-   "dimensione": 13127902
+   "sha256": "b89ff4cfb3f43a28591a912c0c71d9aaaefcfffcb49a60afac71a0ae27b62b8f",
+   "dimensione": 13130675
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

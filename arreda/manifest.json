@@ -1,15 +1,15 @@
 {
- "versione": "1.4.169",
+ "versione": "1.4.170",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Ghiaia vera con i sassolini, alberi e siepi in ombra non più neri, lampadari e lampioni che si vedono accesi, striscia LED continua, globi di vetro limpidi, luce dei lampadari a bracci nel render finale.",
+ "note": "Bosco verde in controluce, agave argento, tronchi in ombra con la corteccia, lanterne con la fiamma accesa, letti e divani più veri, render finale più veloce da dentro casa quando ci sono alberi lontani.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.169.pacchetto",
-  "sha256": "303bd9fd8069933eb39c73a19e24d86446acaf5fdda34e7fe653b95bcb3f3cdd",
-  "dimensione": 5124605
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.170.pacchetto",
+  "sha256": "b3ba4618c0c2cf7d8cc089402edb0322c9ed4c605b422795ee27448586661ab6",
+  "dimensione": 5126983
  },
  "file": {
-  "app.js": "bc3f57ede23eda5bf51892046a05cd4bdd110570c4714f6bece14b43fa7adc75",
+  "app.js": "ac358f385c1304c55e35842e5f6c35c44924f3ff59ef7b480afea71625d1530f",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "bc3f57ede23eda5bf51892046a05cd4bdd110570c4714f6bece14b43fa7adc75",
-   "dimensione": 13208381
+   "sha256": "ac358f385c1304c55e35842e5f6c35c44924f3ff59ef7b480afea71625d1530f",
+   "dimensione": 13213175
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.168",
+ "versione": "1.4.169",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Grigi veri dentro casa di giorno, niente velo giallo guardando il tramonto, giardino di sera più chiaro, base della lavanda non più nera, telai antracite opachi, specchi con cornice veri, lampade nere a cupola giuste di sera.",
+ "note": "Ghiaia vera con i sassolini, alberi e siepi in ombra non più neri, lampadari e lampioni che si vedono accesi, striscia LED continua, globi di vetro limpidi, luce dei lampadari a bracci nel render finale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.168.pacchetto",
-  "sha256": "8fd6c8d15473e000f2ad5f1b2c59e8248cb93046e80a6c976878b1b8d59ab49d",
-  "dimensione": 5121631
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.169.pacchetto",
+  "sha256": "303bd9fd8069933eb39c73a19e24d86446acaf5fdda34e7fe653b95bcb3f3cdd",
+  "dimensione": 5124605
  },
  "file": {
-  "app.js": "1e1a59b53f0f220fdcce6343f45c2a8198b3e61fc401e75d40d90d14a9f17a07",
+  "app.js": "bc3f57ede23eda5bf51892046a05cd4bdd110570c4714f6bece14b43fa7adc75",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "1e1a59b53f0f220fdcce6343f45c2a8198b3e61fc401e75d40d90d14a9f17a07",
-   "dimensione": 13200098
+   "sha256": "bc3f57ede23eda5bf51892046a05cd4bdd110570c4714f6bece14b43fa7adc75",
+   "dimensione": 13208381
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

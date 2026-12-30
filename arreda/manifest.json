@@ -1,15 +1,15 @@
 {
- "versione": "1.4.160",
+ "versione": "1.4.161",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Piscina vista dall'alto con i riflessi di luce sul fondo",
+ "note": "Pelle uniforme e niente punti neri attorno ai divani nel render finale, marmi in lastra e lini nuovi, alberi nitidi dietro i vetri col cielo coperto, mobili in terrazza di sera",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.160.pacchetto",
-  "sha256": "2df5f568e103f61bee11277fe9507b522cbe4cf715215946bffee079fc6df613",
-  "dimensione": 5100170
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.161.pacchetto",
+  "sha256": "a0fd8f276e6ab9aa7e12548ddb6ff1b159a3c2c8061acbc99369d59229afcdfc",
+  "dimensione": 5102863
  },
  "file": {
-  "app.js": "a003f7f8f90f0bae6252526db2ae9173eef03ab26988a47da0274807882f26ad",
+  "app.js": "f525168efadd458e7f0925e2ab1b3c26aeb2d241d59d77f146ba482b2d69e28f",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "a003f7f8f90f0bae6252526db2ae9173eef03ab26988a47da0274807882f26ad",
-   "dimensione": 13138041
+   "sha256": "f525168efadd458e7f0925e2ab1b3c26aeb2d241d59d77f146ba482b2d69e28f",
+   "dimensione": 13145147
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

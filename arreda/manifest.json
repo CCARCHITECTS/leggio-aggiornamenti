@@ -1,15 +1,15 @@
 {
- "versione": "1.4.164",
+ "versione": "1.4.165",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Rilievi con muri esterni non disegnati: niente più buchi verso la strada. Stanze senza finestre corrette nel render finale. Bosco lontano non più nero, sera senza lampade, doccia, cielo da dentro, telai, loft, specchi e riflessi dei mobili, cielo più veloce da preparare.",
+ "note": "Alberi lontani da soli intorno ai progetti con il prato, acero e cipressi più veri, più specchi nitidi sulla stessa parete, ombre del sole su tutta la stanza, lanterna in ottone, candele vere nel finale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.164.pacchetto",
-  "sha256": "ac7bb0e1784ac6935041bc18583dcf47f1d70c6790b7c93ce38c34558422e353",
-  "dimensione": 5111058
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.165.pacchetto",
+  "sha256": "79deefd11139e62d44106dd2d1faac0fd2afce561e0e37ab442021567c4c6ed9",
+  "dimensione": 5113602
  },
  "file": {
-  "app.js": "7a16b25cb5a68de367e3b77c490fad710321c4cdb3de3a364d0c006158a064b0",
+  "app.js": "02b080bbbaaed3899f4c1d31447ec05f2e7867877e21285fe5ac9d8aeb936760",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "7a16b25cb5a68de367e3b77c490fad710321c4cdb3de3a364d0c006158a064b0",
-   "dimensione": 13168844
+   "sha256": "02b080bbbaaed3899f4c1d31447ec05f2e7867877e21285fe5ac9d8aeb936760",
+   "dimensione": 13173193
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

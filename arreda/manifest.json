@@ -1,15 +1,15 @@
 {
- "versione": "1.4.167",
+ "versione": "1.4.168",
  "motore": 1,
  "data": "2026-12-30",
- "note": "Niente più puntini lungo telai, tende e chiome nel render finale, specchi senza fuori bruciato, meno lavoro per la scheda video nel rapido, prato senza chiazze, ghiaia vera, cortecce di faggio, ginkgo e tiglio, giunti della pietra con l'ombra, pilastri che non scuriscono la stanza.",
+ "note": "Grigi veri dentro casa di giorno, niente velo giallo guardando il tramonto, giardino di sera più chiaro, base della lavanda non più nera, telai antracite opachi, specchi con cornice veri, lampade nere a cupola giuste di sera.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.167.pacchetto",
-  "sha256": "9f42bb58a1d328472094ff1d989d1a75828d84991e2c81f62d80737411e72da6",
-  "dimensione": 5120909
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.168.pacchetto",
+  "sha256": "8fd6c8d15473e000f2ad5f1b2c59e8248cb93046e80a6c976878b1b8d59ab49d",
+  "dimensione": 5121631
  },
  "file": {
-  "app.js": "63a437a9e10cf876deb2ee9a1f73db1de897a927dd58bfcab232ef9feafff85e",
+  "app.js": "1e1a59b53f0f220fdcce6343f45c2a8198b3e61fc401e75d40d90d14a9f17a07",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "63a437a9e10cf876deb2ee9a1f73db1de897a927dd58bfcab232ef9feafff85e",
-   "dimensione": 13192695
+   "sha256": "1e1a59b53f0f220fdcce6343f45c2a8198b3e61fc401e75d40d90d14a9f17a07",
+   "dimensione": 13200098
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

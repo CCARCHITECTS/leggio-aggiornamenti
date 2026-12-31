@@ -1,15 +1,15 @@
 {
- "versione": "1.4.173",
+ "versione": "1.4.174",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Video in qualità Buona circa tre volte più veloci e più puliti, tour a 360° senza gradini negli spigoli, ombre negli angoli più veloci da calcolare, ombra della casa vista dalla vetrata grigia e non blu, prato del render finale più verde, cespugli e betulle più veri.",
+ "note": "Vasca idromassaggio con sedute, bocchette e schiuma; porta scorrevole esterna al muro con binario, ruote e maniglione; vista realistica più ferma e pulita mentre ci si muove (alberi con le foglie anche in movimento).",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.173.pacchetto",
-  "sha256": "d7ca080a2afebafd997f1e3ed6eb00627a652f68efb2413db96feda76f255e4d",
-  "dimensione": 5130629
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.174.pacchetto",
+  "sha256": "3888f7690314eeeb0e193c92dcb39de210ba8151356ae2193e5639a5a78f336b",
+  "dimensione": 5132429
  },
  "file": {
-  "app.js": "7029e8636ea34c7d865b0dea794fef3c9275c65cc0ac8d33b68cf7b7f25a0d92",
+  "app.js": "0b691b498cdf3db7bb6ea4efbb9ab35f401e124a2938ee1bc551132ff19e8078",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "7029e8636ea34c7d865b0dea794fef3c9275c65cc0ac8d33b68cf7b7f25a0d92",
-   "dimensione": 13226123
+   "sha256": "0b691b498cdf3db7bb6ea4efbb9ab35f401e124a2938ee1bc551132ff19e8078",
+   "dimensione": 13229274
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

@@ -1,15 +1,15 @@
 {
- "versione": "1.4.184",
+ "versione": "1.4.185",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Foto di sera viste da fuori più veloci (condominio da 106 a 67 secondi nelle nostre prove); il bianco automatico non lascia più la luce troppo arancione con pareti blu, verdi o di legno, e il blu notte non esce grigio; pavimentazioni attorno alla piscina con il foro per la vasca; box doccia senza strisce azzurre nel finale; di sera le stanze senza lampade accese sono in leggera penombra nel finale.",
+ "note": "Di sera da fuori i faretti di dentro non passano più il muro con una macchia chiara sul prato, e le foto escono prima (condominio, villa, albergo); di sera le stanze senza lampade sono in penombra anche nel rapido; ceramica della vasca senza chiazze; prato col cielo coperto verde e non giallo oliva; abete da vicino con rametti e aghi; tavoli tondi grandi con piede in proporzione, mobili lunghi con sostegni in mezzo, quadri in fila tutti diversi; niente trattini chiari in fondo ai vetri di sera nel finale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.184.pacchetto",
-  "sha256": "05c52d78fb8421b497d74cade3b9c68f9186561e8b3d44936022c73d3b802d46",
-  "dimensione": 5155227
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.185.pacchetto",
+  "sha256": "47ebce1482127f09f07e5cbc9f25f2cdb357972c8b55ecac1203d238d555558c",
+  "dimensione": 5158004
  },
  "file": {
-  "app.js": "ee80628a1882e6f5ab82cd5bfe890aeb8378e2f35a441bdb9c39387fa83223ab",
+  "app.js": "6fbaf63830b02f395ab4cdd1ddf123b454b2b798b113387b5c8d4b4fb1552d85",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "ee80628a1882e6f5ab82cd5bfe890aeb8378e2f35a441bdb9c39387fa83223ab",
-   "dimensione": 13293649
+   "sha256": "6fbaf63830b02f395ab4cdd1ddf123b454b2b798b113387b5c8d4b4fb1552d85",
+   "dimensione": 13301005
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

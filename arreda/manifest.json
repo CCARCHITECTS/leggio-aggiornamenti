@@ -1,15 +1,15 @@
 {
- "versione": "1.4.178",
+ "versione": "1.4.179",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Corretto il pavimento interno che nel render rapido di giorno poteva uscire verde con il prato fuori; negli interni il rapido applica sempre i ritocchi finali (luce mista, toni, neri) anche quando finisce prima; di sera pareti e soffitti lontani dalle lampade senza arancione; scaffali e librerie vere pieni di libri e oggetti (spunta «Libri e oggetti sui ripiani»: toglierla se avevi messo oggetti a mano); abete verde scuro e più fitto; di sera nel finale niente verde dietro le finestre piccole.",
+ "note": "Case viste da fuori la sera: dietro le finestre accese si vedono quadri, divani e lampade invece di rettangoli bianchi; al tramonto i tronchi restano grigio-bruni invece che arancioni.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.178.pacchetto",
-  "sha256": "a0a4136374c6a5c8de6b0e0980fa62068dc31620e4af075e4425cdbe23ed9749",
-  "dimensione": 5140081
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.179.pacchetto",
+  "sha256": "015a76e0059449c572a6edd592f7cd1962aba32cb0fa155e71dba55f8e3e0795",
+  "dimensione": 5141008
  },
  "file": {
-  "app.js": "240b0697a45718c04886fff1244070016a13e951b1f23ca9580722cfc2f40a26",
+  "app.js": "26b851c9089f53e22b3051ef5c7a365b92e536a4b6fbedd5c1de6a5d4631eb1e",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "240b0697a45718c04886fff1244070016a13e951b1f23ca9580722cfc2f40a26",
-   "dimensione": 13251608
+   "sha256": "26b851c9089f53e22b3051ef5c7a365b92e536a4b6fbedd5c1de6a5d4631eb1e",
+   "dimensione": 13252663
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

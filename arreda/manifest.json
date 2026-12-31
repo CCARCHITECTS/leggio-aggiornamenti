@@ -1,15 +1,15 @@
 {
- "versione": "1.4.176",
+ "versione": "1.4.177",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Nel render finale il mosaico sul fondo delle piscine non sparisce più; cespugli fioriti con fiori veri (il bianco non è più quasi nero) e fiori che di sera prendono la luce del cielo; pavimento in marmo di Carrara rifatto, con venature sottili e lastre tutte diverse.",
+ "note": "Nei video in casa i cavi delle lampade e le cornici lontane non sbiadiscono più; nel render finale al tramonto cipressi, siepi e ulivi restano verdi, tronchi degli ulivi meno bianchi e bosco lontano meno slavato; gres e marmo a parete con fughe vere e lastre diverse; di sera il giardino dietro i vetri è scuro e bluastro come all'ora blu.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.176.pacchetto",
-  "sha256": "e9fc208155b3a7312e9f1ad231edcad5cbdcc67699a84bdf46a39e6452d6a2bd",
-  "dimensione": 5136295
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.177.pacchetto",
+  "sha256": "11e5c17300efb82af59f23fee92c73865bbb6cd891feeaa3cb1c79d3c4ebc03a",
+  "dimensione": 5138787
  },
  "file": {
-  "app.js": "22e9c2fa67fd0f6f2cbd63d6ab3aceabe8afadb2d1086c58b52e8c731c5ebdd6",
+  "app.js": "5993f5bb8d22fa4c367239a3a33ba1205be1617c8e6b2e9d0ee43c81ae90fc66",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "22e9c2fa67fd0f6f2cbd63d6ab3aceabe8afadb2d1086c58b52e8c731c5ebdd6",
-   "dimensione": 13242133
+   "sha256": "5993f5bb8d22fa4c367239a3a33ba1205be1617c8e6b2e9d0ee43c81ae90fc66",
+   "dimensione": 13247331
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

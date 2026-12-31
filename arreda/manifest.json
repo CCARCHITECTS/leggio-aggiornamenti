@@ -1,15 +1,15 @@
 {
- "versione": "1.4.179",
+ "versione": "1.4.180",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Case viste da fuori la sera: dietro le finestre accese si vedono quadri, divani e lampade invece di rettangoli bianchi; al tramonto i tronchi restano grigio-bruni invece che arancioni.",
+ "note": "Render rapido degli interni più veloce (dal quarto passaggio ridisegna solo i punti che cambiano ancora); sotto gli alberi il sole passa tra le foglie e fa macchie di luce; stanze color sabbia al sole non più verdognole e palazzi di fronte più chiari; lavelli da incasso che forano davvero il piano; braciere in pietra a terra con cenere e fuoco (spunta per spegnerlo); fioriere in legno con bosso, lavanda e fiori; letto a colonne con i guanciali; di notte niente nebbia di luce attorno alla casa nel finale.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.179.pacchetto",
-  "sha256": "015a76e0059449c572a6edd592f7cd1962aba32cb0fa155e71dba55f8e3e0795",
-  "dimensione": 5141008
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.180.pacchetto",
+  "sha256": "d8b81ffa50f17f0948d7fa5423170c61961e2655c1943ac043a744147fb1cbaa",
+  "dimensione": 5147017
  },
  "file": {
-  "app.js": "26b851c9089f53e22b3051ef5c7a365b92e536a4b6fbedd5c1de6a5d4631eb1e",
+  "app.js": "3320ebbee19af84737e0136de850c09ad66c1a8343d625fd08b06728e44cecc1",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "26b851c9089f53e22b3051ef5c7a365b92e536a4b6fbedd5c1de6a5d4631eb1e",
-   "dimensione": 13252663
+   "sha256": "3320ebbee19af84737e0136de850c09ad66c1a8343d625fd08b06728e44cecc1",
+   "dimensione": 13273739
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

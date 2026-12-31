@@ -1,15 +1,15 @@
 {
- "versione": "1.4.174",
+ "versione": "1.4.175",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Vasca idromassaggio con sedute, bocchette e schiuma; porta scorrevole esterna al muro con binario, ruote e maniglione; vista realistica più ferma e pulita mentre ci si muove (alberi con le foglie anche in movimento).",
+ "note": "Prato del render finale fatto di fili veri, senza macchie nere, acceso dal sole basso al tramonto; render finale degli esterni più veloce; vista realistica più leggera in movimento; di sera le ombre dei faretti cadono sugli oggetti che si vedono; soffione quadrato con piastra e ugelli; doghe del deck con giunti sfalsati.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.174.pacchetto",
-  "sha256": "3888f7690314eeeb0e193c92dcb39de210ba8151356ae2193e5639a5a78f336b",
-  "dimensione": 5132429
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.175.pacchetto",
+  "sha256": "69abef8b003525d86573b5d63e28ca69cbcb7002e38e1b2f337ac1ab54b021cb",
+  "dimensione": 5134092
  },
  "file": {
-  "app.js": "0b691b498cdf3db7bb6ea4efbb9ab35f401e124a2938ee1bc551132ff19e8078",
+  "app.js": "261a36fc130add5cfab0319b9dd37216a8b5c27457a6cdfd293215611c8e6860",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "0b691b498cdf3db7bb6ea4efbb9ab35f401e124a2938ee1bc551132ff19e8078",
-   "dimensione": 13229274
+   "sha256": "261a36fc130add5cfab0319b9dd37216a8b5c27457a6cdfd293215611c8e6860",
+   "dimensione": 13234465
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

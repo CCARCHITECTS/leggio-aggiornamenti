@@ -1,15 +1,15 @@
 {
- "versione": "1.4.181",
+ "versione": "1.4.182",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Tour a 360° più veloce negli interni; nel render finale la stanza riflessa nelle vetrate di sera ha i suoi colori, sparisce l'alone blu sul telaio delle finestre e, di giorno, giardino e cielo visti da dentro sono meno slavati; riflessi netti sul marmo nero lucido; prato dall'alto con la grana dei ciuffi e verde dorato al tramonto; nella colonna forno c'è il forno e la cassettiera alta ha libri e vasi (spunta per toglierli).",
+ "note": "In giardino il render rapido e il tour sono più veloci (ombre del sole rifatte un passaggio sì e uno no); di mattina le stanze con pareti tortora, mattoni o parquet tengono il loro caldo invece di uscire celesti; credenza con i vetri e vetrina cinese con piatti, libri e vasi (spunta per svuotarle); tubo della stufa e camino della cappa arrivano al soffitto.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.181.pacchetto",
-  "sha256": "6e6cb1ff42f90a1a365832af18d6f6e8928ac0fbb988e010b65ea996d1b675af",
-  "dimensione": 5149380
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.182.pacchetto",
+  "sha256": "62302cbf5fa8bad0ec1b0a4d8d5a094fbb14a1eda728d1ebe5d1239664363aa7",
+  "dimensione": 5152064
  },
  "file": {
-  "app.js": "532bf9d2d2b872702b8a7d71051035a37706d56afc26d1230988ea2ece66133f",
+  "app.js": "26c558ff8c904083b97f1d478f784e6b69eacccd0b1aeb990170359d805c3187",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "532bf9d2d2b872702b8a7d71051035a37706d56afc26d1230988ea2ece66133f",
-   "dimensione": 13280612
+   "sha256": "26c558ff8c904083b97f1d478f784e6b69eacccd0b1aeb990170359d805c3187",
+   "dimensione": 13284338
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

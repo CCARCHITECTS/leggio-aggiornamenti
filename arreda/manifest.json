@@ -1,15 +1,15 @@
 {
- "versione": "1.4.172",
+ "versione": "1.4.173",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Lampadine di grandezza vera nel render finale: di sera spariscono le ombre enormi di gabbie, fiori e lampadari su pareti e soffitto. Aiuole con il bordo tondo, riflessi lisci sui piani scuri, pitture a calce e microcemento senza effetto carta stropicciata.",
+ "note": "Video in qualità Buona circa tre volte più veloci e più puliti, tour a 360° senza gradini negli spigoli, ombre negli angoli più veloci da calcolare, ombra della casa vista dalla vetrata grigia e non blu, prato del render finale più verde, cespugli e betulle più veri.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.172.pacchetto",
-  "sha256": "6ffb0a889571f09f04705dfc9ca3285f3cb72e8a335fd48937f8c68259772115",
-  "dimensione": 5127855
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.173.pacchetto",
+  "sha256": "d7ca080a2afebafd997f1e3ed6eb00627a652f68efb2413db96feda76f255e4d",
+  "dimensione": 5130629
  },
  "file": {
-  "app.js": "12b4ed06382d10d636118ff5692e8428603278e13882e5cbdf09a447b1f01bac",
+  "app.js": "7029e8636ea34c7d865b0dea794fef3c9275c65cc0ac8d33b68cf7b7f25a0d92",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "12b4ed06382d10d636118ff5692e8428603278e13882e5cbdf09a447b1f01bac",
-   "dimensione": 13218324
+   "sha256": "7029e8636ea34c7d865b0dea794fef3c9275c65cc0ac8d33b68cf7b7f25a0d92",
+   "dimensione": 13226123
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

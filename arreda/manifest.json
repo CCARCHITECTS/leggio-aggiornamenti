@@ -1,15 +1,15 @@
 {
- "versione": "1.4.175",
+ "versione": "1.4.176",
  "motore": 1,
  "data": "2026-12-31",
- "note": "Prato del render finale fatto di fili veri, senza macchie nere, acceso dal sole basso al tramonto; render finale degli esterni più veloce; vista realistica più leggera in movimento; di sera le ombre dei faretti cadono sugli oggetti che si vedono; soffione quadrato con piastra e ugelli; doghe del deck con giunti sfalsati.",
+ "note": "Nel render finale il mosaico sul fondo delle piscine non sparisce più; cespugli fioriti con fiori veri (il bianco non è più quasi nero) e fiori che di sera prendono la luce del cielo; pavimento in marmo di Carrara rifatto, con venature sottili e lastre tutte diverse.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.175.pacchetto",
-  "sha256": "69abef8b003525d86573b5d63e28ca69cbcb7002e38e1b2f337ac1ab54b021cb",
-  "dimensione": 5134092
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.176.pacchetto",
+  "sha256": "e9fc208155b3a7312e9f1ad231edcad5cbdcc67699a84bdf46a39e6452d6a2bd",
+  "dimensione": 5136295
  },
  "file": {
-  "app.js": "261a36fc130add5cfab0319b9dd37216a8b5c27457a6cdfd293215611c8e6860",
+  "app.js": "22e9c2fa67fd0f6f2cbd63d6ab3aceabe8afadb2d1086c58b52e8c731c5ebdd6",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "261a36fc130add5cfab0319b9dd37216a8b5c27457a6cdfd293215611c8e6860",
-   "dimensione": 13234465
+   "sha256": "22e9c2fa67fd0f6f2cbd63d6ab3aceabe8afadb2d1086c58b52e8c731c5ebdd6",
+   "dimensione": 13242133
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

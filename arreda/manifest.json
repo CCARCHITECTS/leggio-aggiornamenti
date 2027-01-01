@@ -1,15 +1,15 @@
 {
- "versione": "1.4.190",
+ "versione": "1.4.191",
  "motore": 1,
  "data": "2027-01-01",
- "note": "Palazzi e condomini visti da fuori la sera più veloci (le ombre non ridisegnano gli oggetti chiusi dietro muri e solai) e shader più corti su Windows; nei video il fuori dalle finestre è come nelle foto, senza salti; al tramonto in casa la luce resta dorata e i bianchi in ombra non sono più malva; al tramonto prato verde pieno e chiome verde oro; ombre sul prato più decise di giorno.",
+ "note": "Dalla seconda foto in poi il render rapido è molto più veloce (il motore si prepara in anticipo e unisce gli oggetti fermi con lo stesso materiale); gli oggetti nascosti dietro i muri non vengono disegnati; il render finale «buona» si ferma a 32 passaggi, circa il 30 % più veloce a parità di resa; lanterne e bracieri illuminano giusto; piante in vaso fuori di sera più vere.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.190.pacchetto",
-  "sha256": "6241c82879ecbd896ee439d3a93dcb6c289a1e066f67be989d46142eec980aca",
-  "dimensione": 5166260
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.191.pacchetto",
+  "sha256": "d0f1f2d26b276191f17af74f4ae597178c43fec0a4cdf03f069638e4ddfadf19",
+  "dimensione": 5168309
  },
  "file": {
-  "app.js": "8fd50aefae61fddf953307ede14c17463dc227443e7b6ce19d0ec314cbf8f20e",
+  "app.js": "b6a9e1c0a60d6f1bb3ef934071272475f6275c482e5839f3a37fef19e5ecb1db",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "8fd50aefae61fddf953307ede14c17463dc227443e7b6ce19d0ec314cbf8f20e",
-   "dimensione": 13328029
+   "sha256": "b6a9e1c0a60d6f1bb3ef934071272475f6275c482e5839f3a37fef19e5ecb1db",
+   "dimensione": 13334000
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

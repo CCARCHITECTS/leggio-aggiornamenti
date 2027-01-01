@@ -1,15 +1,15 @@
 {
- "versione": "1.4.189",
+ "versione": "1.4.190",
  "motore": 1,
  "data": "2027-01-01",
- "note": "Camino acceso vero, di sera e di giorno, con la luce che esce dalla bocca; bracieri in ferro e in pietra rifatti; niente più oggetti che galleggiano su tavoli e mobili; panorami a 360° e tour senza giunte tra le facce e con i palazzi fuori della luce giusta; cespugli, bossi e ortensie pieni e uniformi, bosso a palla davvero tondo; siepi in ombra più scure e vere; niente reticolo di trattini attorno alle applique di notte nel finale.",
+ "note": "Palazzi e condomini visti da fuori la sera più veloci (le ombre non ridisegnano gli oggetti chiusi dietro muri e solai) e shader più corti su Windows; nei video il fuori dalle finestre è come nelle foto, senza salti; al tramonto in casa la luce resta dorata e i bianchi in ombra non sono più malva; al tramonto prato verde pieno e chiome verde oro; ombre sul prato più decise di giorno.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.189.pacchetto",
-  "sha256": "ee58354cbe0e55c4e5c783eb6a38df7d06753fc547ec4dae30b3df554e2eb211",
-  "dimensione": 5161803
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.190.pacchetto",
+  "sha256": "6241c82879ecbd896ee439d3a93dcb6c289a1e066f67be989d46142eec980aca",
+  "dimensione": 5166260
  },
  "file": {
-  "app.js": "ebb240df3b8367dfd0c5e3e9842b5c1312a81803e9d8c5606cdce9c632340339",
+  "app.js": "8fd50aefae61fddf953307ede14c17463dc227443e7b6ce19d0ec314cbf8f20e",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "ebb240df3b8367dfd0c5e3e9842b5c1312a81803e9d8c5606cdce9c632340339",
-   "dimensione": 13318092
+   "sha256": "8fd50aefae61fddf953307ede14c17463dc227443e7b6ce19d0ec314cbf8f20e",
+   "dimensione": 13328029
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

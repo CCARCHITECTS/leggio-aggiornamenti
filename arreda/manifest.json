@@ -1,15 +1,15 @@
 {
- "versione": "1.4.187",
+ "versione": "1.4.188",
  "motore": 1,
  "data": "2027-01-01",
- "note": "Cipressi con ciuffi sottili a fiamma invece di foglie larghe; nel render finale la ghiaia al sole non fa più quadretti bianchi; di mattina il sole nell'aria non copre più la parete e il nero non esce marrone; gli specchi che riflettono una finestra mostrano il giardino invece di una lastra bianca; di sera bianchi e grigi senza sfumature lilla dove la luce delle lampade incontra la finestra.",
+ "note": "Case a più piani: il piano di sotto ha soffitto, solaio e lampade accese, sopra c'è la terrazza pavimentata, e da fuori si vedono anche i piani di sopra arredati e illuminati con il tetto, qualunque piano sia aperto; anche i palazzi con moltissime lampade escono interi. Lo stile «notte» visto da fuori è una notte vera ma leggibile, uguale nel rapido e nel finale. Palme di sera scure come gli altri alberi.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.187.pacchetto",
-  "sha256": "35a813feb7a4b0070e3e9957b162c8959c4a0249991fbf26ab622b360cfea6e0",
-  "dimensione": 5158737
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.188.pacchetto",
+  "sha256": "4d28f2bb724c12d4ab308a7ab79f4e4f5163b0d6941851b0b86dc06a458920d1",
+  "dimensione": 5160653
  },
  "file": {
-  "app.js": "306cac28ff86dcfce3945c935e988c13f550b0d240934b7b77638be407c6ec76",
+  "app.js": "ddb68a81866574f89a8f5c7025f270a327b6719d390f36bad3d24a496313f21b",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "306cac28ff86dcfce3945c935e988c13f550b0d240934b7b77638be407c6ec76",
-   "dimensione": 13305047
+   "sha256": "ddb68a81866574f89a8f5c7025f270a327b6719d390f36bad3d24a496313f21b",
+   "dimensione": 13309984
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

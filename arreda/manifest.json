@@ -1,15 +1,15 @@
 {
- "versione": "1.4.185",
+ "versione": "1.4.186",
  "motore": 1,
- "data": "2026-12-31",
- "note": "Di sera da fuori i faretti di dentro non passano più il muro con una macchia chiara sul prato, e le foto escono prima (condominio, villa, albergo); di sera le stanze senza lampade sono in penombra anche nel rapido; ceramica della vasca senza chiazze; prato col cielo coperto verde e non giallo oliva; abete da vicino con rametti e aghi; tavoli tondi grandi con piede in proporzione, mobili lunghi con sostegni in mezzo, quadri in fila tutti diversi; niente trattini chiari in fondo ai vetri di sera nel finale.",
+ "data": "2027-01-01",
+ "note": "Nel render rapido, di sera, con la pioggia e di notte il giardino visto da dentro sta all'ora blu o al buio, senza alberi illuminati dalla stanza né velo arancione sui vetri; nel finale le stanze lunghe di sera non hanno più il rettangolo lilla in fondo; di notte abeti e cespugli vicino alla casa non sono più illuminati a metà e al tramonto le punte di abeti e cipressi sono verde dorato.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.185.pacchetto",
-  "sha256": "47ebce1482127f09f07e5cbc9f25f2cdb357972c8b55ecac1203d238d555558c",
-  "dimensione": 5158004
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.186.pacchetto",
+  "sha256": "a5d1c4041bd924542613a6bf9e6173928964c5fe8c8e2aa3b3073bc69d5f21b0",
+  "dimensione": 5158953
  },
  "file": {
-  "app.js": "6fbaf63830b02f395ab4cdd1ddf123b454b2b798b113387b5c8d4b4fb1552d85",
+  "app.js": "a6af676d58b3bf3a2dac102e24e60e91763af3da8a105811163e4dc9108c35d7",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "6fbaf63830b02f395ab4cdd1ddf123b454b2b798b113387b5c8d4b4fb1552d85",
-   "dimensione": 13301005
+   "sha256": "a6af676d58b3bf3a2dac102e24e60e91763af3da8a105811163e4dc9108c35d7",
+   "dimensione": 13304328
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",

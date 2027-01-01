@@ -1,15 +1,15 @@
 {
- "versione": "1.4.192",
+ "versione": "1.4.193",
  "motore": 1,
  "data": "2027-01-01",
- "note": "Lampade da tavolo di sera: la luce esce dalla testa della lampada e sotto le scrivanie non c'è più la pozza chiara; legni scuri di sera nel render rapido con lo stesso tono del finale; prato visto dall'alto verde invece che color paglia; case viste da fuori di giorno e uffici con molte lampade più veloci.",
+ "note": "Interni: ombra morbida sotto tavoli e scrivanie e dentro gli armadi aperti, come nel finale; niente più X di luce sul pavimento davanti alle portefinestre di sera; riflessi più lisci sui piani scuri e lucidi; fughe scure tra ante e cassetti (prima righe bianche). Esterni: foglie al sole di un verde naturale invece che menta; nel render finale i bossi e i cespugli lontani non rimpiccioliscono più.",
  "pacchetto": {
-  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.192.pacchetto",
-  "sha256": "d9772f768f3e9ce3f8231dd526deb0768ebf122e2d16a1d1e6aae883f4fab7ed",
-  "dimensione": 5169366
+  "url": "https://raw.githubusercontent.com/CCARCHITECTS/leggio-aggiornamenti/main/arreda/pacchetti/arreda-1.4.193.pacchetto",
+  "sha256": "14aac2e155c04120f50c50650e388f2d8433745a4699d0e7d4a223ac1d0adfe5",
+  "dimensione": 5172649
  },
  "file": {
-  "app.js": "e8e6a739fc5a633512d11bf5cc33d73039e79742fa77210f4848027e2f06f5eb",
+  "app.js": "b1a523a8e18b4fba9206c3865147d8d6a29f8c33c59c9692c2b5ab460ffe0ddd",
   "app.css": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
   "rhino3dm.js": "4499fdcc5e39a5d093cbe39a972c20fb17dd30eed4fb021f3c3b914a3457bf13",
   "LICENZE-TERZE-PARTI.txt": "6e2e4d2652eab07decfcd0d741b3071edc944c2667d99dc4930e7c237659eae0",
@@ -18,8 +18,8 @@
  "formato": 2,
  "elenco": {
   "app.js": {
-   "sha256": "e8e6a739fc5a633512d11bf5cc33d73039e79742fa77210f4848027e2f06f5eb",
-   "dimensione": 13335541
+   "sha256": "b1a523a8e18b4fba9206c3865147d8d6a29f8c33c59c9692c2b5ab460ffe0ddd",
+   "dimensione": 13345430
   },
   "app.css": {
    "sha256": "37362167b80c6edb411723bada5ca03d50d3199a127def79673fd6e5fef21129",
